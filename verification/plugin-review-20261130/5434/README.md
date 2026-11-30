@@ -73,3 +73,5 @@ GOTOOLCHAIN=local GOWORK=off go test -mod=readonly -run '^Test(PropertyStringEnc
 ```
 
 通过日志在 `tests/`，源码补丁在 `source.patch`。
+
+公开的 `build.py` 已实际从 GitHub 按 SHA 拉取两份源码并成功重建、校验两个模块；输出见 `tests/source-fetch-rebuild.log`。版本检查固定 `GOTOOLCHAIN=local`，避免受外层仓库 go.mod 的自动工具链切换影响。
