@@ -1,0 +1,31 @@
+goos: darwin
+goarch: amd64
+pkg: ai-statistics
+cpu: Intel(R) Core(TM) i5-1038NG7 CPU @ 2.00GHz
+BenchmarkToolCallOrder/single/index-0         	 1881640	       120.1 ns/op	      80 B/op	       1 allocs/op
+BenchmarkToolCallOrder/single/index-0         	 1712088	       125.4 ns/op	      80 B/op	       1 allocs/op
+BenchmarkToolCallOrder/single/index-0         	 1927686	       129.8 ns/op	      80 B/op	       1 allocs/op
+BenchmarkToolCallOrder/single/index-0         	 1915400	       133.9 ns/op	      80 B/op	       1 allocs/op
+BenchmarkToolCallOrder/single/index-0         	 1852522	       123.6 ns/op	      80 B/op	       1 allocs/op
+BenchmarkToolCallOrder/single/index-1         	 1787614	       133.8 ns/op	      80 B/op	       1 allocs/op
+BenchmarkToolCallOrder/single/index-1         	 1818831	       132.3 ns/op	      80 B/op	       1 allocs/op
+BenchmarkToolCallOrder/single/index-1         	 1979086	       126.6 ns/op	      80 B/op	       1 allocs/op
+BenchmarkToolCallOrder/single/index-1         	 1756446	       121.2 ns/op	      80 B/op	       1 allocs/op
+BenchmarkToolCallOrder/single/index-1         	 1935412	       129.2 ns/op	      80 B/op	       1 allocs/op
+BenchmarkToolCallOrder/single/index-10000000  	 1791859	       122.0 ns/op	      80 B/op	       1 allocs/op
+BenchmarkToolCallOrder/single/index-10000000  	 1817458	       126.3 ns/op	      80 B/op	       1 allocs/op
+BenchmarkToolCallOrder/single/index-10000000  	 2023966	       121.8 ns/op	      80 B/op	       1 allocs/op
+BenchmarkToolCallOrder/single/index-10000000  	 2102426	       118.6 ns/op	      80 B/op	       1 allocs/op
+BenchmarkToolCallOrder/single/index-10000000  	 2049674	       123.1 ns/op	      80 B/op	       1 allocs/op
+BenchmarkToolCallOrder/multi/indexes-0-1-2    	 1795250	       137.0 ns/op	     224 B/op	       1 allocs/op
+BenchmarkToolCallOrder/multi/indexes-0-1-2    	 1787810	       150.4 ns/op	     224 B/op	       1 allocs/op
+BenchmarkToolCallOrder/multi/indexes-0-1-2    	 1646266	       148.9 ns/op	     224 B/op	       1 allocs/op
+BenchmarkToolCallOrder/multi/indexes-0-1-2    	 1794646	       127.9 ns/op	     224 B/op	       1 allocs/op
+BenchmarkToolCallOrder/multi/indexes-0-1-2    	 1492682	       151.5 ns/op	     224 B/op	       1 allocs/op
+BenchmarkToolCallOrder/multi/indexes-0-2-10000000         	 1000000	       323.5 ns/op	     248 B/op	       2 allocs/op
+BenchmarkToolCallOrder/multi/indexes-0-2-10000000         	  805290	       311.5 ns/op	     248 B/op	       2 allocs/op
+BenchmarkToolCallOrder/multi/indexes-0-2-10000000         	 1000000	       323.9 ns/op	     248 B/op	       2 allocs/op
+BenchmarkToolCallOrder/multi/indexes-0-2-10000000         	  804085	       324.4 ns/op	     248 B/op	       2 allocs/op
+BenchmarkToolCallOrder/multi/indexes-0-2-10000000         	  846553	       421.5 ns/op	     248 B/op	       2 allocs/op
+PASS
+ok  	ai-statistics	9.090s

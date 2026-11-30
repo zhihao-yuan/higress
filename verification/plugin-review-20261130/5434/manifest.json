@@ -1,0 +1,23 @@
+{
+  "baseline_revision": "c4c537f37175befc375e65ba059e8df477dc52a4",
+  "fixed_revision": "eed7b42f7cc67986f10a1904669c8dc915fae7c1",
+  "plugin": "log-request-response",
+  "go_version": "go1.24.4",
+  "build_env": {
+    "GOOS": "wasip1",
+    "GOARCH": "wasm",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off"
+  },
+  "build_args": [
+    "-mod=readonly",
+    "-buildvcs=false",
+    "-trimpath",
+    "-buildmode=c-shared"
+  ],
+  "modules": {
+    "baseline": "6889dab64d5d4849babcfa0842188ed32eba84105ba37dcb67a992bda442e9ea",
+    "fixed": "ba45713d70f8abbafce8e98431943f04e369334de4a91e43a99a869ff3aca5ef"
+  },
+  "note": "Generated Wasm files are omitted; build.py rebuilds them. Run filenames and existing identity are retained. Full revision and SHA-256 bind the source to tested modules."
+}

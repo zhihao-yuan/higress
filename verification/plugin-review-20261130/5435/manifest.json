@@ -1,0 +1,23 @@
+{
+  "baseline_revision": "c4c537f37175befc375e65ba059e8df477dc52a4",
+  "fixed_revision": "50932c40b7b616c3ce464a2e1d53ae41c4b5c449",
+  "plugin": "ai-statistics",
+  "go_version": "go1.24.4",
+  "build_env": {
+    "GOOS": "wasip1",
+    "GOARCH": "wasm",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off"
+  },
+  "build_args": [
+    "-mod=readonly",
+    "-buildvcs=false",
+    "-trimpath",
+    "-buildmode=c-shared"
+  ],
+  "modules": {
+    "baseline": "01badfcda1f2de445f593484f4a1a689629e94cb4a6883a4d4280badba4246e4",
+    "fixed": "1c78482d564c665171b780856cbcb1c88c6a9190c6eb2a4e400dd48ee070b746"
+  },
+  "note": "Generated Wasm files are omitted; build.py rebuilds them. Run filenames and existing identity are retained. Full revision and SHA-256 bind the source to tested modules."
+}

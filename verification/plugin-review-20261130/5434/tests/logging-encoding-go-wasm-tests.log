@@ -1,0 +1,116 @@
+=== RUN   TestPropertyStringEncoding
+=== RUN   TestPropertyStringEncoding/go
+2026/11/30 17:52:40 [foreign call] funcname: get_log_level
+2026/11/30 17:52:40 [foreign call] param: 
+2026/11/30 17:52:40 proxy_info_log: [log-request-response] [nil] [nil] plugin start successfully
+2026/11/30 17:52:40 [foreign call] funcname: get_log_level
+2026/11/30 17:52:40 [foreign call] param: 
+2026/11/30 17:52:40 proxy_error_log: [log-request-response] [nil] [test-request-id-default] failed to set encoding-test-1 in filter state, err: data must not be empty, raw:
+--- PASS: TestPropertyStringEncoding (0.00s)
+    --- PASS: TestPropertyStringEncoding/go (0.00s)
+=== RUN   TestRequestBodyStringEncoding
+=== RUN   TestRequestBodyStringEncoding/plain
+[WASM_PATH] Using environment variable WASM_FILE_PATH: <review-lab>/logging-fixed.wasm
+=== RUN   TestRequestBodyStringEncoding/plain/go
+    test.go:158: go mode test start
+2026/11/30 17:52:40 [foreign call] funcname: get_log_level
+2026/11/30 17:52:40 [foreign call] param: 
+2026/11/30 17:52:40 proxy_info_log: [log-request-response] [nil] [nil] plugin start successfully
+    test.go:162: go mode test end
+=== RUN   TestRequestBodyStringEncoding/plain/wasm
+    test.go:166: wasm mode test start
+2026/11/30 17:52:44 [foreign call] funcname: get_log_level
+2026/11/30 17:52:44 [foreign call] param: 
+2026/11/30 17:52:44 proxy_info_log: [log-request-response] [nil] [nil] plugin start successfully
+    test.go:177: wasm mode test end
+=== RUN   TestRequestBodyStringEncoding/empty
+[WASM_PATH] Using environment variable WASM_FILE_PATH: <review-lab>/logging-fixed.wasm
+=== RUN   TestRequestBodyStringEncoding/empty/go
+    test.go:158: go mode test start
+2026/11/30 17:52:44 [foreign call] funcname: get_log_level
+2026/11/30 17:52:44 [foreign call] param: 
+2026/11/30 17:52:44 proxy_info_log: [log-request-response] [nil] [nil] plugin start successfully
+    test.go:162: go mode test end
+=== RUN   TestRequestBodyStringEncoding/empty/wasm
+    test.go:166: wasm mode test start
+2026/11/30 17:52:48 [foreign call] funcname: get_log_level
+2026/11/30 17:52:48 [foreign call] param: 
+2026/11/30 17:52:48 proxy_info_log: [log-request-response] [nil] [nil] plugin start successfully
+    test.go:177: wasm mode test end
+=== RUN   TestRequestBodyStringEncoding/unicode
+[WASM_PATH] Using environment variable WASM_FILE_PATH: <review-lab>/logging-fixed.wasm
+=== RUN   TestRequestBodyStringEncoding/unicode/go
+    test.go:158: go mode test start
+2026/11/30 17:52:48 [foreign call] funcname: get_log_level
+2026/11/30 17:52:48 [foreign call] param: 
+2026/11/30 17:52:48 proxy_info_log: [log-request-response] [nil] [nil] plugin start successfully
+    test.go:162: go mode test end
+=== RUN   TestRequestBodyStringEncoding/unicode/wasm
+    test.go:166: wasm mode test start
+2026/11/30 17:52:52 [foreign call] funcname: get_log_level
+2026/11/30 17:52:52 [foreign call] param: 
+2026/11/30 17:52:52 proxy_info_log: [log-request-response] [nil] [nil] plugin start successfully
+    test.go:177: wasm mode test end
+=== RUN   TestRequestBodyStringEncoding/html
+[WASM_PATH] Using environment variable WASM_FILE_PATH: <review-lab>/logging-fixed.wasm
+=== RUN   TestRequestBodyStringEncoding/html/go
+    test.go:158: go mode test start
+2026/11/30 17:52:52 [foreign call] funcname: get_log_level
+2026/11/30 17:52:52 [foreign call] param: 
+2026/11/30 17:52:52 proxy_info_log: [log-request-response] [nil] [nil] plugin start successfully
+    test.go:162: go mode test end
+=== RUN   TestRequestBodyStringEncoding/html/wasm
+    test.go:166: wasm mode test start
+2026/11/30 17:52:56 [foreign call] funcname: get_log_level
+2026/11/30 17:52:56 [foreign call] param: 
+2026/11/30 17:52:56 proxy_info_log: [log-request-response] [nil] [nil] plugin start successfully
+    test.go:177: wasm mode test end
+=== RUN   TestRequestBodyStringEncoding/control
+[WASM_PATH] Using environment variable WASM_FILE_PATH: <review-lab>/logging-fixed.wasm
+=== RUN   TestRequestBodyStringEncoding/control/go
+    test.go:158: go mode test start
+2026/11/30 17:52:56 [foreign call] funcname: get_log_level
+2026/11/30 17:52:56 [foreign call] param: 
+2026/11/30 17:52:56 proxy_info_log: [log-request-response] [nil] [nil] plugin start successfully
+    test.go:162: go mode test end
+=== RUN   TestRequestBodyStringEncoding/control/wasm
+    test.go:166: wasm mode test start
+2026/11/30 17:53:01 [foreign call] funcname: get_log_level
+2026/11/30 17:53:01 [foreign call] param: 
+2026/11/30 17:53:01 proxy_info_log: [log-request-response] [nil] [nil] plugin start successfully
+    test.go:177: wasm mode test end
+=== RUN   TestRequestBodyStringEncoding/line-separators
+[WASM_PATH] Using environment variable WASM_FILE_PATH: <review-lab>/logging-fixed.wasm
+=== RUN   TestRequestBodyStringEncoding/line-separators/go
+    test.go:158: go mode test start
+2026/11/30 17:53:01 [foreign call] funcname: get_log_level
+2026/11/30 17:53:01 [foreign call] param: 
+2026/11/30 17:53:01 proxy_info_log: [log-request-response] [nil] [nil] plugin start successfully
+    test.go:162: go mode test end
+=== RUN   TestRequestBodyStringEncoding/line-separators/wasm
+    test.go:166: wasm mode test start
+2026/11/30 17:53:05 [foreign call] funcname: get_log_level
+2026/11/30 17:53:05 [foreign call] param: 
+2026/11/30 17:53:05 proxy_info_log: [log-request-response] [nil] [nil] plugin start successfully
+    test.go:177: wasm mode test end
+--- PASS: TestRequestBodyStringEncoding (24.52s)
+    --- PASS: TestRequestBodyStringEncoding/plain (4.01s)
+        --- PASS: TestRequestBodyStringEncoding/plain/go (0.00s)
+        --- PASS: TestRequestBodyStringEncoding/plain/wasm (4.01s)
+    --- PASS: TestRequestBodyStringEncoding/empty (3.95s)
+        --- PASS: TestRequestBodyStringEncoding/empty/go (0.00s)
+        --- PASS: TestRequestBodyStringEncoding/empty/wasm (3.95s)
+    --- PASS: TestRequestBodyStringEncoding/unicode (3.97s)
+        --- PASS: TestRequestBodyStringEncoding/unicode/go (0.00s)
+        --- PASS: TestRequestBodyStringEncoding/unicode/wasm (3.97s)
+    --- PASS: TestRequestBodyStringEncoding/html (4.44s)
+        --- PASS: TestRequestBodyStringEncoding/html/go (0.00s)
+        --- PASS: TestRequestBodyStringEncoding/html/wasm (4.44s)
+    --- PASS: TestRequestBodyStringEncoding/control (4.26s)
+        --- PASS: TestRequestBodyStringEncoding/control/go (0.00s)
+        --- PASS: TestRequestBodyStringEncoding/control/wasm (4.26s)
+    --- PASS: TestRequestBodyStringEncoding/line-separators (3.90s)
+        --- PASS: TestRequestBodyStringEncoding/line-separators/go (0.00s)
+        --- PASS: TestRequestBodyStringEncoding/line-separators/wasm (3.90s)
+PASS
+ok  	github.com/alibaba/higress/plugins/wasm-go/extensions/log-request-response	24.740s

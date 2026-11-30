@@ -1,0 +1,54 @@
+[
+  {
+    "run": "baseline-dual",
+    "requests": 120,
+    "http_200": 120,
+    "client_body_matches": true,
+    "wasm_error_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cleanup": {
+      "container_absent": true,
+      "ports_closed": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "thread_stopped": true
+    },
+    "file_log_mismatches": 0,
+    "console_log_mismatches": 4
+  },
+  {
+    "run": "fixed-dual",
+    "requests": 120,
+    "http_200": 120,
+    "client_body_matches": true,
+    "wasm_error_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cleanup": {
+      "container_absent": true,
+      "ports_closed": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "thread_stopped": true
+    },
+    "file_log_mismatches": 0,
+    "console_log_mismatches": 12
+  }
+]

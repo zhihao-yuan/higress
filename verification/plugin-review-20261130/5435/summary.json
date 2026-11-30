@@ -1,0 +1,52 @@
+[
+  {
+    "run": "baseline-review",
+    "requests": 36,
+    "http_200": 36,
+    "client_body_matches": true,
+    "wasm_error_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cleanup": {
+      "container_absent": true,
+      "ports_closed": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "thread_stopped": true
+    },
+    "tool_metadata_and_order_match": true
+  },
+  {
+    "run": "fixed-review",
+    "requests": 36,
+    "http_200": 36,
+    "client_body_matches": true,
+    "wasm_error_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cleanup": {
+      "container_absent": true,
+      "ports_closed": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "thread_stopped": true
+    },
+    "tool_metadata_and_order_match": true
+  }
+]
