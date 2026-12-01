@@ -1,0 +1,17 @@
+{
+  "source_revision": "1fda0ef603d4180d9cb91d02215a1adcfadcdaa6",
+  "source_file": "plugins/wasm-go/extensions/request-validation/main.go",
+  "source_file_sha256": "706815dbd8180005738daf608cfa4d66d1bdd0d9ac0fa3e09554810d1c74fea9",
+  "extracted_original_functions_sha256": "2899f7e9e42c863e5e2a2d1bfdfc48a1186bc026b00667e0b8c8aa3b561775c9",
+  "go_version": "go1.24.4",
+  "wasm_sha256": "13c9d466f9e552b2e05b90febbbb289371be0aad047de6748e17a967cc4f1766",
+  "gateway_image": "higress-registry.cn-hangzhou.cr.aliyuncs.com/higress/gateway@sha256:a82de493902012ce6b555ecb2244156f3c73824474d67549144a7efa334d0299",
+  "sdk": "github.com/higress-group/wasm-go v1.2.1",
+  "build_args": [
+    "-mod=readonly",
+    "-buildvcs=false",
+    "-trimpath",
+    "-buildmode=c-shared"
+  ],
+  "scope": "Exploratory baseline and bypass comparison; no fix implemented. Gateway v2.2.5 with current community plugin source, not a full v2.2.8 image test."
+}
