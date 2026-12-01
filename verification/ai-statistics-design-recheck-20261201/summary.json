@@ -1,0 +1,433 @@
+{
+  "total_requests": 72,
+  "groups": [
+    {
+      "variant": "baseline",
+      "requests": 36,
+      "route_requests": {
+        "bypass": 18,
+        "plugin": 18
+      },
+      "source": "c4c537f37175befc375e65ba059e8df477dc52a4",
+      "wasm_sha256": "01badfcda1f2de445f593484f4a1a689629e94cb4a6883a4d4280badba4246e4",
+      "body_and_full_tool_metadata": true,
+      "wasm_error_counters": {
+        "wasm.envoy.wasm.runtime.v8.plugin.ai-statistics.crash": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.ai-statistics.crash_total": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.ai-statistics.rebuild_explicit_total": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.ai-statistics.rebuild_memory_total": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.ai-statistics.rebuild_total": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.ai-statistics.worker_fail_open_skip_total": 0
+      },
+      "cleanup": {
+        "container_absent": true,
+        "ports_closed": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "thread_stopped": true
+      }
+    },
+    {
+      "variant": "fixed",
+      "requests": 36,
+      "route_requests": {
+        "bypass": 18,
+        "plugin": 18
+      },
+      "source": "b8f4bcd796df84e8ea419b6a55c9c943198ceacf",
+      "wasm_sha256": "1c78482d564c665171b780856cbcb1c88c6a9190c6eb2a4e400dd48ee070b746",
+      "body_and_full_tool_metadata": true,
+      "wasm_error_counters": {
+        "wasm.envoy.wasm.runtime.v8.plugin.ai-statistics.crash": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.ai-statistics.crash_total": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.ai-statistics.rebuild_explicit_total": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.ai-statistics.rebuild_memory_total": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.ai-statistics.rebuild_total": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.ai-statistics.worker_fail_open_skip_total": 0
+      },
+      "cleanup": {
+        "container_absent": true,
+        "ports_closed": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "thread_stopped": true
+      }
+    }
+  ],
+  "helper_statement_coverage": "100.0%",
+  "benchmark": {
+    "baseline": {
+      "BenchmarkToolCallOrder/single/index-0": {
+        "samples": [
+          {
+            "ns_per_op": 146.5,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 151.3,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 168.6,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 150.0,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 148.0,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          }
+        ],
+        "median_ns_per_op": 150.0,
+        "bytes_per_op": [
+          80
+        ],
+        "allocs_per_op": [
+          1
+        ]
+      },
+      "BenchmarkToolCallOrder/single/index-1": {
+        "samples": [
+          {
+            "ns_per_op": 162.5,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 192.8,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 214.9,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 145.0,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 156.0,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          }
+        ],
+        "median_ns_per_op": 162.5,
+        "bytes_per_op": [
+          80
+        ],
+        "allocs_per_op": [
+          1
+        ]
+      },
+      "BenchmarkToolCallOrder/single/index-10000000": {
+        "samples": [
+          {
+            "ns_per_op": 43382712.0,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 41111364.0,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 40036575.0,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 39846666.0,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 40952559.0,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          }
+        ],
+        "median_ns_per_op": 40952559.0,
+        "bytes_per_op": [
+          80
+        ],
+        "allocs_per_op": [
+          1
+        ]
+      },
+      "BenchmarkToolCallOrder/multi/indexes-0-1-2": {
+        "samples": [
+          {
+            "ns_per_op": 244.6,
+            "bytes_per_op": 224,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 245.8,
+            "bytes_per_op": 224,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 258.2,
+            "bytes_per_op": 224,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 253.9,
+            "bytes_per_op": 224,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 244.0,
+            "bytes_per_op": 224,
+            "allocs_per_op": 1
+          }
+        ],
+        "median_ns_per_op": 245.8,
+        "bytes_per_op": [
+          224
+        ],
+        "allocs_per_op": [
+          1
+        ]
+      },
+      "BenchmarkToolCallOrder/multi/indexes-0-2-10000000": {
+        "samples": [
+          {
+            "ns_per_op": 67480883.0,
+            "bytes_per_op": 224,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 57052608.0,
+            "bytes_per_op": 224,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 66857542.0,
+            "bytes_per_op": 224,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 101308994.0,
+            "bytes_per_op": 224,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 93035882.0,
+            "bytes_per_op": 224,
+            "allocs_per_op": 1
+          }
+        ],
+        "median_ns_per_op": 67480883.0,
+        "bytes_per_op": [
+          224
+        ],
+        "allocs_per_op": [
+          1
+        ]
+      }
+    },
+    "candidate": {
+      "BenchmarkToolCallOrder/single/index-0": {
+        "samples": [
+          {
+            "ns_per_op": 287.4,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 477.0,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 317.0,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 228.4,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 218.8,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          }
+        ],
+        "median_ns_per_op": 287.4,
+        "bytes_per_op": [
+          80
+        ],
+        "allocs_per_op": [
+          1
+        ]
+      },
+      "BenchmarkToolCallOrder/single/index-1": {
+        "samples": [
+          {
+            "ns_per_op": 742.8,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 255.7,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 771.3,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 235.2,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 149.2,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          }
+        ],
+        "median_ns_per_op": 255.7,
+        "bytes_per_op": [
+          80
+        ],
+        "allocs_per_op": [
+          1
+        ]
+      },
+      "BenchmarkToolCallOrder/single/index-10000000": {
+        "samples": [
+          {
+            "ns_per_op": 166.9,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 167.9,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 216.9,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 321.7,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 196.3,
+            "bytes_per_op": 80,
+            "allocs_per_op": 1
+          }
+        ],
+        "median_ns_per_op": 196.3,
+        "bytes_per_op": [
+          80
+        ],
+        "allocs_per_op": [
+          1
+        ]
+      },
+      "BenchmarkToolCallOrder/multi/indexes-0-1-2": {
+        "samples": [
+          {
+            "ns_per_op": 359.9,
+            "bytes_per_op": 224,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 268.0,
+            "bytes_per_op": 224,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 212.5,
+            "bytes_per_op": 224,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 576.1,
+            "bytes_per_op": 224,
+            "allocs_per_op": 1
+          },
+          {
+            "ns_per_op": 443.7,
+            "bytes_per_op": 224,
+            "allocs_per_op": 1
+          }
+        ],
+        "median_ns_per_op": 359.9,
+        "bytes_per_op": [
+          224
+        ],
+        "allocs_per_op": [
+          1
+        ]
+      },
+      "BenchmarkToolCallOrder/multi/indexes-0-2-10000000": {
+        "samples": [
+          {
+            "ns_per_op": 579.3,
+            "bytes_per_op": 248,
+            "allocs_per_op": 2
+          },
+          {
+            "ns_per_op": 572.9,
+            "bytes_per_op": 248,
+            "allocs_per_op": 2
+          },
+          {
+            "ns_per_op": 390.6,
+            "bytes_per_op": 248,
+            "allocs_per_op": 2
+          },
+          {
+            "ns_per_op": 456.8,
+            "bytes_per_op": 248,
+            "allocs_per_op": 2
+          },
+          {
+            "ns_per_op": 880.2,
+            "bytes_per_op": 248,
+            "allocs_per_op": 2
+          }
+        ],
+        "median_ns_per_op": 572.9,
+        "bytes_per_op": [
+          248
+        ],
+        "allocs_per_op": [
+          2
+        ]
+      }
+    }
+  },
+  "go": "go1.24.4",
+  "scope": "fixed SSE HTTP upstream; no real model, Redis, same-worker concurrency or production performance claim",
+  "all_assertions_passed": true
+}

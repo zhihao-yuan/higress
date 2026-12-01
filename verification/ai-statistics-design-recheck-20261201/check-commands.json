@@ -1,0 +1,218 @@
+[
+  {
+    "label": "go-version",
+    "args": [
+      "<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/bin/go",
+      "version"
+    ],
+    "cwd": "<verification-root>",
+    "env": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off"
+    },
+    "started_at": "2026-12-01T12:00:36.018279+00:00",
+    "finished_at": "2026-12-01T12:00:36.224678+00:00",
+    "exit": 0
+  },
+  {
+    "label": "baseline-benchmark",
+    "args": [
+      "<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/bin/go",
+      "test",
+      "-mod=readonly",
+      "-run",
+      "^$",
+      "-bench",
+      "^BenchmarkToolCallOrder$",
+      "-benchmem",
+      "-benchtime=200ms",
+      "-count=5",
+      "-cpu=1"
+    ],
+    "cwd": "<verification-root>/baseline-source/plugins/wasm-go/extensions/ai-statistics",
+    "env": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off",
+      "GOMAXPROCS": "1"
+    },
+    "started_at": "2026-12-01T12:00:36.225670+00:00",
+    "finished_at": "2026-12-01T12:00:54.016513+00:00",
+    "exit": 0
+  },
+  {
+    "label": "candidate-host-tests",
+    "args": [
+      "<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/bin/go",
+      "test",
+      "-mod=readonly",
+      "-run",
+      "/go$",
+      "-count=1",
+      "-timeout=2m",
+      "./..."
+    ],
+    "cwd": "<verification-root>/candidate-source/plugins/wasm-go/extensions/ai-statistics",
+    "env": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off"
+    },
+    "started_at": "2026-12-01T12:00:54.017533+00:00",
+    "finished_at": "2026-12-01T12:00:59.421015+00:00",
+    "exit": 0
+  },
+  {
+    "label": "candidate-direct-coverage",
+    "args": [
+      "<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/bin/go",
+      "test",
+      "-mod=readonly",
+      "-run",
+      "^TestToolCall(Order|MaxIndex)$",
+      "-count=1",
+      "-coverprofile=<verification-root>/tool-order.cover",
+      "-v"
+    ],
+    "cwd": "<verification-root>/candidate-source/plugins/wasm-go/extensions/ai-statistics",
+    "env": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off"
+    },
+    "started_at": "2026-12-01T12:00:59.421947+00:00",
+    "finished_at": "2026-12-01T12:01:01.926989+00:00",
+    "exit": 0
+  },
+  {
+    "label": "candidate-cover-func",
+    "args": [
+      "<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/bin/go",
+      "tool",
+      "cover",
+      "-func=<verification-root>/tool-order.cover"
+    ],
+    "cwd": "<verification-root>/candidate-source/plugins/wasm-go/extensions/ai-statistics",
+    "env": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off"
+    },
+    "started_at": "2026-12-01T12:01:01.928376+00:00",
+    "finished_at": "2026-12-01T12:01:02.377265+00:00",
+    "exit": 0
+  },
+  {
+    "label": "candidate-benchmark",
+    "args": [
+      "<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/bin/go",
+      "test",
+      "-mod=readonly",
+      "-run",
+      "^$",
+      "-bench",
+      "^BenchmarkToolCallOrder$",
+      "-benchmem",
+      "-benchtime=200ms",
+      "-count=5",
+      "-cpu=1"
+    ],
+    "cwd": "<verification-root>/candidate-source/plugins/wasm-go/extensions/ai-statistics",
+    "env": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off",
+      "GOMAXPROCS": "1"
+    },
+    "started_at": "2026-12-01T12:01:02.378615+00:00",
+    "finished_at": "2026-12-01T12:01:14.949068+00:00",
+    "exit": 0
+  },
+  {
+    "label": "source-diff-check",
+    "args": [
+      "git",
+      "diff",
+      "c4c537f37175befc375e65ba059e8df477dc52a4",
+      "b8f4bcd796df84e8ea419b6a55c9c943198ceacf",
+      "--check"
+    ],
+    "cwd": "<higress-source>",
+    "env": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off"
+    },
+    "started_at": "2026-12-01T12:01:14.951039+00:00",
+    "finished_at": "2026-12-01T12:01:15.030137+00:00",
+    "exit": 0
+  },
+  {
+    "label": "source-fetch-build",
+    "args": [
+      "/Library/Developer/CommandLineTools/usr/bin/python3",
+      "build.py"
+    ],
+    "cwd": "<verification-root>/runtime-check",
+    "env": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off",
+      "GO_BINARY": "<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/bin/go"
+    },
+    "started_at": "2026-12-01T12:01:15.031893+00:00",
+    "finished_at": "2026-12-01T12:01:37.376348+00:00",
+    "exit": 0
+  },
+  {
+    "label": "candidate-exact-build",
+    "args": [
+      "<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/bin/go",
+      "build",
+      "-mod=readonly",
+      "-buildvcs=false",
+      "-trimpath",
+      "-buildmode=c-shared",
+      "-o",
+      "<verification-root>/candidate-exact-head.wasm",
+      "."
+    ],
+    "cwd": "<verification-root>/candidate-source/plugins/wasm-go/extensions/ai-statistics",
+    "env": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off",
+      "GOOS": "wasip1",
+      "GOARCH": "wasm"
+    },
+    "started_at": "2026-12-01T12:01:37.379992+00:00",
+    "finished_at": "2026-12-01T12:01:38.053604+00:00",
+    "exit": 0
+  },
+  {
+    "label": "gateway-baseline",
+    "args": [
+      "/Library/Developer/CommandLineTools/usr/bin/python3",
+      "verify.py",
+      "baseline",
+      "approved-recheck-baseline"
+    ],
+    "cwd": "<verification-root>/runtime-check",
+    "env": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off"
+    },
+    "started_at": "2026-12-01T12:01:38.181071+00:00",
+    "finished_at": "2026-12-01T12:02:04.551355+00:00",
+    "exit": 0
+  },
+  {
+    "label": "gateway-fixed",
+    "args": [
+      "/Library/Developer/CommandLineTools/usr/bin/python3",
+      "verify.py",
+      "fixed",
+      "approved-recheck-fixed"
+    ],
+    "cwd": "<verification-root>/runtime-check",
+    "env": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off"
+    },
+    "started_at": "2026-12-01T12:02:04.553761+00:00",
+    "finished_at": "2026-12-01T12:02:25.342721+00:00",
+    "exit": 0
+  }
+]
