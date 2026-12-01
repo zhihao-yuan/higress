@@ -1,0 +1,188 @@
+{
+  "harness_sha256": "04b7cf0ba48fb38ce6a078e7d47299c9105ce4f495db1c32953c95def57ca71a",
+  "variant": "candidate",
+  "case": "unique",
+  "iteration": 2,
+  "broken_baseline_expected": false,
+  "configuration_accepted": true,
+  "health_before": {
+    "status": 200,
+    "body": "healthy",
+    "body_sha256": "87695fdac81728b9d7f2d4a1335c2632bb5e6ba1bed21d2dff0254fba31c7d5b",
+    "headers": [
+      [
+        "content-length",
+        "7"
+      ],
+      [
+        "content-type",
+        "text/plain"
+      ],
+      [
+        "date",
+        "Tue, 01 Dec 2026 09:44:24 GMT"
+      ],
+      [
+        "server",
+        "envoy"
+      ]
+    ],
+    "start_ns": 1432109595345413,
+    "end_ns": 1432109605795902
+  },
+  "matrix": [
+    {
+      "status": 200,
+      "body": "{\"choices\":[{\"message\":{\"role\":\"assistant\",\"content\":\"fixture-answer\"}}]}",
+      "body_sha256": "924ec095661968ff603c7a5dc6a3bb6639129d93aad1c1b3cc7492b50206cb03",
+      "headers": [
+        [
+          "server",
+          "envoy"
+        ],
+        [
+          "date",
+          "Tue, 01 Dec 2026 09:44:25 GMT"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "content-length",
+          "73"
+        ],
+        [
+          "req-cost-time",
+          "16"
+        ],
+        [
+          "req-arrive-time",
+          "1796118265138"
+        ],
+        [
+          "resp-start-time",
+          "1796118265154"
+        ],
+        [
+          "x-envoy-upstream-service-time",
+          "14"
+        ]
+      ],
+      "start_ns": 1432109618103382,
+      "end_ns": 1432109643380585
+    },
+    {
+      "status": 200,
+      "body": "{\"choices\":[{\"message\":{\"role\":\"assistant\",\"content\":\"fixture-answer\"}}]}",
+      "body_sha256": "924ec095661968ff603c7a5dc6a3bb6639129d93aad1c1b3cc7492b50206cb03",
+      "headers": [
+        [
+          "server",
+          "envoy"
+        ],
+        [
+          "date",
+          "Tue, 01 Dec 2026 09:44:25 GMT"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "content-length",
+          "73"
+        ],
+        [
+          "req-cost-time",
+          "11"
+        ],
+        [
+          "req-arrive-time",
+          "1796118265164"
+        ],
+        [
+          "resp-start-time",
+          "1796118265176"
+        ],
+        [
+          "x-envoy-upstream-service-time",
+          "10"
+        ]
+      ],
+      "start_ns": 1432109643441271,
+      "end_ns": 1432109721281341
+    },
+    {
+      "status": 200,
+      "body": "{\"choices\":[{\"message\":{\"role\":\"assistant\",\"content\":\"fixture-answer\"}}]}",
+      "body_sha256": "924ec095661968ff603c7a5dc6a3bb6639129d93aad1c1b3cc7492b50206cb03",
+      "headers": [
+        [
+          "server",
+          "envoy"
+        ],
+        [
+          "date",
+          "Tue, 01 Dec 2026 09:44:25 GMT"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "content-length",
+          "73"
+        ],
+        [
+          "req-cost-time",
+          "17"
+        ],
+        [
+          "req-arrive-time",
+          "1796118265250"
+        ],
+        [
+          "resp-start-time",
+          "1796118265267"
+        ],
+        [
+          "x-envoy-upstream-service-time",
+          "15"
+        ]
+      ],
+      "start_ns": 1432109721383677,
+      "end_ns": 1432109754245107
+    }
+  ],
+  "health_after": {
+    "status": 200,
+    "body": "healthy",
+    "body_sha256": "87695fdac81728b9d7f2d4a1335c2632bb5e6ba1bed21d2dff0254fba31c7d5b",
+    "headers": [
+      [
+        "content-length",
+        "7"
+      ],
+      [
+        "content-type",
+        "text/plain"
+      ],
+      [
+        "date",
+        "Tue, 01 Dec 2026 09:44:25 GMT"
+      ],
+      [
+        "server",
+        "envoy"
+      ]
+    ],
+    "start_ns": 1432109754354062,
+    "end_ns": 1432109763756307
+  },
+  "concurrency": null,
+  "upstream_requests": 3,
+  "wasm_sha256": "827d7968bb95319e0e904cb3e9e0a797d8a7dd03a74f877bc69e4e2cf13beda2",
+  "gateway_image": "higress-registry.cn-hangzhou.cr.aliyuncs.com/higress/gateway@sha256:a82de493902012ce6b555ecb2244156f3c73824474d67549144a7efa334d0299",
+  "assertions_passed": true
+}

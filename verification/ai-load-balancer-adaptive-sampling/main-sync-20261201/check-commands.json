@@ -1,0 +1,134 @@
+[
+  {
+    "argv": [
+      "<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/bin/go",
+      "build",
+      "-mod=readonly",
+      "-buildvcs=false",
+      "-trimpath",
+      "-buildmode=c-shared",
+      "-o",
+      "<verification-workspace>/runtime-check/candidate.wasm",
+      "."
+    ],
+    "cwd": "<verification-workspace>/source/plugins/wasm-go/extensions/ai-load-balancer",
+    "environment": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off",
+      "GOOS": "wasip1",
+      "GOARCH": "wasm"
+    },
+    "exit": 0,
+    "expected": 0
+  },
+  {
+    "argv": [
+      "<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/bin/go",
+      "test",
+      "-mod=readonly",
+      "./...",
+      "-count=1",
+      "-timeout=30m",
+      "-v"
+    ],
+    "cwd": "<verification-workspace>/source/plugins/wasm-go/extensions/ai-load-balancer",
+    "environment": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off",
+      "WASM_FILE_PATH": "<verification-workspace>/runtime-check/candidate.wasm"
+    },
+    "exit": 0,
+    "expected": 0
+  },
+  {
+    "argv": [
+      "<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/bin/go",
+      "vet",
+      "-mod=readonly",
+      "./..."
+    ],
+    "cwd": "<verification-workspace>/source/plugins/wasm-go/extensions/ai-load-balancer",
+    "environment": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off"
+    },
+    "exit": 0,
+    "expected": 0
+  },
+  {
+    "argv": [
+      "<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/bin/go",
+      "build",
+      "-mod=readonly",
+      "-buildvcs=false",
+      "-trimpath",
+      "-buildmode=c-shared",
+      "-o",
+      "<verification-workspace>/runtime-check/baseline.wasm",
+      "."
+    ],
+    "cwd": "<verification-workspace>/baseline-source/plugins/wasm-go/extensions/ai-load-balancer",
+    "environment": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off",
+      "GOOS": "wasip1",
+      "GOARCH": "wasm"
+    },
+    "exit": 0,
+    "expected": 0
+  },
+  {
+    "argv": [
+      "<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/bin/go",
+      "test",
+      "-mod=readonly",
+      "./...",
+      "-count=1",
+      "-timeout=30m",
+      "-v"
+    ],
+    "cwd": "<verification-workspace>/baseline-source/plugins/wasm-go/extensions/ai-load-balancer",
+    "environment": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off",
+      "WASM_FILE_PATH": "<verification-workspace>/runtime-check/baseline.wasm"
+    },
+    "exit": 0,
+    "expected": 0
+  },
+  {
+    "argv": [
+      "<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/bin/go",
+      "vet",
+      "-mod=readonly",
+      "./..."
+    ],
+    "cwd": "<verification-workspace>/baseline-source/plugins/wasm-go/extensions/ai-load-balancer",
+    "environment": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off"
+    },
+    "exit": 0,
+    "expected": 0
+  },
+  {
+    "argv": [
+      "<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/bin/go",
+      "test",
+      "-mod=readonly",
+      "./cluster_metrics",
+      "-run",
+      "TestAdaptiveScore(DuplicateCandidatesReturn|SamplingPreservesFilteringAndFallback)$",
+      "-count=1",
+      "-timeout=30s",
+      "-v"
+    ],
+    "cwd": "<verification-workspace>/baseline-source/plugins/wasm-go/extensions/ai-load-balancer",
+    "environment": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off"
+    },
+    "exit": 1,
+    "expected": 1
+  }
+]

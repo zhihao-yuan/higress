@@ -1,0 +1,52 @@
+{
+  "harness_sha256": "04b7cf0ba48fb38ce6a078e7d47299c9105ce4f495db1c32953c95def57ca71a",
+  "variant": "baseline",
+  "case": "duplicate",
+  "iteration": 3,
+  "broken_baseline_expected": true,
+  "configuration_accepted": true,
+  "health_before": {
+    "status": 200,
+    "body": "healthy",
+    "body_sha256": "87695fdac81728b9d7f2d4a1335c2632bb5e6ba1bed21d2dff0254fba31c7d5b",
+    "headers": [
+      [
+        "content-length",
+        "7"
+      ],
+      [
+        "content-type",
+        "text/plain"
+      ],
+      [
+        "date",
+        "Tue, 01 Dec 2026 09:40:13 GMT"
+      ],
+      [
+        "server",
+        "envoy"
+      ]
+    ],
+    "start_ns": 1431857938357383,
+    "end_ns": 1431857942475304
+  },
+  "matrix": [
+    {
+      "error": "TimeoutError",
+      "detail": "timed out",
+      "start_ns": 1431857949018201,
+      "end_ns": 1431860950508502
+    }
+  ],
+  "health_after": {
+    "error": "TimeoutError",
+    "detail": "timed out",
+    "start_ns": 1431860950564999,
+    "end_ns": 1431862977200935
+  },
+  "concurrency": null,
+  "upstream_requests": 0,
+  "wasm_sha256": "e24637f6efb29be4e32fb6be07c285aa307870447b5fde5a60c357cc1f026745",
+  "gateway_image": "higress-registry.cn-hangzhou.cr.aliyuncs.com/higress/gateway@sha256:a82de493902012ce6b555ecb2244156f3c73824474d67549144a7efa334d0299",
+  "assertions_passed": true
+}

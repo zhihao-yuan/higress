@@ -1,0 +1,175 @@
+=== RUN   TestAdaptiveScoreDuplicateCandidatesReturn
+=== RUN   TestAdaptiveScoreDuplicateCandidatesReturn/local-duplicate
+    lb_policy_test.go:75: candidate selection did not complete successfully: exit status 2 (context: <nil>)
+        panic: test timed out after 1s
+        	running tests:
+        		TestAdaptiveScoreDuplicateCandidatesReturn (1s)
+        
+        goroutine 8 [running]:
+        testing.(*M).startAlarm.func1()
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:2484 +0x394
+        created by time.goFunc
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/time/sleep.go:215 +0x2d
+        
+        goroutine 1 [chan receive]:
+        testing.(*T).Run(0xc000003880, {0xc34b437?, 0xc000151b30?}, 0xc40fc80)
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:1859 +0x431
+        testing.runTests.func1(0xc000003880)
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:2279 +0x37
+        testing.tRunner(0xc000003880, 0xc000151c70)
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:1792 +0xf4
+        testing.runTests(0xc00000e120, {0xc5d0fc0, 0x18, 0x18}, {0xc5d8540?, 0x7?, 0xc5d73c0?})
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:2277 +0x4b4
+        testing.(*M).Run(0xc000108320)
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:2142 +0x64a
+        main.main()
+        	_testmain.go:91 +0x9b
+        
+        goroutine 7 [runnable]:
+        math/rand.Int()
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/math/rand/rand.go:449 +0x32
+        github.com/alibaba/higress/plugins/wasm-go/extensions/ai-load-balancer/cluster_metrics.ClusterEndpointLoadBalancer.sampleAdaptiveCandidates({{0xc000016789, 0xd}, {0xc344c2c, 0x18}, {0xc000038e00, 0x4, 0x4}, 0x3ff0000000000000, 0x3fe0000000000000, 0x3, ...}, ...)
+        	<verification-workspace>/baseline-source/plugins/wasm-go/extensions/ai-load-balancer/cluster_metrics/lb_policy.go:393 +0x192
+        github.com/alibaba/higress/plugins/wasm-go/extensions/ai-load-balancer/cluster_metrics.ClusterEndpointLoadBalancer.selectAdaptiveScore({{0xc000016789, 0xd}, {0xc344c2c, 0x18}, {0xc000038e00, 0x4, 0x4}, 0x3ff0000000000000, 0x3fe0000000000000, 0x3, ...}, ...)
+        	<verification-workspace>/baseline-source/plugins/wasm-go/extensions/ai-load-balancer/cluster_metrics/lb_policy.go:359 +0x78
+        github.com/alibaba/higress/plugins/wasm-go/extensions/ai-load-balancer/cluster_metrics.TestAdaptiveScoreDuplicateCandidatesReturn(0xc000003a40)
+        	<verification-workspace>/baseline-source/plugins/wasm-go/extensions/ai-load-balancer/cluster_metrics/lb_policy_test.go:43 +0x926
+        testing.tRunner(0xc000003a40, 0xc40fc80)
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:1792 +0xf4
+        created by testing.(*T).Run in goroutine 1
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:1851 +0x413
+=== RUN   TestAdaptiveScoreDuplicateCandidatesReturn/local-identical
+    lb_policy_test.go:75: candidate selection did not complete successfully: exit status 2 (context: <nil>)
+        panic: test timed out after 1s
+        	running tests:
+        		TestAdaptiveScoreDuplicateCandidatesReturn (1s)
+        
+        goroutine 8 [running]:
+        testing.(*M).startAlarm.func1()
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:2484 +0x394
+        created by time.goFunc
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/time/sleep.go:215 +0x2d
+        
+        goroutine 1 [chan receive]:
+        testing.(*T).Run(0xc000003880, {0x5699437?, 0xc000151b30?}, 0x575dc80)
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:1859 +0x431
+        testing.runTests.func1(0xc000003880)
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:2279 +0x37
+        testing.tRunner(0xc000003880, 0xc000151c70)
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:1792 +0xf4
+        testing.runTests(0xc00000e120, {0x591efc0, 0x18, 0x18}, {0x5926540?, 0x7?, 0x59253c0?})
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:2277 +0x4b4
+        testing.(*M).Run(0xc0001083c0)
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:2142 +0x64a
+        main.main()
+        	_testmain.go:91 +0x9b
+        
+        goroutine 7 [runnable]:
+        math/rand.Int()
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/math/rand/rand.go:449 +0x32
+        github.com/alibaba/higress/plugins/wasm-go/extensions/ai-load-balancer/cluster_metrics.ClusterEndpointLoadBalancer.sampleAdaptiveCandidates({{0xc0000241e9, 0xd}, {0x5692c2c, 0x18}, {0xc000038e00, 0x3, 0x4}, 0x3ff0000000000000, 0x3fe0000000000000, 0x2, ...}, ...)
+        	<verification-workspace>/baseline-source/plugins/wasm-go/extensions/ai-load-balancer/cluster_metrics/lb_policy.go:393 +0x192
+        github.com/alibaba/higress/plugins/wasm-go/extensions/ai-load-balancer/cluster_metrics.ClusterEndpointLoadBalancer.selectAdaptiveScore({{0xc0000241e9, 0xd}, {0x5692c2c, 0x18}, {0xc000038e00, 0x3, 0x4}, 0x3ff0000000000000, 0x3fe0000000000000, 0x2, ...}, ...)
+        	<verification-workspace>/baseline-source/plugins/wasm-go/extensions/ai-load-balancer/cluster_metrics/lb_policy.go:359 +0x78
+        github.com/alibaba/higress/plugins/wasm-go/extensions/ai-load-balancer/cluster_metrics.TestAdaptiveScoreDuplicateCandidatesReturn(0xc000003a40)
+        	<verification-workspace>/baseline-source/plugins/wasm-go/extensions/ai-load-balancer/cluster_metrics/lb_policy_test.go:43 +0x926
+        testing.tRunner(0xc000003a40, 0x575dc80)
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:1792 +0xf4
+        created by testing.(*T).Run in goroutine 1
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:1851 +0x413
+=== RUN   TestAdaptiveScoreDuplicateCandidatesReturn/global-duplicate
+    lb_policy_test.go:75: candidate selection did not complete successfully: exit status 2 (context: <nil>)
+        panic: test timed out after 1s
+        	running tests:
+        		TestAdaptiveScoreDuplicateCandidatesReturn (1s)
+        
+        goroutine 8 [running]:
+        testing.(*M).startAlarm.func1()
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:2484 +0x394
+        created by time.goFunc
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/time/sleep.go:215 +0x2d
+        
+        goroutine 1 [chan receive]:
+        testing.(*T).Run(0xc000003880, {0xad6e437?, 0xc000151b30?}, 0xae32c80)
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:1859 +0x431
+        testing.runTests.func1(0xc000003880)
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:2279 +0x37
+        testing.tRunner(0xc000003880, 0xc000151c70)
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:1792 +0xf4
+        testing.runTests(0xc00000e120, {0xaff3fc0, 0x18, 0x18}, {0xaffb540?, 0x7?, 0xaffa3c0?})
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:2277 +0x4b4
+        testing.(*M).Run(0xc000108320)
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:2142 +0x64a
+        main.main()
+        	_testmain.go:91 +0x9b
+        
+        goroutine 7 [runnable]:
+        math/rand.Int()
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/math/rand/rand.go:449 +0x32
+        github.com/alibaba/higress/plugins/wasm-go/extensions/ai-load-balancer/cluster_metrics.ClusterEndpointLoadBalancer.sampleAdaptiveCandidates({{0xc000016789, 0xd}, {0xad67c2c, 0x18}, {0xc000038e00, 0x4, 0x4}, 0x3ff0000000000000, 0x3fe0000000000000, 0x3, ...}, ...)
+        	<verification-workspace>/baseline-source/plugins/wasm-go/extensions/ai-load-balancer/cluster_metrics/lb_policy.go:393 +0x192
+        github.com/alibaba/higress/plugins/wasm-go/extensions/ai-load-balancer/cluster_metrics.ClusterEndpointLoadBalancer.buildGlobalInflightLuaKeys({{0xc000016789, 0xd}, {0xad67c2c, 0x18}, {0xc000038e00, 0x4, 0x4}, 0x3ff0000000000000, 0x3fe0000000000000, 0x3, ...}, ...)
+        	<verification-workspace>/baseline-source/plugins/wasm-go/extensions/ai-load-balancer/cluster_metrics/lb_policy.go:439 +0x58
+        github.com/alibaba/higress/plugins/wasm-go/extensions/ai-load-balancer/cluster_metrics.TestAdaptiveScoreDuplicateCandidatesReturn(0xc000003a40)
+        	<verification-workspace>/baseline-source/plugins/wasm-go/extensions/ai-load-balancer/cluster_metrics/lb_policy_test.go:47 +0x709
+        testing.tRunner(0xc000003a40, 0xae32c80)
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:1792 +0xf4
+        created by testing.(*T).Run in goroutine 1
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:1851 +0x413
+=== RUN   TestAdaptiveScoreDuplicateCandidatesReturn/global-identical
+    lb_policy_test.go:75: candidate selection did not complete successfully: exit status 2 (context: <nil>)
+        panic: test timed out after 1s
+        	running tests:
+        		TestAdaptiveScoreDuplicateCandidatesReturn (1s)
+        
+        goroutine 8 [running]:
+        testing.(*M).startAlarm.func1()
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:2484 +0x394
+        created by time.goFunc
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/time/sleep.go:215 +0x2d
+        
+        goroutine 1 [chan receive]:
+        testing.(*T).Run(0xc000003880, {0x8e2b437?, 0xc000151b30?}, 0x8eefc80)
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:1859 +0x431
+        testing.runTests.func1(0xc000003880)
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:2279 +0x37
+        testing.tRunner(0xc000003880, 0xc000151c70)
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:1792 +0xf4
+        testing.runTests(0xc00000e120, {0x90b0fc0, 0x18, 0x18}, {0x90b8540?, 0x7?, 0x90b73c0?})
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:2277 +0x4b4
+        testing.(*M).Run(0xc000108320)
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:2142 +0x64a
+        main.main()
+        	_testmain.go:91 +0x9b
+        
+        goroutine 7 [runnable]:
+        math/rand.Int()
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/math/rand/rand.go:449 +0x32
+        github.com/alibaba/higress/plugins/wasm-go/extensions/ai-load-balancer/cluster_metrics.ClusterEndpointLoadBalancer.sampleAdaptiveCandidates({{0xc0000241e9, 0xd}, {0x8e24c2c, 0x18}, {0xc000038e00, 0x3, 0x4}, 0x3ff0000000000000, 0x3fe0000000000000, 0x2, ...}, ...)
+        	<verification-workspace>/baseline-source/plugins/wasm-go/extensions/ai-load-balancer/cluster_metrics/lb_policy.go:393 +0x192
+        github.com/alibaba/higress/plugins/wasm-go/extensions/ai-load-balancer/cluster_metrics.ClusterEndpointLoadBalancer.buildGlobalInflightLuaKeys({{0xc0000241e9, 0xd}, {0x8e24c2c, 0x18}, {0xc000038e00, 0x3, 0x4}, 0x3ff0000000000000, 0x3fe0000000000000, 0x2, ...}, ...)
+        	<verification-workspace>/baseline-source/plugins/wasm-go/extensions/ai-load-balancer/cluster_metrics/lb_policy.go:439 +0x58
+        github.com/alibaba/higress/plugins/wasm-go/extensions/ai-load-balancer/cluster_metrics.TestAdaptiveScoreDuplicateCandidatesReturn(0xc000003a40)
+        	<verification-workspace>/baseline-source/plugins/wasm-go/extensions/ai-load-balancer/cluster_metrics/lb_policy_test.go:47 +0x709
+        testing.tRunner(0xc000003a40, 0x8eefc80)
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:1792 +0xf4
+        created by testing.(*T).Run in goroutine 1
+        	<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/src/testing/testing.go:1851 +0x413
+--- FAIL: TestAdaptiveScoreDuplicateCandidatesReturn (4.08s)
+    --- FAIL: TestAdaptiveScoreDuplicateCandidatesReturn/local-duplicate (1.02s)
+    --- FAIL: TestAdaptiveScoreDuplicateCandidatesReturn/local-identical (1.02s)
+    --- FAIL: TestAdaptiveScoreDuplicateCandidatesReturn/global-duplicate (1.02s)
+    --- FAIL: TestAdaptiveScoreDuplicateCandidatesReturn/global-identical (1.02s)
+=== RUN   TestAdaptiveScoreSamplingPreservesFilteringAndFallback
+=== RUN   TestAdaptiveScoreSamplingPreservesFilteringAndFallback/rate_and_cooldown
+=== RUN   TestAdaptiveScoreSamplingPreservesFilteringAndFallback/all_rate_limited
+=== RUN   TestAdaptiveScoreSamplingPreservesFilteringAndFallback/all_cooling
+=== RUN   TestAdaptiveScoreSamplingPreservesFilteringAndFallback/filtered_all_cooling
+--- PASS: TestAdaptiveScoreSamplingPreservesFilteringAndFallback (0.00s)
+    --- PASS: TestAdaptiveScoreSamplingPreservesFilteringAndFallback/rate_and_cooldown (0.00s)
+    --- PASS: TestAdaptiveScoreSamplingPreservesFilteringAndFallback/all_rate_limited (0.00s)
+    --- PASS: TestAdaptiveScoreSamplingPreservesFilteringAndFallback/all_cooling (0.00s)
+    --- PASS: TestAdaptiveScoreSamplingPreservesFilteringAndFallback/filtered_all_cooling (0.00s)
+FAIL
+FAIL	github.com/alibaba/higress/plugins/wasm-go/extensions/ai-load-balancer/cluster_metrics	4.098s
+FAIL
