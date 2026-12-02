@@ -1,0 +1,58 @@
+{
+  "requests": 84,
+  "broken_logged_arguments": 18,
+  "correct_plugin_controls": 24,
+  "bypass_requests": 42,
+  "groups": [
+    {
+      "label": "discovery-1",
+      "requests": 42,
+      "broken_logged_arguments": 9,
+      "correct_plugin_controls": 12,
+      "metrics": {
+        "wasm.envoy.wasm.runtime.v8.plugin.ai-statistics.crash": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.ai-statistics.crash_total": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.ai-statistics.rebuild_explicit_total": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.ai-statistics.rebuild_memory_total": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.ai-statistics.rebuild_total": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.ai-statistics.worker_fail_open_skip_total": 0
+      },
+      "cleanup": {
+        "container_absent": true,
+        "ports_closed": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "thread_stopped": true
+      }
+    },
+    {
+      "label": "discovery-2",
+      "requests": 42,
+      "broken_logged_arguments": 9,
+      "correct_plugin_controls": 12,
+      "metrics": {
+        "wasm.envoy.wasm.runtime.v8.plugin.ai-statistics.crash": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.ai-statistics.crash_total": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.ai-statistics.rebuild_explicit_total": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.ai-statistics.rebuild_memory_total": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.ai-statistics.rebuild_total": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.ai-statistics.worker_fail_open_skip_total": 0
+      },
+      "cleanup": {
+        "container_absent": true,
+        "ports_closed": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "thread_stopped": true
+      }
+    }
+  ],
+  "all_discovery_assertions_passed": true,
+  "scope": "unmodified upstream, fixed HTTP SSE fixture; no real model, no fix/acceptance claim"
+}

@@ -1,0 +1,2480 @@
+[
+  {
+    "id": "discovery-2-empty-standard-bypass-0",
+    "case": "empty-standard",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 869,
+    "sha256": "4a6b7872a8ce839fdf18156ce4ab8ec0e027769853f9dfdbc94cdf599f9edf76",
+    "elapsed_ns": 23418474,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:18 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "869"
+      ],
+      [
+        "req-cost-time",
+        "14"
+      ],
+      [
+        "req-arrive-time",
+        "1796179518361"
+      ],
+      [
+        "resp-start-time",
+        "1796179518376"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "13"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "15",
+      "value": null
+    }
+  },
+  {
+    "id": "discovery-2-empty-standard-bypass-1",
+    "case": "empty-standard",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 869,
+    "sha256": "4a6b7872a8ce839fdf18156ce4ab8ec0e027769853f9dfdbc94cdf599f9edf76",
+    "elapsed_ns": 6072276,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:18 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "869"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796179518381"
+      ],
+      [
+        "resp-start-time",
+        "1796179518383"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "2",
+      "value": null
+    }
+  },
+  {
+    "id": "discovery-2-empty-standard-bypass-2",
+    "case": "empty-standard",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 869,
+    "sha256": "4a6b7872a8ce839fdf18156ce4ab8ec0e027769853f9dfdbc94cdf599f9edf76",
+    "elapsed_ns": 7272884,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:18 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "869"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796179518389"
+      ],
+      [
+        "resp-start-time",
+        "1796179518391"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "2",
+      "value": null
+    }
+  },
+  {
+    "id": "discovery-2-empty-standard-plugin-0",
+    "case": "empty-standard",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 869,
+    "sha256": "4a6b7872a8ce839fdf18156ce4ab8ec0e027769853f9dfdbc94cdf599f9edf76",
+    "elapsed_ns": 16007623,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:18 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "869"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796179518398"
+      ],
+      [
+        "resp-start-time",
+        "1796179518401"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "9",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 4,
+        "llm_service_duration": 7,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-1",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{}{\"city\":\"Beijing\"}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "discovery-2-empty-standard-plugin-1",
+    "case": "empty-standard",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 869,
+    "sha256": "4a6b7872a8ce839fdf18156ce4ab8ec0e027769853f9dfdbc94cdf599f9edf76",
+    "elapsed_ns": 8173586,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:18 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "869"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796179518411"
+      ],
+      [
+        "resp-start-time",
+        "1796179518414"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "5",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 3,
+        "llm_service_duration": 4,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-1",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{}{\"city\":\"Beijing\"}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "discovery-2-empty-standard-plugin-2",
+    "case": "empty-standard",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 869,
+    "sha256": "4a6b7872a8ce839fdf18156ce4ab8ec0e027769853f9dfdbc94cdf599f9edf76",
+    "elapsed_ns": 9757761,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:18 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "869"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796179518419"
+      ],
+      [
+        "resp-start-time",
+        "1796179518423"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "7",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 4,
+        "llm_service_duration": 6,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-1",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{}{\"city\":\"Beijing\"}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "discovery-2-empty-fragmented-bypass-0",
+    "case": "empty-fragmented",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 869,
+    "sha256": "4a6b7872a8ce839fdf18156ce4ab8ec0e027769853f9dfdbc94cdf599f9edf76",
+    "elapsed_ns": 133416392,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:18 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "869"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796179518433"
+      ],
+      [
+        "resp-start-time",
+        "1796179518435"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "127",
+      "value": null
+    }
+  },
+  {
+    "id": "discovery-2-empty-fragmented-bypass-1",
+    "case": "empty-fragmented",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 869,
+    "sha256": "4a6b7872a8ce839fdf18156ce4ab8ec0e027769853f9dfdbc94cdf599f9edf76",
+    "elapsed_ns": 135765174,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:18 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "869"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796179518568"
+      ],
+      [
+        "resp-start-time",
+        "1796179518571"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "130",
+      "value": null
+    }
+  },
+  {
+    "id": "discovery-2-empty-fragmented-bypass-2",
+    "case": "empty-fragmented",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 869,
+    "sha256": "4a6b7872a8ce839fdf18156ce4ab8ec0e027769853f9dfdbc94cdf599f9edf76",
+    "elapsed_ns": 130941894,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:18 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "869"
+      ],
+      [
+        "req-cost-time",
+        "6"
+      ],
+      [
+        "req-arrive-time",
+        "1796179518701"
+      ],
+      [
+        "resp-start-time",
+        "1796179518708"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "6"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "128",
+      "value": null
+    }
+  },
+  {
+    "id": "discovery-2-empty-fragmented-plugin-0",
+    "case": "empty-fragmented",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 869,
+    "sha256": "4a6b7872a8ce839fdf18156ce4ab8ec0e027769853f9dfdbc94cdf599f9edf76",
+    "elapsed_ns": 127688699,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:18 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "869"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796179518833"
+      ],
+      [
+        "resp-start-time",
+        "1796179518837"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "3"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "123",
+      "value": {
+        "api": "-",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 4,
+        "llm_service_duration": 122,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-1",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{}{\"city\":\"Beijing\"}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "discovery-2-empty-fragmented-plugin-1",
+    "case": "empty-fragmented",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 869,
+    "sha256": "4a6b7872a8ce839fdf18156ce4ab8ec0e027769853f9dfdbc94cdf599f9edf76",
+    "elapsed_ns": 135172474,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:18 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "869"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796179518961"
+      ],
+      [
+        "resp-start-time",
+        "1796179518964"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "132",
+      "value": {
+        "api": "-",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 4,
+        "llm_service_duration": 132,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-1",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{}{\"city\":\"Beijing\"}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "discovery-2-empty-fragmented-plugin-2",
+    "case": "empty-fragmented",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 869,
+    "sha256": "4a6b7872a8ce839fdf18156ce4ab8ec0e027769853f9dfdbc94cdf599f9edf76",
+    "elapsed_ns": 132793033,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "869"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519096"
+      ],
+      [
+        "resp-start-time",
+        "1796179519098"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "130",
+      "value": {
+        "api": "-",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 2,
+        "llm_service_duration": 129,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-1",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{}{\"city\":\"Beijing\"}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "discovery-2-empty-dataonly-bypass-0",
+    "case": "empty-dataonly",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 700,
+    "sha256": "c5bbbca2c08fbb41513bae684490df1671957dc4daf33fec85e9a90944e51130",
+    "elapsed_ns": 12822532,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "700"
+      ],
+      [
+        "req-cost-time",
+        "8"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519232"
+      ],
+      [
+        "resp-start-time",
+        "1796179519240"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "8"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "8",
+      "value": null
+    }
+  },
+  {
+    "id": "discovery-2-empty-dataonly-bypass-1",
+    "case": "empty-dataonly",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 700,
+    "sha256": "c5bbbca2c08fbb41513bae684490df1671957dc4daf33fec85e9a90944e51130",
+    "elapsed_ns": 8372613,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "700"
+      ],
+      [
+        "req-cost-time",
+        "4"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519244"
+      ],
+      [
+        "resp-start-time",
+        "1796179519249"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "5",
+      "value": null
+    }
+  },
+  {
+    "id": "discovery-2-empty-dataonly-bypass-2",
+    "case": "empty-dataonly",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 700,
+    "sha256": "c5bbbca2c08fbb41513bae684490df1671957dc4daf33fec85e9a90944e51130",
+    "elapsed_ns": 8649525,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "700"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519254"
+      ],
+      [
+        "resp-start-time",
+        "1796179519258"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "3",
+      "value": null
+    }
+  },
+  {
+    "id": "discovery-2-empty-dataonly-plugin-0",
+    "case": "empty-dataonly",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 700,
+    "sha256": "c5bbbca2c08fbb41513bae684490df1671957dc4daf33fec85e9a90944e51130",
+    "elapsed_ns": 12171873,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "700"
+      ],
+      [
+        "req-cost-time",
+        "4"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519262"
+      ],
+      [
+        "resp-start-time",
+        "1796179519266"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "3"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "7",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 4,
+        "llm_service_duration": 6,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-1",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{}{\"city\":\"Beijing\"}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "discovery-2-empty-dataonly-plugin-1",
+    "case": "empty-dataonly",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 700,
+    "sha256": "c5bbbca2c08fbb41513bae684490df1671957dc4daf33fec85e9a90944e51130",
+    "elapsed_ns": 10327282,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "700"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519275"
+      ],
+      [
+        "resp-start-time",
+        "1796179519277"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "6",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 4,
+        "llm_service_duration": 6,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-1",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{}{\"city\":\"Beijing\"}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "discovery-2-empty-dataonly-plugin-2",
+    "case": "empty-dataonly",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 700,
+    "sha256": "c5bbbca2c08fbb41513bae684490df1671957dc4daf33fec85e9a90944e51130",
+    "elapsed_ns": 11716454,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "700"
+      ],
+      [
+        "req-cost-time",
+        "6"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519284"
+      ],
+      [
+        "resp-start-time",
+        "1796179519290"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "8",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 4,
+        "llm_service_duration": 6,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-1",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{}{\"city\":\"Beijing\"}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "discovery-2-missing-standard-bypass-0",
+    "case": "missing-standard",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 858,
+    "sha256": "963976b31b34cbf4b2d426381d5e946fc25ca66ea3ba0882220fea8213588717",
+    "elapsed_ns": 17512769,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "858"
+      ],
+      [
+        "req-cost-time",
+        "10"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519300"
+      ],
+      [
+        "resp-start-time",
+        "1796179519311"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "10"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "10",
+      "value": null
+    }
+  },
+  {
+    "id": "discovery-2-missing-standard-bypass-1",
+    "case": "missing-standard",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 858,
+    "sha256": "963976b31b34cbf4b2d426381d5e946fc25ca66ea3ba0882220fea8213588717",
+    "elapsed_ns": 6092944,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "858"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519315"
+      ],
+      [
+        "resp-start-time",
+        "1796179519317"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "3",
+      "value": null
+    }
+  },
+  {
+    "id": "discovery-2-missing-standard-bypass-2",
+    "case": "missing-standard",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 858,
+    "sha256": "963976b31b34cbf4b2d426381d5e946fc25ca66ea3ba0882220fea8213588717",
+    "elapsed_ns": 5882326,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "858"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519321"
+      ],
+      [
+        "resp-start-time",
+        "1796179519324"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "2",
+      "value": null
+    }
+  },
+  {
+    "id": "discovery-2-missing-standard-plugin-0",
+    "case": "missing-standard",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 858,
+    "sha256": "963976b31b34cbf4b2d426381d5e946fc25ca66ea3ba0882220fea8213588717",
+    "elapsed_ns": 12103923,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "858"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519331"
+      ],
+      [
+        "resp-start-time",
+        "1796179519334"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "5",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 3,
+        "llm_service_duration": 5,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-1",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"city\":\"Beijing\"}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "discovery-2-missing-standard-plugin-1",
+    "case": "missing-standard",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 858,
+    "sha256": "963976b31b34cbf4b2d426381d5e946fc25ca66ea3ba0882220fea8213588717",
+    "elapsed_ns": 7763880,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "858"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519340"
+      ],
+      [
+        "resp-start-time",
+        "1796179519342"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "5",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 2,
+        "llm_service_duration": 4,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-1",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"city\":\"Beijing\"}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "discovery-2-missing-standard-plugin-2",
+    "case": "missing-standard",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 858,
+    "sha256": "963976b31b34cbf4b2d426381d5e946fc25ca66ea3ba0882220fea8213588717",
+    "elapsed_ns": 9366449,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "858"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519348"
+      ],
+      [
+        "resp-start-time",
+        "1796179519350"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "5",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 2,
+        "llm_service_duration": 4,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-1",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"city\":\"Beijing\"}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "discovery-2-complete-standard-bypass-0",
+    "case": "complete-standard",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 605,
+    "sha256": "ecb5d3156d6a1bcead641083b5483a3359d83c3a20f28e6d1fe1fdeb35872115",
+    "elapsed_ns": 6030711,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "605"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519359"
+      ],
+      [
+        "resp-start-time",
+        "1796179519362"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "2",
+      "value": null
+    }
+  },
+  {
+    "id": "discovery-2-complete-standard-bypass-1",
+    "case": "complete-standard",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 605,
+    "sha256": "ecb5d3156d6a1bcead641083b5483a3359d83c3a20f28e6d1fe1fdeb35872115",
+    "elapsed_ns": 15933566,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "605"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519375"
+      ],
+      [
+        "resp-start-time",
+        "1796179519378"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "3",
+      "value": null
+    }
+  },
+  {
+    "id": "discovery-2-complete-standard-bypass-2",
+    "case": "complete-standard",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 605,
+    "sha256": "ecb5d3156d6a1bcead641083b5483a3359d83c3a20f28e6d1fe1fdeb35872115",
+    "elapsed_ns": 8186134,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "605"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519381"
+      ],
+      [
+        "resp-start-time",
+        "1796179519384"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "2",
+      "value": null
+    }
+  },
+  {
+    "id": "discovery-2-complete-standard-plugin-0",
+    "case": "complete-standard",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 605,
+    "sha256": "ecb5d3156d6a1bcead641083b5483a3359d83c3a20f28e6d1fe1fdeb35872115",
+    "elapsed_ns": 12573094,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "605"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519393"
+      ],
+      [
+        "resp-start-time",
+        "1796179519397"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "6",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 3,
+        "llm_service_duration": 5,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-1",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"city\":\"Beijing\"}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "discovery-2-complete-standard-plugin-1",
+    "case": "complete-standard",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 605,
+    "sha256": "ecb5d3156d6a1bcead641083b5483a3359d83c3a20f28e6d1fe1fdeb35872115",
+    "elapsed_ns": 10298487,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "605"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519406"
+      ],
+      [
+        "resp-start-time",
+        "1796179519410"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "5",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 3,
+        "llm_service_duration": 4,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-1",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"city\":\"Beijing\"}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "discovery-2-complete-standard-plugin-2",
+    "case": "complete-standard",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 605,
+    "sha256": "ecb5d3156d6a1bcead641083b5483a3359d83c3a20f28e6d1fe1fdeb35872115",
+    "elapsed_ns": 14452711,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "605"
+      ],
+      [
+        "req-cost-time",
+        "5"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519416"
+      ],
+      [
+        "resp-start-time",
+        "1796179519421"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "4"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "11",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 5,
+        "llm_service_duration": 10,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-1",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"city\":\"Beijing\"}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "discovery-2-openai-standard-bypass-0",
+    "case": "openai-standard",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 329,
+    "sha256": "d3092364ba18a404d1be627278b9ae05571090cc6bebba8c3dadcd0862f1648d",
+    "elapsed_ns": 9315969,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "329"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519434"
+      ],
+      [
+        "resp-start-time",
+        "1796179519437"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "3"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "3",
+      "value": null
+    }
+  },
+  {
+    "id": "discovery-2-openai-standard-bypass-1",
+    "case": "openai-standard",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 329,
+    "sha256": "d3092364ba18a404d1be627278b9ae05571090cc6bebba8c3dadcd0862f1648d",
+    "elapsed_ns": 6595794,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "329"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519442"
+      ],
+      [
+        "resp-start-time",
+        "1796179519445"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "3",
+      "value": null
+    }
+  },
+  {
+    "id": "discovery-2-openai-standard-bypass-2",
+    "case": "openai-standard",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 329,
+    "sha256": "d3092364ba18a404d1be627278b9ae05571090cc6bebba8c3dadcd0862f1648d",
+    "elapsed_ns": 6825733,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "329"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519448"
+      ],
+      [
+        "resp-start-time",
+        "1796179519451"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "4",
+      "value": null
+    }
+  },
+  {
+    "id": "discovery-2-openai-standard-plugin-0",
+    "case": "openai-standard",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 329,
+    "sha256": "d3092364ba18a404d1be627278b9ae05571090cc6bebba8c3dadcd0862f1648d",
+    "elapsed_ns": 12092375,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "329"
+      ],
+      [
+        "req-cost-time",
+        "4"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519458"
+      ],
+      [
+        "resp-start-time",
+        "1796179519462"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "3"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "6",
+      "value": {
+        "api": "-",
+        "chat_id": "chat-verify",
+        "chat_round": 1,
+        "llm_first_token_duration": 4,
+        "llm_service_duration": 5,
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-1",
+            "type": "function",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"city\":\"Beijing\"}"
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "discovery-2-openai-standard-plugin-1",
+    "case": "openai-standard",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 329,
+    "sha256": "d3092364ba18a404d1be627278b9ae05571090cc6bebba8c3dadcd0862f1648d",
+    "elapsed_ns": 12324744,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "329"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519473"
+      ],
+      [
+        "resp-start-time",
+        "1796179519476"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "4",
+      "value": {
+        "api": "-",
+        "chat_id": "chat-verify",
+        "chat_round": 1,
+        "llm_first_token_duration": 3,
+        "llm_service_duration": 3,
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-1",
+            "type": "function",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"city\":\"Beijing\"}"
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "discovery-2-openai-standard-plugin-2",
+    "case": "openai-standard",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 329,
+    "sha256": "d3092364ba18a404d1be627278b9ae05571090cc6bebba8c3dadcd0862f1648d",
+    "elapsed_ns": 13167310,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "329"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519480"
+      ],
+      [
+        "resp-start-time",
+        "1796179519484"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "10",
+      "value": {
+        "api": "-",
+        "chat_id": "chat-verify",
+        "chat_round": 1,
+        "llm_first_token_duration": 3,
+        "llm_service_duration": 4,
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-1",
+            "type": "function",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"city\":\"Beijing\"}"
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "discovery-2-noop-standard-bypass-0",
+    "case": "noop-standard",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 589,
+    "sha256": "8a401b92469a28363ee261e1118a7d753ed55ca119798bce8fa036d640c7d8dd",
+    "elapsed_ns": 12366936,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "589"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519499"
+      ],
+      [
+        "resp-start-time",
+        "1796179519502"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "3",
+      "value": null
+    }
+  },
+  {
+    "id": "discovery-2-noop-standard-bypass-1",
+    "case": "noop-standard",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 589,
+    "sha256": "8a401b92469a28363ee261e1118a7d753ed55ca119798bce8fa036d640c7d8dd",
+    "elapsed_ns": 6272425,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "589"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519510"
+      ],
+      [
+        "resp-start-time",
+        "1796179519512"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "2",
+      "value": null
+    }
+  },
+  {
+    "id": "discovery-2-noop-standard-bypass-2",
+    "case": "noop-standard",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 589,
+    "sha256": "8a401b92469a28363ee261e1118a7d753ed55ca119798bce8fa036d640c7d8dd",
+    "elapsed_ns": 13004819,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "589"
+      ],
+      [
+        "req-cost-time",
+        "9"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519515"
+      ],
+      [
+        "resp-start-time",
+        "1796179519524"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "8"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "9",
+      "value": null
+    }
+  },
+  {
+    "id": "discovery-2-noop-standard-plugin-0",
+    "case": "noop-standard",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 589,
+    "sha256": "8a401b92469a28363ee261e1118a7d753ed55ca119798bce8fa036d640c7d8dd",
+    "elapsed_ns": 15306617,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "589"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519531"
+      ],
+      [
+        "resp-start-time",
+        "1796179519535"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "7",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 4,
+        "llm_service_duration": 6,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-1",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "discovery-2-noop-standard-plugin-1",
+    "case": "noop-standard",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 589,
+    "sha256": "8a401b92469a28363ee261e1118a7d753ed55ca119798bce8fa036d640c7d8dd",
+    "elapsed_ns": 10028927,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "589"
+      ],
+      [
+        "req-cost-time",
+        "4"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519545"
+      ],
+      [
+        "resp-start-time",
+        "1796179519549"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "3"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "6",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 4,
+        "llm_service_duration": 5,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-1",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "discovery-2-noop-standard-plugin-2",
+    "case": "noop-standard",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 589,
+    "sha256": "8a401b92469a28363ee261e1118a7d753ed55ca119798bce8fa036d640c7d8dd",
+    "elapsed_ns": 15529638,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 02 Dec 2026 02:45:19 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "589"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796179519559"
+      ],
+      [
+        "resp-start-time",
+        "1796179519563"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "6",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 3,
+        "llm_service_duration": 5,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-1",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  }
+]
