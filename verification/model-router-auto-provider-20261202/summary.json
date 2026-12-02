@@ -1,0 +1,62 @@
+{
+  "requests": 54,
+  "auto_missing_provider": 24,
+  "explicit_controls": 12,
+  "bypass_controls": 18,
+  "groups": [
+    {
+      "label": "discovery-1",
+      "requests": 27,
+      "auto_missing_provider": 12,
+      "explicit_controls": 6,
+      "bypass": 9,
+      "metrics": {
+        "wasm.envoy.wasm.runtime.v8.plugin.model-router.crash": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.model-router.crash_total": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.model-router.rebuild_explicit_total": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.model-router.rebuild_memory_total": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.model-router.rebuild_total": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.model-router.worker_fail_open_skip_total": 0
+      },
+      "cleanup": {
+        "container_absent": true,
+        "thread_stopped": true,
+        "ports_closed": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "label": "discovery-2",
+      "requests": 27,
+      "auto_missing_provider": 12,
+      "explicit_controls": 6,
+      "bypass": 9,
+      "metrics": {
+        "wasm.envoy.wasm.runtime.v8.plugin.model-router.crash": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.model-router.crash_total": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.model-router.rebuild_explicit_total": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.model-router.rebuild_memory_total": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.model-router.rebuild_total": 0,
+        "wasm.envoy.wasm.runtime.v8.plugin.model-router.worker_fail_open_skip_total": 0
+      },
+      "cleanup": {
+        "container_absent": true,
+        "thread_stopped": true,
+        "ports_closed": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    }
+  ],
+  "all_discovery_assertions_passed": true,
+  "scope": "fixed HTTP echo, no real model/provider service, no production fix"
+}

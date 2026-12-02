@@ -1,0 +1,106 @@
+[
+  {
+    "args": [
+      "docker",
+      "run",
+      "-d",
+      "--name",
+      "higress-auto-provider-1ea984022e37",
+      "--cpus",
+      "1",
+      "--memory",
+      "768m",
+      "-p",
+      "127.0.0.1::10000",
+      "-p",
+      "127.0.0.1::10001",
+      "-p",
+      "127.0.0.1::10002",
+      "-p",
+      "127.0.0.1::15000",
+      "-v",
+      "<verification-root>/runtime/discovery-2:/lab:ro",
+      "--entrypoint",
+      "/usr/local/bin/envoy",
+      "higress-registry.cn-hangzhou.cr.aliyuncs.com/higress/gateway@sha256:a82de493902012ce6b555ecb2244156f3c73824474d67549144a7efa334d0299",
+      "-c",
+      "/lab/envoy.json",
+      "--concurrency",
+      "1",
+      "--file-flush-interval-msec",
+      "100"
+    ],
+    "exit": 0,
+    "stdout": "a62cc029968d3079841be83fc18785b5cdbe9a3bf6007e57527d69f8c2c0a309\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "docker",
+      "port",
+      "higress-auto-provider-1ea984022e37",
+      "10000/tcp"
+    ],
+    "exit": 0,
+    "stdout": "127.0.0.1:54168\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "docker",
+      "port",
+      "higress-auto-provider-1ea984022e37",
+      "10001/tcp"
+    ],
+    "exit": 0,
+    "stdout": "127.0.0.1:54166\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "docker",
+      "port",
+      "higress-auto-provider-1ea984022e37",
+      "10002/tcp"
+    ],
+    "exit": 0,
+    "stdout": "127.0.0.1:54165\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "docker",
+      "port",
+      "higress-auto-provider-1ea984022e37",
+      "15000/tcp"
+    ],
+    "exit": 0,
+    "stdout": "127.0.0.1:54167\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "docker",
+      "rm",
+      "-f",
+      "higress-auto-provider-1ea984022e37"
+    ],
+    "exit": 0,
+    "stdout": "higress-auto-provider-1ea984022e37\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "docker",
+      "ps",
+      "-a",
+      "--filter",
+      "name=^/higress-auto-provider-1ea984022e37$",
+      "--format",
+      "{{.Names}}"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+]

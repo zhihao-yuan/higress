@@ -1,0 +1,21 @@
+{
+  "args": [
+    "<home>/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/bin/go",
+    "build",
+    "-mod=readonly",
+    "-buildvcs=false",
+    "-trimpath",
+    "-buildmode=c-shared",
+    "-o",
+    "<verification-root>/model-router.wasm",
+    "."
+  ],
+  "env": {
+    "GOTOOLCHAIN": "go1.24.7",
+    "GOWORK": "off",
+    "GOOS": "wasip1",
+    "GOARCH": "wasm"
+  },
+  "source": "1fda0ef603d4180d9cb91d02215a1adcfadcdaa6",
+  "exit": 0
+}

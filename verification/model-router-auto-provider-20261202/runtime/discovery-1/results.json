@@ -1,0 +1,785 @@
+[
+  {
+    "id": "discovery-1-explicit-strip-0",
+    "case": "explicit",
+    "mode": "strip",
+    "status": 200,
+    "request": {
+      "model": "acme/basic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hello"
+        }
+      ]
+    },
+    "upstream": {
+      "id": "discovery-1-explicit-strip-0",
+      "body": {
+        "model": "basic",
+        "messages": [
+          {
+            "role": "user",
+            "content": "hello"
+          }
+        ]
+      },
+      "provider": "acme",
+      "model_header": "acme/basic"
+    }
+  },
+  {
+    "id": "discovery-1-explicit-strip-1",
+    "case": "explicit",
+    "mode": "strip",
+    "status": 200,
+    "request": {
+      "model": "acme/basic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hello"
+        }
+      ]
+    },
+    "upstream": {
+      "id": "discovery-1-explicit-strip-1",
+      "body": {
+        "model": "basic",
+        "messages": [
+          {
+            "role": "user",
+            "content": "hello"
+          }
+        ]
+      },
+      "provider": "acme",
+      "model_header": "acme/basic"
+    }
+  },
+  {
+    "id": "discovery-1-explicit-strip-2",
+    "case": "explicit",
+    "mode": "strip",
+    "status": 200,
+    "request": {
+      "model": "acme/basic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hello"
+        }
+      ]
+    },
+    "upstream": {
+      "id": "discovery-1-explicit-strip-2",
+      "body": {
+        "model": "basic",
+        "messages": [
+          {
+            "role": "user",
+            "content": "hello"
+          }
+        ]
+      },
+      "provider": "acme",
+      "model_header": "acme/basic"
+    }
+  },
+  {
+    "id": "discovery-1-explicit-keep-0",
+    "case": "explicit",
+    "mode": "keep",
+    "status": 200,
+    "request": {
+      "model": "acme/basic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hello"
+        }
+      ]
+    },
+    "upstream": {
+      "id": "discovery-1-explicit-keep-0",
+      "body": {
+        "model": "acme/basic",
+        "messages": [
+          {
+            "role": "user",
+            "content": "hello"
+          }
+        ]
+      },
+      "provider": "acme",
+      "model_header": "acme/basic"
+    }
+  },
+  {
+    "id": "discovery-1-explicit-keep-1",
+    "case": "explicit",
+    "mode": "keep",
+    "status": 200,
+    "request": {
+      "model": "acme/basic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hello"
+        }
+      ]
+    },
+    "upstream": {
+      "id": "discovery-1-explicit-keep-1",
+      "body": {
+        "model": "acme/basic",
+        "messages": [
+          {
+            "role": "user",
+            "content": "hello"
+          }
+        ]
+      },
+      "provider": "acme",
+      "model_header": "acme/basic"
+    }
+  },
+  {
+    "id": "discovery-1-explicit-keep-2",
+    "case": "explicit",
+    "mode": "keep",
+    "status": 200,
+    "request": {
+      "model": "acme/basic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hello"
+        }
+      ]
+    },
+    "upstream": {
+      "id": "discovery-1-explicit-keep-2",
+      "body": {
+        "model": "acme/basic",
+        "messages": [
+          {
+            "role": "user",
+            "content": "hello"
+          }
+        ]
+      },
+      "provider": "acme",
+      "model_header": "acme/basic"
+    }
+  },
+  {
+    "id": "discovery-1-explicit-bypass-0",
+    "case": "explicit",
+    "mode": "bypass",
+    "status": 200,
+    "request": {
+      "model": "acme/basic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hello"
+        }
+      ]
+    },
+    "upstream": {
+      "id": "discovery-1-explicit-bypass-0",
+      "body": {
+        "model": "acme/basic",
+        "messages": [
+          {
+            "role": "user",
+            "content": "hello"
+          }
+        ]
+      },
+      "provider": null,
+      "model_header": null
+    }
+  },
+  {
+    "id": "discovery-1-explicit-bypass-1",
+    "case": "explicit",
+    "mode": "bypass",
+    "status": 200,
+    "request": {
+      "model": "acme/basic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hello"
+        }
+      ]
+    },
+    "upstream": {
+      "id": "discovery-1-explicit-bypass-1",
+      "body": {
+        "model": "acme/basic",
+        "messages": [
+          {
+            "role": "user",
+            "content": "hello"
+          }
+        ]
+      },
+      "provider": null,
+      "model_header": null
+    }
+  },
+  {
+    "id": "discovery-1-explicit-bypass-2",
+    "case": "explicit",
+    "mode": "bypass",
+    "status": 200,
+    "request": {
+      "model": "acme/basic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hello"
+        }
+      ]
+    },
+    "upstream": {
+      "id": "discovery-1-explicit-bypass-2",
+      "body": {
+        "model": "acme/basic",
+        "messages": [
+          {
+            "role": "user",
+            "content": "hello"
+          }
+        ]
+      },
+      "provider": null,
+      "model_header": null
+    }
+  },
+  {
+    "id": "discovery-1-auto-rule-strip-0",
+    "case": "auto-rule",
+    "mode": "strip",
+    "status": 200,
+    "request": {
+      "model": "higress/auto",
+      "messages": [
+        {
+          "role": "user",
+          "content": "code please"
+        }
+      ]
+    },
+    "upstream": {
+      "id": "discovery-1-auto-rule-strip-0",
+      "body": {
+        "model": "acme/coder",
+        "messages": [
+          {
+            "role": "user",
+            "content": "code please"
+          }
+        ]
+      },
+      "provider": null,
+      "model_header": "acme/coder"
+    }
+  },
+  {
+    "id": "discovery-1-auto-rule-strip-1",
+    "case": "auto-rule",
+    "mode": "strip",
+    "status": 200,
+    "request": {
+      "model": "higress/auto",
+      "messages": [
+        {
+          "role": "user",
+          "content": "code please"
+        }
+      ]
+    },
+    "upstream": {
+      "id": "discovery-1-auto-rule-strip-1",
+      "body": {
+        "model": "acme/coder",
+        "messages": [
+          {
+            "role": "user",
+            "content": "code please"
+          }
+        ]
+      },
+      "provider": null,
+      "model_header": "acme/coder"
+    }
+  },
+  {
+    "id": "discovery-1-auto-rule-strip-2",
+    "case": "auto-rule",
+    "mode": "strip",
+    "status": 200,
+    "request": {
+      "model": "higress/auto",
+      "messages": [
+        {
+          "role": "user",
+          "content": "code please"
+        }
+      ]
+    },
+    "upstream": {
+      "id": "discovery-1-auto-rule-strip-2",
+      "body": {
+        "model": "acme/coder",
+        "messages": [
+          {
+            "role": "user",
+            "content": "code please"
+          }
+        ]
+      },
+      "provider": null,
+      "model_header": "acme/coder"
+    }
+  },
+  {
+    "id": "discovery-1-auto-rule-keep-0",
+    "case": "auto-rule",
+    "mode": "keep",
+    "status": 200,
+    "request": {
+      "model": "higress/auto",
+      "messages": [
+        {
+          "role": "user",
+          "content": "code please"
+        }
+      ]
+    },
+    "upstream": {
+      "id": "discovery-1-auto-rule-keep-0",
+      "body": {
+        "model": "acme/coder",
+        "messages": [
+          {
+            "role": "user",
+            "content": "code please"
+          }
+        ]
+      },
+      "provider": null,
+      "model_header": "acme/coder"
+    }
+  },
+  {
+    "id": "discovery-1-auto-rule-keep-1",
+    "case": "auto-rule",
+    "mode": "keep",
+    "status": 200,
+    "request": {
+      "model": "higress/auto",
+      "messages": [
+        {
+          "role": "user",
+          "content": "code please"
+        }
+      ]
+    },
+    "upstream": {
+      "id": "discovery-1-auto-rule-keep-1",
+      "body": {
+        "model": "acme/coder",
+        "messages": [
+          {
+            "role": "user",
+            "content": "code please"
+          }
+        ]
+      },
+      "provider": null,
+      "model_header": "acme/coder"
+    }
+  },
+  {
+    "id": "discovery-1-auto-rule-keep-2",
+    "case": "auto-rule",
+    "mode": "keep",
+    "status": 200,
+    "request": {
+      "model": "higress/auto",
+      "messages": [
+        {
+          "role": "user",
+          "content": "code please"
+        }
+      ]
+    },
+    "upstream": {
+      "id": "discovery-1-auto-rule-keep-2",
+      "body": {
+        "model": "acme/coder",
+        "messages": [
+          {
+            "role": "user",
+            "content": "code please"
+          }
+        ]
+      },
+      "provider": null,
+      "model_header": "acme/coder"
+    }
+  },
+  {
+    "id": "discovery-1-auto-rule-bypass-0",
+    "case": "auto-rule",
+    "mode": "bypass",
+    "status": 200,
+    "request": {
+      "model": "higress/auto",
+      "messages": [
+        {
+          "role": "user",
+          "content": "code please"
+        }
+      ]
+    },
+    "upstream": {
+      "id": "discovery-1-auto-rule-bypass-0",
+      "body": {
+        "model": "higress/auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "code please"
+          }
+        ]
+      },
+      "provider": null,
+      "model_header": null
+    }
+  },
+  {
+    "id": "discovery-1-auto-rule-bypass-1",
+    "case": "auto-rule",
+    "mode": "bypass",
+    "status": 200,
+    "request": {
+      "model": "higress/auto",
+      "messages": [
+        {
+          "role": "user",
+          "content": "code please"
+        }
+      ]
+    },
+    "upstream": {
+      "id": "discovery-1-auto-rule-bypass-1",
+      "body": {
+        "model": "higress/auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "code please"
+          }
+        ]
+      },
+      "provider": null,
+      "model_header": null
+    }
+  },
+  {
+    "id": "discovery-1-auto-rule-bypass-2",
+    "case": "auto-rule",
+    "mode": "bypass",
+    "status": 200,
+    "request": {
+      "model": "higress/auto",
+      "messages": [
+        {
+          "role": "user",
+          "content": "code please"
+        }
+      ]
+    },
+    "upstream": {
+      "id": "discovery-1-auto-rule-bypass-2",
+      "body": {
+        "model": "higress/auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "code please"
+          }
+        ]
+      },
+      "provider": null,
+      "model_header": null
+    }
+  },
+  {
+    "id": "discovery-1-auto-default-strip-0",
+    "case": "auto-default",
+    "mode": "strip",
+    "status": 200,
+    "request": {
+      "model": "higress/auto",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hello"
+        }
+      ]
+    },
+    "upstream": {
+      "id": "discovery-1-auto-default-strip-0",
+      "body": {
+        "model": "acme/basic",
+        "messages": [
+          {
+            "role": "user",
+            "content": "hello"
+          }
+        ]
+      },
+      "provider": null,
+      "model_header": "acme/basic"
+    }
+  },
+  {
+    "id": "discovery-1-auto-default-strip-1",
+    "case": "auto-default",
+    "mode": "strip",
+    "status": 200,
+    "request": {
+      "model": "higress/auto",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hello"
+        }
+      ]
+    },
+    "upstream": {
+      "id": "discovery-1-auto-default-strip-1",
+      "body": {
+        "model": "acme/basic",
+        "messages": [
+          {
+            "role": "user",
+            "content": "hello"
+          }
+        ]
+      },
+      "provider": null,
+      "model_header": "acme/basic"
+    }
+  },
+  {
+    "id": "discovery-1-auto-default-strip-2",
+    "case": "auto-default",
+    "mode": "strip",
+    "status": 200,
+    "request": {
+      "model": "higress/auto",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hello"
+        }
+      ]
+    },
+    "upstream": {
+      "id": "discovery-1-auto-default-strip-2",
+      "body": {
+        "model": "acme/basic",
+        "messages": [
+          {
+            "role": "user",
+            "content": "hello"
+          }
+        ]
+      },
+      "provider": null,
+      "model_header": "acme/basic"
+    }
+  },
+  {
+    "id": "discovery-1-auto-default-keep-0",
+    "case": "auto-default",
+    "mode": "keep",
+    "status": 200,
+    "request": {
+      "model": "higress/auto",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hello"
+        }
+      ]
+    },
+    "upstream": {
+      "id": "discovery-1-auto-default-keep-0",
+      "body": {
+        "model": "acme/basic",
+        "messages": [
+          {
+            "role": "user",
+            "content": "hello"
+          }
+        ]
+      },
+      "provider": null,
+      "model_header": "acme/basic"
+    }
+  },
+  {
+    "id": "discovery-1-auto-default-keep-1",
+    "case": "auto-default",
+    "mode": "keep",
+    "status": 200,
+    "request": {
+      "model": "higress/auto",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hello"
+        }
+      ]
+    },
+    "upstream": {
+      "id": "discovery-1-auto-default-keep-1",
+      "body": {
+        "model": "acme/basic",
+        "messages": [
+          {
+            "role": "user",
+            "content": "hello"
+          }
+        ]
+      },
+      "provider": null,
+      "model_header": "acme/basic"
+    }
+  },
+  {
+    "id": "discovery-1-auto-default-keep-2",
+    "case": "auto-default",
+    "mode": "keep",
+    "status": 200,
+    "request": {
+      "model": "higress/auto",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hello"
+        }
+      ]
+    },
+    "upstream": {
+      "id": "discovery-1-auto-default-keep-2",
+      "body": {
+        "model": "acme/basic",
+        "messages": [
+          {
+            "role": "user",
+            "content": "hello"
+          }
+        ]
+      },
+      "provider": null,
+      "model_header": "acme/basic"
+    }
+  },
+  {
+    "id": "discovery-1-auto-default-bypass-0",
+    "case": "auto-default",
+    "mode": "bypass",
+    "status": 200,
+    "request": {
+      "model": "higress/auto",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hello"
+        }
+      ]
+    },
+    "upstream": {
+      "id": "discovery-1-auto-default-bypass-0",
+      "body": {
+        "model": "higress/auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "hello"
+          }
+        ]
+      },
+      "provider": null,
+      "model_header": null
+    }
+  },
+  {
+    "id": "discovery-1-auto-default-bypass-1",
+    "case": "auto-default",
+    "mode": "bypass",
+    "status": 200,
+    "request": {
+      "model": "higress/auto",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hello"
+        }
+      ]
+    },
+    "upstream": {
+      "id": "discovery-1-auto-default-bypass-1",
+      "body": {
+        "model": "higress/auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "hello"
+          }
+        ]
+      },
+      "provider": null,
+      "model_header": null
+    }
+  },
+  {
+    "id": "discovery-1-auto-default-bypass-2",
+    "case": "auto-default",
+    "mode": "bypass",
+    "status": 200,
+    "request": {
+      "model": "higress/auto",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hello"
+        }
+      ]
+    },
+    "upstream": {
+      "id": "discovery-1-auto-default-bypass-2",
+      "body": {
+        "model": "higress/auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "hello"
+          }
+        ]
+      },
+      "provider": null,
+      "model_header": null
+    }
+  }
+]
