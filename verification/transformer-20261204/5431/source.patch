@@ -1,0 +1,242 @@
+diff --git a/plugins/wasm-go/extensions/transformer/README.md b/plugins/wasm-go/extensions/transformer/README.md
+index 5245bb446..392cd1628 100644
+--- a/plugins/wasm-go/extensions/transformer/README.md
++++ b/plugins/wasm-go/extensions/transformer/README.md
+@@ -69,7 +69,7 @@ description: 请求响应转换插件配置参考
+ | 操作类型      | key 字段含义 | value 字段含义     | 描述                                                                                                                                                                                                                                                                                    |
+ | :----: | :----: | :----: |---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+ | 删除 remove   | 目标 key     |无需设置| 若存在指定的 `key`，则删除；否则无操作                                                                                                                                                                                                                                                                |
+-| 重命名 rename | 目标 oldKey |新的 key 名称 newKey| 若存在指定的 `oldKey:value`，则将其键名重命名为 `newKey`，得到 `newKey:value`；否则无操作                                                                                                                                                                                                                      |
++| 重命名 rename | 目标 oldKey |新的 key 名称 newKey| 源键存在且源、目标不同时，将源值移到目标键并移除源键。头名不区分大小写，query 和 body 的键按配置字符串比较。同名或源键缺失时无操作。目标已存在时，headers、querys 和表单 body 将源值追加到目标已有值之后，JSON body 用源值覆盖目标。 |
+ | 更新 replace  | 目标 key |新的 value 值 newValue| 若存在指定的 `key:value`，则将其 value 更新为 `newValue`，得到 `key:newValue`；否则等效于 add 操作                                                                                                                                                                                                            |
+ | 添加 add      | 添加的 key | 添加的 value | 若不存在指定的 `key:value`，则添加；否则无操作                                                                                                                                                                                                                                                         |
+ | 追加 append   | 目标 key |追加的 value值 appendValue| 若存在指定的 `key:value`，则追加 appendValue 得到 `key:[value..., appendValue]`；否则相当于执行 add 操作，得到 `key:appendValue`                                                                                                                                                                               |
+@@ -79,6 +79,8 @@ description: 请求响应转换插件配置参考
+ 
+ 
+ 
++兼容性说明：旧版同名 `rename` 会删除源字段。这类规则现在保留原值。如果配置需要删除字段，请使用 `remove`。
++
+ ## 配置示例
+ 
+ ### 实现基于Body参数路由
+diff --git a/plugins/wasm-go/extensions/transformer/README_EN.md b/plugins/wasm-go/extensions/transformer/README_EN.md
+index 683413e18..56a15ce88 100644
+--- a/plugins/wasm-go/extensions/transformer/README_EN.md
++++ b/plugins/wasm-go/extensions/transformer/README_EN.md
+@@ -61,13 +61,15 @@ Note:
+ | Operation Type | Key Field Meaning | Value Field Meaning | Description |
+ | :----: | :----: | :----: | ------------------------------------------------------------ |
+ | Remove remove | Target key | Not required | If the specified `key` exists, delete it; otherwise, no operation |
+-| Rename rename | Target oldKey | New key name newKey | If the specified `oldKey:value` exists, rename its key to `newKey`, resulting in `newKey:value`; otherwise, no operation |
++| Rename rename | Target oldKey | New key name newKey | If the source exists and the keys differ, move the source value to the destination and remove the source. Header names are case-insensitive. Query and body keys are compared as configured. A same-key rename or a missing source is a no-op. If the destination exists, headers, query parameters, and form bodies append the source values. JSON bodies overwrite the destination value. |
+ | Replace replace | Target key | New value newValue | If the specified `key:value` exists, update its value to `newValue`, resulting in `key:newValue`; otherwise, it is equivalent to performing add operation |
+ | Add add | Added key | Added value | If the specified `key:value` does not exist, add it; otherwise, no operation |
+ | Append append | Target key | Appending value appendValue | If the specified `key:value` exists, append appendValue to get `key:[value..., appendValue]`; otherwise, it is equivalent to performing add operation, resulting in `key:appendValue`. |
+ | Map map | Mapping source fromKey | Mapping target toKey | If the specified `fromKey:fromValue` exists, map its value fromValue to the value of toKey, resulting in `toKey:fromValue`, while retaining `fromKey:fromValue` (note: if toKey already exists, its value will be overwritten); otherwise, no operation. |
+ | Deduplicate dedupe | Target key | Specified deduplication strategy strategy | `strategy` optional values include: <br>`RETAIN_UNIQUE`: Retain all unique values in order, e.g., `k1:[v1,v2,v3,v3,v2,v1]`, deduplication results in `k1:[v1,v2,v3]`. <br>`RETAIN_LAST`: Retain the last value, e.g., `k1:[v1,v2,v3]`, deduplication results in `k1:v3`. <br>`RETAIN_FIRST` (default): Retain the first value, e.g., `k1:[v1,v2,v3]`, deduplication results in `k1:v1`. <br>`SPLIT_AND_RETAIN_FIRST`: Split the value by comma and retain the first value, e.g., `k1:"v1,v2,v3"`, deduplication results in `k1:v1`. <br>`SPLIT_AND_RETAIN_LAST`: Split the value by comma and retain the last value, e.g., `k1:"v1,v2,v3"`, deduplication results in `k1:v3`. <br>(Note: When deduplication results in only one element v1, the key-value pair becomes `k1:v1`, not `k1:[v1]`.) |
+ 
++Compatibility note: Older versions deleted the source key on a same-key rename. These rules now preserve the source value. Use `remove` if your configuration needs to delete the field.
++
+ ## Configuration Example
+ 
+ ### Implement Routing Based on Body Parameters
+diff --git a/plugins/wasm-go/extensions/transformer/main.go b/plugins/wasm-go/extensions/transformer/main.go
+index 07163cd7d..1ec9edae5 100644
+--- a/plugins/wasm-go/extensions/transformer/main.go
++++ b/plugins/wasm-go/extensions/transformer/main.go
+@@ -924,6 +924,9 @@ func (h kvHandler) handle(host, path string, kvs map[string][]string, mapSourceD
+ 			// rename: 若指定 oldKey 不存在则无操作；否则将 oldKey 的值追加给 newKey，并删除 oldKey:value
+ 			for _, rename := range kvtOp.renameKvtGroup {
+ 				oldKey, newKey := rename.oldKey, rename.newKey
++				if oldKey == newKey {
++					continue
++				}
+ 				if ovs, ok := kvs[oldKey]; ok {
+ 					kvs[newKey] = append(kvs[newKey], ovs...)
+ 					delete(kvs, oldKey)
+@@ -1067,6 +1070,9 @@ func (h jsonHandler) handle(host, path string, oriData []byte, mapSourceData map
+ 			// rename: 若指定 oldKey 不存在则无操作；否则将 oldKey 的值追加给 newKey，并删除 oldKey:value
+ 			for _, rename := range kvtOp.renameKvtGroup {
+ 				oldKey, newKey := rename.oldKey, rename.newKey
++				if oldKey == newKey {
++					continue
++				}
+ 				value := gjson.GetBytes(data, oldKey)
+ 				if !value.Exists() {
+ 					continue
+diff --git a/plugins/wasm-go/extensions/transformer/rename_same_key_test.go b/plugins/wasm-go/extensions/transformer/rename_same_key_test.go
+new file mode 100644
+index 000000000..ab4e14d55
+--- /dev/null
++++ b/plugins/wasm-go/extensions/transformer/rename_same_key_test.go
+@@ -0,0 +1,111 @@
++// Copyright (c) 2022 Alibaba Group Holding Ltd.
++//
++// Licensed under the Apache License, Version 2.0 (the "License");
++// you may not use this file except in compliance with the License.
++// You may obtain a copy of the License at
++//
++//      http://www.apache.org/licenses/LICENSE-2.0
++//
++// Unless required by applicable law or agreed to in writing, software
++// distributed under the License is distributed on an "AS IS" BASIS,
++// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++// See the License for the specific language governing permissions and
++// limitations under the License.
++
++package main
++
++import (
++	"bytes"
++	"encoding/json"
++	"net/url"
++	"testing"
++
++	"github.com/higress-group/proxy-wasm-go-sdk/proxywasm/types"
++	"github.com/higress-group/wasm-go/pkg/test"
++	"github.com/stretchr/testify/require"
++)
++
++func TestRenameThroughPluginConfig(t *testing.T) {
++	config := json.RawMessage(`{
++		"reroute": false,
++		"reqRules": [{
++			"operate": "rename",
++			"headers": [
++				{"oldKey":"X-Client-Id","newKey":"x-client-id"},
++				{"oldKey":"X-Old","newKey":"X-Target"}
++			],
++			"querys": [
++				{"oldKey":"keep","newKey":"keep"},
++				{"oldKey":"Q","newKey":"q"},
++				{"oldKey":"old","newKey":"target"}
++			],
++			"body": [
++				{"oldKey":"label","newKey":"label"},
++				{"oldKey":"missing","newKey":"missing"},
++				{"oldKey":"old","newKey":"target"}
++			]
++		}],
++		"respRules": [{
++			"operate": "rename",
++			"headers": [{"oldKey":"X-Trace-Id","newKey":"x-trace-id"}],
++			"body": [
++				{"oldKey":"label","newKey":"label"},
++				{"oldKey":"missing","newKey":"missing"},
++				{"oldKey":"old","newKey":"target"}
++			]
++		}]
++	}`)
++
++	test.RunTest(t, func(t *testing.T) {
++		host, status := test.NewTestHost(config)
++		defer host.Reset()
++		require.Equal(t, types.OnPluginStartStatusOK, status)
++		defer host.CompleteHttp()
++
++		require.Equal(t, types.HeaderStopIteration, host.CallOnHttpRequestHeaders([][2]string{
++			{":method", "POST"}, {":authority", "example.com"},
++			{":path", "/p?keep=yes&Q=case&old=1&target=keep"},
++			{"content-type", "application/json"}, {"X-Client-Id", "client-123"},
++			{"X-Old", "1"}, {"X-Target", "keep"},
++		}))
++		reqHeaders := headersToMap(host.GetRequestHeaders())
++		require.Equal(t, []string{"client-123"}, reqHeaders["x-client-id"])
++		require.Equal(t, []string{"keep", "1"}, reqHeaders["x-target"])
++		require.NotContains(t, reqHeaders, "x-old")
++		path, err := url.ParseRequestURI(reqHeaders[":path"][0])
++		require.NoError(t, err)
++		require.Equal(t, url.Values{"keep": {"yes"}, "q": {"case"}, "target": {"keep", "1"}}, path.Query())
++
++		input := []byte(`{"label":{"items":[9007199254740993]},"old":1,"target":2}`)
++		want := `{"label":{"items":[9007199254740993]},"target":1}`
++		require.Equal(t, types.ActionContinue, host.CallOnHttpRequestBody(input))
++		var body bytes.Buffer
++		require.NoError(t, json.Compact(&body, host.GetRequestBody()))
++		require.Equal(t, want, body.String())
++
++		require.Equal(t, types.ActionContinue, host.CallOnHttpResponseHeaders([][2]string{
++			{":status", "200"}, {"content-type", "application/json"}, {"X-Trace-Id", "trace-123"},
++		}))
++		require.Equal(t, []string{"trace-123"}, headersToMap(host.GetResponseHeaders())["x-trace-id"])
++		require.Equal(t, types.ActionContinue, host.CallOnHttpResponseBody(input))
++		body.Reset()
++		require.NoError(t, json.Compact(&body, host.GetResponseBody()))
++		require.Equal(t, want, body.String())
++	})
++
++	test.RunTest(t, func(t *testing.T) {
++		host, status := test.NewTestHost(config)
++		defer host.Reset()
++		require.Equal(t, types.OnPluginStartStatusOK, status)
++		defer host.CompleteHttp()
++
++		require.Equal(t, types.HeaderStopIteration, host.CallOnHttpRequestHeaders([][2]string{
++			{":method", "POST"}, {":authority", "example.com"}, {":path", "/p"},
++			{"content-type", "application/x-www-form-urlencoded"},
++		}))
++		require.Equal(t, types.ActionContinue, host.CallOnHttpRequestBody([]byte("label=stay&old=1&target=keep")))
++		got, err := url.ParseQuery(string(host.GetRequestBody()))
++		require.NoError(t, err)
++		require.Equal(t, url.Values{"label": {"stay"}, "target": {"keep", "1"}}, got)
++	})
++}
+diff --git a/test/e2e/conformance/tests/go-wasm-transformer.go b/test/e2e/conformance/tests/go-wasm-transformer.go
+index 217d864aa..16782bba9 100644
+--- a/test/e2e/conformance/tests/go-wasm-transformer.go
++++ b/test/e2e/conformance/tests/go-wasm-transformer.go
+@@ -46,6 +46,7 @@ var WasmPluginsTransformer = suite.ConformanceTest{
+ 						Headers: map[string]string{
+ 							"X-remove":        "exist",
+ 							"X-not-renamed":   "test",
++							"X-Client-Id":     "client-123",
+ 							"X-replace":       "not-replaced",
+ 							"X-dedupe-first":  "1,2,3",
+ 							"X-dedupe-last":   "a,b,c",
+@@ -58,6 +59,7 @@ var WasmPluginsTransformer = suite.ConformanceTest{
+ 							Path: "/get?k2-new=v2-new&k3=v31&k3=v32&k4=v31", // url.Value.Encode() is ordered by key
+ 							Headers: map[string]string{
+ 								"X-renamed":       "test",
++								"X-Client-Id":     "client-123",
+ 								"X-replace":       "replaced",
+ 								"X-add-append":    "add,append", // header with same name
+ 								"X-map":           "add,append",
+@@ -313,6 +315,7 @@ var WasmPluginsTransformer = suite.ConformanceTest{
+ 						{
+ 							"X-removed":["v1", "v2"],
+ 							"X-not-renamed":["v1"],
++							"label":"keep",
+ 							"X-to-be-mapped":["v1", "v2"],
+ 							"X-replace": "not-replaced"
+ 						}
+@@ -329,6 +332,7 @@ var WasmPluginsTransformer = suite.ConformanceTest{
+ 							Body: []byte(`
+ 							{
+ 								"X-renamed":["v1"],
++								"label":"keep",
+ 								"X-add-append":["add","append"],
+ 								"X-to-be-mapped":["v1", "v2"],
+ 								"X-map":["v1", "v2"],
+diff --git a/test/e2e/conformance/tests/go-wasm-transformer.yaml b/test/e2e/conformance/tests/go-wasm-transformer.yaml
+index 47959bfa6..ce89bc7e0 100644
+--- a/test/e2e/conformance/tests/go-wasm-transformer.yaml
++++ b/test/e2e/conformance/tests/go-wasm-transformer.yaml
+@@ -442,6 +442,8 @@ spec:
+             headers:
+               - oldKey: X-not-renamed
+                 newKey: X-renamed
++              - oldKey: X-Client-Id
++                newKey: x-client-id
+             querys:
+               - oldKey: k2
+                 newKey: k2-new
+@@ -732,6 +734,8 @@ spec:
+             body:
+               - oldKey: X-not-renamed
+                 newKey: X-renamed
++              - oldKey: label
++                newKey: label
+           - operate: replace
+             body:
+               - key: X-replace

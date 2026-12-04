@@ -1,0 +1,79 @@
+{
+  "reroute": false,
+  "reqRules": [
+    {
+      "operate": "rename",
+      "body": [
+        {
+          "oldKey": "label",
+          "newKey": "label"
+        },
+        {
+          "oldKey": "absent",
+          "newKey": "absent"
+        },
+        {
+          "oldKey": "old",
+          "newKey": "target"
+        },
+        {
+          "oldKey": "Q",
+          "newKey": "q"
+        }
+      ],
+      "headers": [
+        {
+          "oldKey": "X-Client-Id",
+          "newKey": "x-client-id"
+        },
+        {
+          "oldKey": "X-Old",
+          "newKey": "X-Target"
+        }
+      ],
+      "querys": [
+        {
+          "oldKey": "stay",
+          "newKey": "stay"
+        },
+        {
+          "oldKey": "Q",
+          "newKey": "q"
+        },
+        {
+          "oldKey": "old",
+          "newKey": "target"
+        }
+      ]
+    }
+  ],
+  "respRules": [
+    {
+      "operate": "rename",
+      "body": [
+        {
+          "oldKey": "label",
+          "newKey": "label"
+        },
+        {
+          "oldKey": "absent",
+          "newKey": "absent"
+        },
+        {
+          "oldKey": "old",
+          "newKey": "target"
+        },
+        {
+          "oldKey": "Q",
+          "newKey": "q"
+        }
+      ],
+      "headers": [
+        {
+          "oldKey": "X-Trace-Id",
+          "newKey": "x-trace-id"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "reroute": false,
+  "reqRules": [
+    {
+      "operate": "dedupe",
+      "body": [
+        {
+          "key": "types",
+          "strategy": "RETAIN_UNIQUE"
+        },
+        {
+          "key": "equivalent",
+          "strategy": "RETAIN_UNIQUE"
+        },
+        {
+          "key": "adjacent",
+          "strategy": "RETAIN_UNIQUE"
+        },
+        {
+          "key": "exponents",
+          "strategy": "RETAIN_UNIQUE"
+        },
+        {
+          "key": "single-exponent",
+          "strategy": "RETAIN_UNIQUE"
+        },
+        {
+          "key": "zero",
+          "strategy": "RETAIN_UNIQUE"
+        },
+        {
+          "key": "objects",
+          "strategy": "RETAIN_UNIQUE"
+        },
+        {
+          "key": "nested-duplicates",
+          "strategy": "RETAIN_UNIQUE"
+        },
+        {
+          "key": "unique-null",
+          "strategy": "RETAIN_UNIQUE"
+        }
+      ]
+    },
+    {
+      "operate": "dedupe",
+      "body": [
+        {
+          "key": "first-null",
+          "strategy": "RETAIN_FIRST"
+        },
+        {
+          "key": "first-raw",
+          "strategy": "RETAIN_FIRST"
+        }
+      ]
+    },
+    {
+      "operate": "dedupe",
+      "body": [
+        {
+          "key": "last-null",
+          "strategy": "RETAIN_LAST"
+        },
+        {
+          "key": "last-raw",
+          "strategy": "RETAIN_LAST"
+        }
+      ]
+    }
+  ],
+  "respRules": [
+    {
+      "operate": "dedupe",
+      "body": [
+        {
+          "key": "types",
+          "strategy": "RETAIN_UNIQUE"
+        },
+        {
+          "key": "equivalent",
+          "strategy": "RETAIN_UNIQUE"
+        },
+        {
+          "key": "adjacent",
+          "strategy": "RETAIN_UNIQUE"
+        },
+        {
+          "key": "exponents",
+          "strategy": "RETAIN_UNIQUE"
+        },
+        {
+          "key": "single-exponent",
+          "strategy": "RETAIN_UNIQUE"
+        },
+        {
+          "key": "zero",
+          "strategy": "RETAIN_UNIQUE"
+        },
+        {
+          "key": "objects",
+          "strategy": "RETAIN_UNIQUE"
+        },
+        {
+          "key": "nested-duplicates",
+          "strategy": "RETAIN_UNIQUE"
+        },
+        {
+          "key": "unique-null",
+          "strategy": "RETAIN_UNIQUE"
+        }
+      ]
+    },
+    {
+      "operate": "dedupe",
+      "body": [
+        {
+          "key": "first-null",
+          "strategy": "RETAIN_FIRST"
+        },
+        {
+          "key": "first-raw",
+          "strategy": "RETAIN_FIRST"
+        }
+      ]
+    },
+    {
+      "operate": "dedupe",
+      "body": [
+        {
+          "key": "last-null",
+          "strategy": "RETAIN_LAST"
+        },
+        {
+          "key": "last-raw",
+          "strategy": "RETAIN_LAST"
+        }
+      ]
+    }
+  ]
+}

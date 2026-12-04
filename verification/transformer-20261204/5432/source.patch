@@ -1,0 +1,434 @@
+diff --git a/plugins/wasm-go/extensions/transformer/README.md b/plugins/wasm-go/extensions/transformer/README.md
+index 5245bb446..d32158a5b 100644
+--- a/plugins/wasm-go/extensions/transformer/README.md
++++ b/plugins/wasm-go/extensions/transformer/README.md
+@@ -79,6 +79,10 @@ description: 请求响应转换插件配置参考
+ 
+ 
+ 
++JSON body 的 `RETAIN_UNIQUE` 按类型和值比较，数字 `1` 和字符串 `"1"` 各保留，`null` 和空字符串也各保留。数字按精确数值比较（如 `1`、`1.0` 等价，`-0`、`0` 等价）。对象比较忽略键序，数组比较保留元素顺序。任意层级含重复成员名的值按原片段比较。
++
++JSON body 的 `RETAIN_UNIQUE` 保留每个值首次出现的原始片段，`RETAIN_FIRST` 和 `RETAIN_LAST` 也按原始片段写回选中值。例如选中 `1.0` 时输出 `1.0`，对象保留原来的键序，大整数保留精确数值。三个策略选中单个 `null` 时输出 JSON `null`。
++
+ ## 配置示例
+ 
+ ### 实现基于Body参数路由
+diff --git a/plugins/wasm-go/extensions/transformer/README_EN.md b/plugins/wasm-go/extensions/transformer/README_EN.md
+index 683413e18..48a6fccc0 100644
+--- a/plugins/wasm-go/extensions/transformer/README_EN.md
++++ b/plugins/wasm-go/extensions/transformer/README_EN.md
+@@ -68,6 +68,10 @@ Note:
+ | Map map | Mapping source fromKey | Mapping target toKey | If the specified `fromKey:fromValue` exists, map its value fromValue to the value of toKey, resulting in `toKey:fromValue`, while retaining `fromKey:fromValue` (note: if toKey already exists, its value will be overwritten); otherwise, no operation. |
+ | Deduplicate dedupe | Target key | Specified deduplication strategy strategy | `strategy` optional values include: <br>`RETAIN_UNIQUE`: Retain all unique values in order, e.g., `k1:[v1,v2,v3,v3,v2,v1]`, deduplication results in `k1:[v1,v2,v3]`. <br>`RETAIN_LAST`: Retain the last value, e.g., `k1:[v1,v2,v3]`, deduplication results in `k1:v3`. <br>`RETAIN_FIRST` (default): Retain the first value, e.g., `k1:[v1,v2,v3]`, deduplication results in `k1:v1`. <br>`SPLIT_AND_RETAIN_FIRST`: Split the value by comma and retain the first value, e.g., `k1:"v1,v2,v3"`, deduplication results in `k1:v1`. <br>`SPLIT_AND_RETAIN_LAST`: Split the value by comma and retain the last value, e.g., `k1:"v1,v2,v3"`, deduplication results in `k1:v3`. <br>(Note: When deduplication results in only one element v1, the key-value pair becomes `k1:v1`, not `k1:[v1]`.) |
+ 
++For JSON bodies, `RETAIN_UNIQUE` compares values by type and value. The number `1` and string `"1"` remain separate, as do `null` and the empty string. Numbers compare by exact value, so `1` equals `1.0` and `-0` equals `0`. Object member order is ignored, while array order matters. Values containing duplicate member names at any depth are compared by their original JSON fragments.
++
++For JSON bodies, `RETAIN_UNIQUE` preserves the original fragment of each first occurrence. `RETAIN_FIRST` and `RETAIN_LAST` also write back the original fragment of the selected value. For example, a selected `1.0` stays `1.0`, object member order is preserved, and large integers retain their exact values. All three strategies write a single selected `null` as JSON `null`.
++
+ ## Configuration Example
+ 
+ ### Implement Routing Based on Body Parameters
+diff --git a/plugins/wasm-go/extensions/transformer/dedupe_types_test.go b/plugins/wasm-go/extensions/transformer/dedupe_types_test.go
+new file mode 100644
+index 000000000..e4ae8a6c7
+--- /dev/null
++++ b/plugins/wasm-go/extensions/transformer/dedupe_types_test.go
+@@ -0,0 +1,99 @@
++// Copyright (c) 2022 Alibaba Group Holding Ltd.
++//
++// Licensed under the Apache License, Version 2.0 (the "License");
++// you may not use this file except in compliance with the License.
++// You may obtain a copy of the License at
++//
++//      http://www.apache.org/licenses/LICENSE-2.0
++//
++// Unless required by applicable law or agreed to in writing, software
++// distributed under the License is distributed on an "AS IS" BASIS,
++// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++// See the License for the specific language governing permissions and
++// limitations under the License.
++
++package main
++
++import (
++	"bytes"
++	"encoding/json"
++	"strings"
++	"testing"
++
++	"github.com/higress-group/proxy-wasm-go-sdk/proxywasm/types"
++	"github.com/higress-group/wasm-go/pkg/test"
++	"github.com/stretchr/testify/assert"
++	"github.com/stretchr/testify/require"
++)
++
++func TestJSONDedupeThroughPluginConfig(t *testing.T) {
++	cases := []struct{ key, strategy, input, want string }{
++		{"types", "RETAIN_UNIQUE", `[1,"1",true,"true",null,""]`, `[1,"1",true,"true",null,""]`},
++		{"object_string", "RETAIN_UNIQUE", `[{"a":1},"{\"a\":1}"]`, `[{"a":1},"{\"a\":1}"]`},
++		{"duplicate_types", "RETAIN_UNIQUE", `[1,"1",1,"1",true,"true",true,"true"]`, `[1,"1",true,"true"]`},
++		{"strings", "RETAIN_UNIQUE", `["a","a","b"]`, `["a","b"]`},
++		{"numbers", "RETAIN_UNIQUE", `[1,1,2]`, `[1,2]`},
++		{"single_string", "RETAIN_UNIQUE", `["a","a"]`, `"a"`},
++		{"equivalent", "RETAIN_UNIQUE", `[1.0,1,1e0,1.50,15e-1]`, `[1.0,1.50]`},
++		{"adjacent", "RETAIN_UNIQUE", `[9007199254740992,9007199254740993]`, `[9007199254740992,9007199254740993]`},
++		{"exponents", "RETAIN_UNIQUE", `[1e1000,10e999,2e1000]`, `[1e1000,2e1000]`},
++		{"single_exponent", "RETAIN_UNIQUE", `[1e400]`, `1e400`},
++		{"negative_zero_first", "RETAIN_UNIQUE", `[-0,0]`, `-0`},
++		{"positive_zero_first", "RETAIN_UNIQUE", `[0,-0.0]`, `0`},
++		{"objects", "RETAIN_UNIQUE", `[{"z":[1.0,{"b":2,"a":1}],"a":2},{"a":2,"z":[1,{"a":1,"b":2}]}]`, `{"z":[1.0,{"b":2,"a":1}],"a":2}`},
++		{"arrays", "RETAIN_UNIQUE", `[[1,2],[1.0,2.0],[2,1]]`, `[[1,2],[2,1]]`},
++		{"duplicate_keys", "RETAIN_UNIQUE", `[{"outer":[{"a":1,"\u0061":2}]},{"outer":[{"a":1,"\u0061":2}]},{"outer":[{"a":1}]}]`, `[{"outer":[{"a":1,"\u0061":2}]},{"outer":[{"a":1}]}]`},
++		{"escaped_key", "RETAIN_UNIQUE", `[{"\u0061":1},{"a":1}]`, `{"\u0061":1}`},
++		{"unique_null", "RETAIN_UNIQUE", `[null,null]`, `null`},
++		{"first_null", "RETAIN_FIRST", `[null,1]`, `null`},
++		{"last_null", "RETAIN_LAST", `[1,null]`, `null`},
++		{"first_fragment", "RETAIN_FIRST", `[{"z":9007199254740993,"a":1.0},0]`, `{"z":9007199254740993,"a":1.0}`},
++		{"last_fragment", "RETAIN_LAST", `[0,{"z":9007199254740993,"a":1.0}]`, `{"z":9007199254740993,"a":1.0}`},
++		{"split_first", "SPLIT_AND_RETAIN_FIRST", `["a,b","c"]`, `"a"`},
++		{"split_last", "SPLIT_AND_RETAIN_LAST", `["a,b","c"]`, `"b"`},
++		{"empty_array", "RETAIN_UNIQUE", `[]`, `[]`},
++		{"scalar", "RETAIN_UNIQUE", `42`, `42`},
++	}
++
++	var rules []map[string]string
++	var fields []string
++	for _, tc := range cases {
++		rules = append(rules, map[string]string{"key": tc.key, "strategy": tc.strategy})
++		fields = append(fields, `"`+tc.key+`":`+tc.input)
++	}
++	rules = append(rules, map[string]string{"key": "missing", "strategy": "RETAIN_UNIQUE"})
++	body := []byte("{" + strings.Join(fields, ",") + "}")
++	configRules := []map[string]any{{"operate": "dedupe", "body": rules}}
++	config := configJSON(map[string]any{"reroute": false, "reqRules": configRules, "respRules": configRules})
++
++	test.RunTest(t, func(t *testing.T) {
++		host, status := test.NewTestHost(config)
++		defer host.Reset()
++		require.Equal(t, types.OnPluginStartStatusOK, status)
++		defer host.CompleteHttp()
++
++		require.Equal(t, types.HeaderStopIteration, host.CallOnHttpRequestHeaders([][2]string{
++			{":method", "POST"}, {":path", "/"}, {":authority", "example.com"}, {"content-type", "application/json"},
++		}))
++		require.Equal(t, types.ActionContinue, host.CallOnHttpRequestBody(body))
++		require.Equal(t, types.ActionContinue, host.CallOnHttpResponseHeaders([][2]string{
++			{":status", "200"}, {"content-type", "application/json"},
++		}))
++		require.Equal(t, types.ActionContinue, host.CallOnHttpResponseBody(body))
++
++		for _, observed := range []struct {
++			side string
++			body []byte
++		}{{"request", host.GetRequestBody()}, {"response", host.GetResponseBody()}} {
++			var got map[string]json.RawMessage
++			require.True(t, json.Valid(observed.body), "%s body: %s", observed.side, observed.body)
++			require.NoError(t, json.Unmarshal(observed.body, &got))
++			assert.NotContains(t, got, "missing", observed.side)
++			for _, tc := range cases {
++				var compact bytes.Buffer
++				require.NoError(t, json.Compact(&compact, got[tc.key]), "%s %s", observed.side, tc.key)
++				assert.Equal(t, tc.want, compact.String(), "%s %s", observed.side, tc.key)
++			}
++		}
++	})
++}
+diff --git a/plugins/wasm-go/extensions/transformer/json_dedupe.go b/plugins/wasm-go/extensions/transformer/json_dedupe.go
+new file mode 100644
+index 000000000..8a27f9fa4
+--- /dev/null
++++ b/plugins/wasm-go/extensions/transformer/json_dedupe.go
+@@ -0,0 +1,148 @@
++// Copyright (c) 2022 Alibaba Group Holding Ltd.
++//
++// Licensed under the Apache License, Version 2.0 (the "License");
++// you may not use this file except in compliance with the License.
++// You may obtain a copy of the License at
++//
++//      http://www.apache.org/licenses/LICENSE-2.0
++//
++// Unless required by applicable law or agreed to in writing, software
++// distributed under the License is distributed on an "AS IS" BASIS,
++// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++// See the License for the specific language governing permissions and
++// limitations under the License.
++
++package main
++
++import (
++	"encoding/json"
++	"math/big"
++	"slices"
++	"strconv"
++	"strings"
++
++	"github.com/tidwall/gjson"
++)
++
++type jsonDedupeKey struct {
++	kind       gjson.Type
++	normalized bool
++	text       string
++}
++
++func jsonDedupeComparisonKey(value gjson.Result) jsonDedupeKey {
++	var normalized strings.Builder
++	if json.Valid([]byte(value.Raw)) && writeJSONDedupeKey(&normalized, value) {
++		return jsonDedupeKey{kind: value.Type, normalized: true, text: normalized.String()}
++	}
++	return jsonDedupeKey{kind: value.Type, text: value.Raw}
++}
++
++// writeJSONDedupeKey encodes decoded strings and normalized numbers without
++// changing the raw fragments used for writeback.
++func writeJSONDedupeKey(out *strings.Builder, value gjson.Result) bool {
++	switch value.Type {
++	case gjson.JSON:
++		if value.IsArray() {
++			out.WriteByte('[')
++			if !writeJSONDedupeArray(out, value) {
++				return false
++			}
++			out.WriteByte(']')
++		} else if !writeJSONDedupeObject(out, value) {
++			return false
++		}
++	case gjson.String:
++		out.WriteString(strconv.Quote(value.Str))
++	case gjson.Number:
++		out.WriteString(normalizeJSONDedupeNumber(value.Raw))
++	default:
++		// The literals true, false and null identify their own types.
++		out.WriteString(value.Raw)
++	}
++	return true
++}
++
++func writeJSONDedupeArray(out *strings.Builder, value gjson.Result) bool {
++	valid := true
++	value.ForEach(func(_, element gjson.Result) bool {
++		valid = writeJSONDedupeKey(out, element)
++		out.WriteByte(',')
++		return valid
++	})
++	return valid
++}
++
++func writeJSONDedupeObject(out *strings.Builder, value gjson.Result) bool {
++	members := make(map[string]gjson.Result)
++	var names []string
++	duplicate := false
++	value.ForEach(func(key, member gjson.Result) bool {
++		// ForEach provides decoded member names and preserves duplicate entries.
++		name := key.Str
++		if _, duplicate = members[name]; duplicate {
++			return false
++		}
++		names = append(names, name)
++		members[name] = member
++		return true
++	})
++	if duplicate {
++		return false
++	}
++
++	slices.Sort(names)
++	out.WriteByte('{')
++	for _, name := range names {
++		out.WriteString(strconv.Quote(name))
++		out.WriteByte(':')
++		if !writeJSONDedupeKey(out, members[name]) {
++			return false
++		}
++		out.WriteByte(',')
++	}
++	out.WriteByte('}')
++	return true
++}
++
++// normalizeJSONDedupeNumber receives a validated JSON number. Nonzero values
++// have a signed coefficient with no leading or trailing zeros and an exact
++// decimal exponent. Two numbers share a key exactly when their values match.
++func normalizeJSONDedupeNumber(raw string) string {
++	sign := ""
++	if raw[0] == '-' {
++		sign, raw = "-", raw[1:]
++	}
++
++	var exponent big.Int
++	if index := strings.IndexAny(raw, "eE"); index >= 0 {
++		exponent.SetString(raw[index+1:], 10)
++		raw = raw[:index]
++	}
++	integer, fraction, _ := strings.Cut(raw, ".")
++	digits := strings.TrimLeft(integer+fraction, "0")
++	if digits == "" {
++		return "0"
++	}
++	coefficient := strings.TrimRight(digits, "0")
++	adjustment := len(digits) - len(coefficient) - len(fraction)
++	exponent.Add(&exponent, big.NewInt(int64(adjustment)))
++	return sign + coefficient + "e" + exponent.String()
++}
++
++func retainUniqueJSON(values []gjson.Result) string {
++	keys := make(map[jsonDedupeKey]struct{}, len(values))
++	unique := make([]string, 0, len(values))
++	for _, value := range values {
++		key := jsonDedupeComparisonKey(value)
++		if _, exists := keys[key]; exists {
++			continue
++		}
++		keys[key] = struct{}{}
++		unique = append(unique, value.Raw)
++	}
++	if len(unique) == 1 {
++		return unique[0]
++	}
++	return "[" + strings.Join(unique, ",") + "]"
++}
+diff --git a/plugins/wasm-go/extensions/transformer/json_dedupe_test.go b/plugins/wasm-go/extensions/transformer/json_dedupe_test.go
+new file mode 100644
+index 000000000..69a34328f
+--- /dev/null
++++ b/plugins/wasm-go/extensions/transformer/json_dedupe_test.go
+@@ -0,0 +1,59 @@
++// Copyright (c) 2022 Alibaba Group Holding Ltd.
++//
++// Licensed under the Apache License, Version 2.0 (the "License");
++// you may not use this file except in compliance with the License.
++// You may obtain a copy of the License at
++//
++//      http://www.apache.org/licenses/LICENSE-2.0
++//
++// Unless required by applicable law or agreed to in writing, software
++// distributed under the License is distributed on an "AS IS" BASIS,
++// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++// See the License for the specific language governing permissions and
++// limitations under the License.
++
++package main
++
++import (
++	"math/big"
++	"testing"
++
++	"github.com/stretchr/testify/require"
++	"github.com/tidwall/gjson"
++)
++
++func TestJSONDedupeNumberKeyMatchesExactValue(t *testing.T) {
++	literals := []string{
++		"0", "-0", "0.000", "-0.0e+12",
++		"1", "1.0", "1E+00", "1.5", "1.50", "15e-1",
++		"100", "1e2", "0.0100e3", "1e1", "0.001", "1e-3",
++		"-10.0", "-1e1", "9007199254740992", "9007199254740993",
++		"1e1000", "2e1000", "10e999", "1e-1000",
++	}
++	keys := make([]jsonDedupeKey, len(literals))
++	exact := make([]*big.Rat, len(literals))
++	for i, literal := range literals {
++		exactValue, ok := new(big.Rat).SetString(literal)
++		require.True(t, ok, literal)
++		exact[i] = exactValue
++		keys[i] = jsonDedupeComparisonKey(gjson.Parse(literal))
++		require.True(t, keys[i].normalized, literal)
++	}
++	for i, a := range exact {
++		for j, b := range exact {
++			require.Equal(t, a.Cmp(b) == 0, keys[i] == keys[j], "%s vs %s", literals[i], literals[j])
++		}
++	}
++
++	key := func(raw string) jsonDedupeKey { return jsonDedupeComparisonKey(gjson.Parse(raw)) }
++	require.Equal(t, key("1e100000000000000000000"), key("10e99999999999999999999"))
++	require.Equal(t, key("1e-100000000000000000000"), key("10e-100000000000000000001"))
++	require.NotEqual(t, key("1e100000000000000000000"), key("2e100000000000000000000"))
++}
++
++func TestJSONDedupeInvalidNumberUsesRawKey(t *testing.T) {
++	for _, raw := range []string{"1e", "1.2.3", "01", ".5"} {
++		number := gjson.Result{Type: gjson.Number, Raw: raw}
++		require.Equal(t, jsonDedupeKey{kind: gjson.Number, text: raw}, jsonDedupeComparisonKey(number))
++	}
++}
+diff --git a/plugins/wasm-go/extensions/transformer/main.go b/plugins/wasm-go/extensions/transformer/main.go
+index 07163cd7d..19c1e992f 100644
+--- a/plugins/wasm-go/extensions/transformer/main.go
++++ b/plugins/wasm-go/extensions/transformer/main.go
+@@ -15,6 +15,7 @@
+ package main
+ 
+ import (
++	"encoding/json"
+ 	"strings"
+ 
+ 	"regexp"
+@@ -1214,49 +1215,33 @@ func (h jsonHandler) handle(host, path string, oriData []byte, mapSourceData map
+ 					continue
+ 				}
+ 
+-				var dedupedVal interface{}
++				var raw string
+ 				switch strings.ToUpper(strategy) {
+ 				case "RETAIN_UNIQUE":
+-					uniSet, uniques := make(map[string]struct{}), make([]interface{}, 0)
+-					for _, v := range values {
+-						vstr := v.String()
+-						if _, ok := uniSet[vstr]; !ok {
+-							uniSet[vstr] = struct{}{}
+-							uniques = append(uniques, v.Value())
+-						}
+-					}
+-					if len(uniques) == 1 {
+-						dedupedVal = uniques[0] // key: uniques[0]
+-					} else if len(uniques) > 1 {
+-						dedupedVal = uniques // key: [uniques...]
+-					}
+-
++					raw = retainUniqueJSON(values)
+ 				case "RETAIN_LAST":
+-					dedupedVal = values[len(values)-1].Value() // key: last
+-				case "SPLIT_AND_RETAIN_FIRST":
+-					if len(values) > 0 {
+-						split := strings.Split(values[0].String(), ",")
+-						if len(split) > 0 {
+-							dedupedVal = split[0]
+-						}
++					raw = values[len(values)-1].Raw
++				case "SPLIT_AND_RETAIN_FIRST", "SPLIT_AND_RETAIN_LAST":
++					parts := strings.Split(values[0].String(), ",")
++					selected := parts[0]
++					if strings.EqualFold(strategy, "SPLIT_AND_RETAIN_LAST") {
++						selected = parts[len(parts)-1]
+ 					}
+-				case "SPLIT_AND_RETAIN_LAST":
+-					if len(values) > 0 {
+-						split := strings.Split(values[0].String(), ",")
+-						if len(split) > 0 {
+-							dedupedVal = split[len(split)-1]
+-						}
++					if data, err = sjson.SetBytes(data, key, selected); err != nil {
++						return nil, errors.Wrap(err, errDedupe.Error())
+ 					}
+-				case "RETAIN_FIRST":
+-					fallthrough
++					continue
+ 				default:
+-					dedupedVal = values[0].Value() // key: first
++					raw = values[0].Raw // RETAIN_FIRST
+ 				}
+ 
+-				if dedupedVal == nil {
+-					continue
++				// A selected null is the literal "null"; absent and empty inputs
++				// were handled above. Never write an invalid fragment as raw JSON.
++				fragment := []byte(raw)
++				if !json.Valid(fragment) {
++					return nil, errors.Wrap(errors.New("invalid JSON fragment"), errDedupe.Error())
+ 				}
+-				if data, err = sjson.SetBytes(data, key, dedupedVal); err != nil {
++				if data, err = sjson.SetRawBytes(data, key, fragment); err != nil {
+ 					return nil, errors.Wrap(err, errDedupe.Error())
+ 				}
+ 			}
