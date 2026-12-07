@@ -1,0 +1,185 @@
+=== RUN   TestRenameThroughPluginConfig
+[WASM_PATH] Using environment variable WASM_FILE_PATH: /Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec7-rename-verify/baseline/transformer.wasm
+=== RUN   TestRenameThroughPluginConfig/go
+    test.go:158: go mode test start
+2026/12/07 14:14:46 [foreign call] funcname: get_log_level
+2026/12/07 14:14:46 [foreign call] param: 
+2026/12/07 14:14:46 proxy_info_log: [transformer] [nil] [nil] transform config is: reqRules:[{operate:rename mapSource: headers:[{removeParam:{key:} renameParam:{oldKey:X-Client-Id newKey:x-client-id} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType: hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:X-Multi newKey:x-multi} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType: hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:X-Old newKey:X-Target} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType: hostPattern: pathPattern:}] querys:[{removeParam:{key:} renameParam:{oldKey:keep newKey:keep} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType: hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:Q newKey:q} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType: hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:old newKey:target} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType: hostPattern: pathPattern:}] body:[{removeParam:{key:} renameParam:{oldKey:label newKey:label} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType:string hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:missing newKey:missing} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType:string hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:old newKey:target} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType:string hostPattern: pathPattern:}]}], respRules:[{operate:rename mapSource: headers:[{removeParam:{key:} renameParam:{oldKey:X-Trace-Id newKey:x-trace-id} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType: hostPattern: pathPattern:}] querys:[] body:[{removeParam:{key:} renameParam:{oldKey:label newKey:label} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType:string hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:missing newKey:missing} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType:string hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:old newKey:target} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType:string hostPattern: pathPattern:}]}]
+2026/12/07 14:14:46 [foreign call] funcname: get_log_level
+2026/12/07 14:14:46 [foreign call] param: 
+2026/12/07 14:14:46 proxy_info_log: [transformer] [nil] [nil] plugin start successfully
+2026/12/07 14:14:46 [foreign call] funcname: get_log_level
+2026/12/07 14:14:46 [foreign call] param: 
+2026/12/07 14:14:46 proxy_debug_log: [transformer] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/07 14:14:46 [foreign call] funcname: get_log_level
+2026/12/07 14:14:46 [foreign call] param: 
+2026/12/07 14:14:46 proxy_debug_log: [transformer] [nil] [test-request-id-default] disable reroute
+2026/12/07 14:14:46 [foreign call] funcname: get_log_level
+2026/12/07 14:14:46 [foreign call] param: 
+2026/12/07 14:14:46 proxy_debug_log: [transformer] [nil] [test-request-id-default] on http request headers ...
+2026/12/07 14:14:46 [foreign call] funcname: get_log_level
+2026/12/07 14:14:46 [foreign call] param: 
+2026/12/07 14:14:46 proxy_debug_log: [transformer] [nil] [test-request-id-default] contentType:application/json, isValidRequestContent:true, isBodyChange:true, needBodyMapSource:false, hasRequestBody:true
+    rename_same_key_test.go:74: 
+        	Error Trace:	/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec7-rename-verify/baseline/plugins/wasm-go/extensions/transformer/rename_same_key_test.go:74
+        	            				/Users/yuanzhihao/go/pkg/mod/github.com/higress-group/wasm-go@v1.2.1/pkg/test/test.go:161
+        	Error:      	Not equal: 
+        	            	expected: []string{"one", "two"}
+        	            	actual  : []string(nil)
+        	            	
+        	            	Diff:
+        	            	--- Expected
+        	            	+++ Actual
+        	            	@@ -1,5 +1,2 @@
+        	            	-([]string) (len=2) {
+        	            	- (string) (len=3) "one",
+        	            	- (string) (len=3) "two"
+        	            	-}
+        	            	+([]string) <nil>
+        	            	 
+        	Test:       	TestRenameThroughPluginConfig/go
+=== RUN   TestRenameThroughPluginConfig/wasm
+    test.go:166: wasm mode test start
+2026/12/07 14:14:52 [foreign call] funcname: get_log_level
+2026/12/07 14:14:52 [foreign call] param: 
+2026/12/07 14:14:52 proxy_info_log: [transformer] [nil] [nil] transform config is: reqRules:[{operate:rename mapSource: headers:[{removeParam:{key:} renameParam:{oldKey:X-Client-Id newKey:x-client-id} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType: hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:X-Multi newKey:x-multi} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType: hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:X-Old newKey:X-Target} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType: hostPattern: pathPattern:}] querys:[{removeParam:{key:} renameParam:{oldKey:keep newKey:keep} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType: hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:Q newKey:q} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType: hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:old newKey:target} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType: hostPattern: pathPattern:}] body:[{removeParam:{key:} renameParam:{oldKey:label newKey:label} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType:string hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:missing newKey:missing} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType:string hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:old newKey:target} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType:string hostPattern: pathPattern:}]}], respRules:[{operate:rename mapSource: headers:[{removeParam:{key:} renameParam:{oldKey:X-Trace-Id newKey:x-trace-id} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType: hostPattern: pathPattern:}] querys:[] body:[{removeParam:{key:} renameParam:{oldKey:label newKey:label} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType:string hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:missing newKey:missing} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType:string hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:old newKey:target} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType:string hostPattern: pathPattern:}]}]
+2026/12/07 14:14:52 [foreign call] funcname: get_log_level
+2026/12/07 14:14:52 [foreign call] param: 
+2026/12/07 14:14:52 proxy_info_log: [transformer] [nil] [nil] plugin start successfully
+2026/12/07 14:14:52 [foreign call] funcname: get_log_level
+2026/12/07 14:14:52 [foreign call] param: 
+2026/12/07 14:14:52 proxy_debug_log: [transformer] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/07 14:14:52 [foreign call] funcname: get_log_level
+2026/12/07 14:14:52 [foreign call] param: 
+2026/12/07 14:14:52 proxy_debug_log: [transformer] [nil] [test-request-id-default] disable reroute
+2026/12/07 14:14:52 [foreign call] funcname: get_log_level
+2026/12/07 14:14:52 [foreign call] param: 
+2026/12/07 14:14:52 proxy_debug_log: [transformer] [nil] [test-request-id-default] on http request headers ...
+2026/12/07 14:14:52 [foreign call] funcname: get_log_level
+2026/12/07 14:14:52 [foreign call] param: 
+2026/12/07 14:14:52 proxy_debug_log: [transformer] [nil] [test-request-id-default] contentType:application/json, isValidRequestContent:true, isBodyChange:true, needBodyMapSource:false, hasRequestBody:true
+    rename_same_key_test.go:74: 
+        	Error Trace:	/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec7-rename-verify/baseline/plugins/wasm-go/extensions/transformer/rename_same_key_test.go:74
+        	            				/Users/yuanzhihao/go/pkg/mod/github.com/higress-group/wasm-go@v1.2.1/pkg/test/test.go:176
+        	Error:      	Not equal: 
+        	            	expected: []string{"one", "two"}
+        	            	actual  : []string(nil)
+        	            	
+        	            	Diff:
+        	            	--- Expected
+        	            	+++ Actual
+        	            	@@ -1,5 +1,2 @@
+        	            	-([]string) (len=2) {
+        	            	- (string) (len=3) "one",
+        	            	- (string) (len=3) "two"
+        	            	-}
+        	            	+([]string) <nil>
+        	            	 
+        	Test:       	TestRenameThroughPluginConfig/wasm
+[WASM_PATH] Using environment variable WASM_FILE_PATH: /Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec7-rename-verify/baseline/transformer.wasm
+=== RUN   TestRenameThroughPluginConfig/go#01
+    test.go:158: go mode test start
+2026/12/07 14:14:52 [foreign call] funcname: get_log_level
+2026/12/07 14:14:52 [foreign call] param: 
+2026/12/07 14:14:52 proxy_info_log: [transformer] [nil] [nil] transform config is: reqRules:[{operate:rename mapSource: headers:[{removeParam:{key:} renameParam:{oldKey:X-Client-Id newKey:x-client-id} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType: hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:X-Multi newKey:x-multi} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType: hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:X-Old newKey:X-Target} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType: hostPattern: pathPattern:}] querys:[{removeParam:{key:} renameParam:{oldKey:keep newKey:keep} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType: hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:Q newKey:q} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType: hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:old newKey:target} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType: hostPattern: pathPattern:}] body:[{removeParam:{key:} renameParam:{oldKey:label newKey:label} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType:string hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:missing newKey:missing} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType:string hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:old newKey:target} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType:string hostPattern: pathPattern:}]}], respRules:[{operate:rename mapSource: headers:[{removeParam:{key:} renameParam:{oldKey:X-Trace-Id newKey:x-trace-id} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType: hostPattern: pathPattern:}] querys:[] body:[{removeParam:{key:} renameParam:{oldKey:label newKey:label} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType:string hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:missing newKey:missing} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType:string hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:old newKey:target} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType:string hostPattern: pathPattern:}]}]
+2026/12/07 14:14:52 [foreign call] funcname: get_log_level
+2026/12/07 14:14:52 [foreign call] param: 
+2026/12/07 14:14:52 proxy_info_log: [transformer] [nil] [nil] plugin start successfully
+2026/12/07 14:14:52 [foreign call] funcname: get_log_level
+2026/12/07 14:14:52 [foreign call] param: 
+2026/12/07 14:14:52 proxy_debug_log: [transformer] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/07 14:14:52 [foreign call] funcname: get_log_level
+2026/12/07 14:14:52 [foreign call] param: 
+2026/12/07 14:14:52 proxy_debug_log: [transformer] [nil] [test-request-id-default] disable reroute
+2026/12/07 14:14:52 [foreign call] funcname: get_log_level
+2026/12/07 14:14:52 [foreign call] param: 
+2026/12/07 14:14:52 proxy_debug_log: [transformer] [nil] [test-request-id-default] on http request headers ...
+2026/12/07 14:14:52 [foreign call] funcname: get_log_level
+2026/12/07 14:14:52 [foreign call] param: 
+2026/12/07 14:14:52 proxy_debug_log: [transformer] [nil] [test-request-id-default] contentType:application/x-www-form-urlencoded, isValidRequestContent:true, isBodyChange:true, needBodyMapSource:false, hasRequestBody:true
+2026/12/07 14:14:52 [foreign call] funcname: get_log_level
+2026/12/07 14:14:52 [foreign call] param: 
+2026/12/07 14:14:52 proxy_debug_log: [transformer] [nil] [test-request-id-default] on http request body ...
+    rename_same_key_test.go:112: 
+        	Error Trace:	/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec7-rename-verify/baseline/plugins/wasm-go/extensions/transformer/rename_same_key_test.go:112
+        	            				/Users/yuanzhihao/go/pkg/mod/github.com/higress-group/wasm-go@v1.2.1/pkg/test/test.go:161
+        	Error:      	Not equal: 
+        	            	expected: url.Values{"label":[]string{"stay"}, "target":[]string{"keep", "1"}}
+        	            	actual  : url.Values{"target":[]string{"keep", "1"}}
+        	            	
+        	            	Diff:
+        	            	--- Expected
+        	            	+++ Actual
+        	            	@@ -1,5 +1,2 @@
+        	            	-(url.Values) (len=2) {
+        	            	- (string) (len=5) "label": ([]string) (len=1) {
+        	            	-  (string) (len=4) "stay"
+        	            	- },
+        	            	+(url.Values) (len=1) {
+        	            	  (string) (len=6) "target": ([]string) (len=2) {
+        	Test:       	TestRenameThroughPluginConfig/go#01
+=== RUN   TestRenameThroughPluginConfig/wasm#01
+    test.go:166: wasm mode test start
+2026/12/07 14:14:57 [foreign call] funcname: get_log_level
+2026/12/07 14:14:57 [foreign call] param: 
+2026/12/07 14:14:57 proxy_info_log: [transformer] [nil] [nil] transform config is: reqRules:[{operate:rename mapSource: headers:[{removeParam:{key:} renameParam:{oldKey:X-Client-Id newKey:x-client-id} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType: hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:X-Multi newKey:x-multi} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType: hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:X-Old newKey:X-Target} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType: hostPattern: pathPattern:}] querys:[{removeParam:{key:} renameParam:{oldKey:keep newKey:keep} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType: hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:Q newKey:q} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType: hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:old newKey:target} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType: hostPattern: pathPattern:}] body:[{removeParam:{key:} renameParam:{oldKey:label newKey:label} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType:string hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:missing newKey:missing} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType:string hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:old newKey:target} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType:string hostPattern: pathPattern:}]}], respRules:[{operate:rename mapSource: headers:[{removeParam:{key:} renameParam:{oldKey:X-Trace-Id newKey:x-trace-id} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType: hostPattern: pathPattern:}] querys:[] body:[{removeParam:{key:} renameParam:{oldKey:label newKey:label} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType:string hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:missing newKey:missing} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType:string hostPattern: pathPattern:} {removeParam:{key:} renameParam:{oldKey:old newKey:target} replaceParam:{key: newValue:} addParam:{key: value:} appendParam:{key: appendValue:} mapParam:{fromKey: toKey:} dedupeParam:{key: strategy:} valueType:string hostPattern: pathPattern:}]}]
+2026/12/07 14:14:57 [foreign call] funcname: get_log_level
+2026/12/07 14:14:57 [foreign call] param: 
+2026/12/07 14:14:57 proxy_info_log: [transformer] [nil] [nil] plugin start successfully
+2026/12/07 14:14:57 [foreign call] funcname: get_log_level
+2026/12/07 14:14:57 [foreign call] param: 
+2026/12/07 14:14:57 proxy_debug_log: [transformer] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/07 14:14:57 [foreign call] funcname: get_log_level
+2026/12/07 14:14:57 [foreign call] param: 
+2026/12/07 14:14:57 proxy_debug_log: [transformer] [nil] [test-request-id-default] disable reroute
+2026/12/07 14:14:57 [foreign call] funcname: get_log_level
+2026/12/07 14:14:57 [foreign call] param: 
+2026/12/07 14:14:57 proxy_debug_log: [transformer] [nil] [test-request-id-default] on http request headers ...
+2026/12/07 14:14:57 [foreign call] funcname: get_log_level
+2026/12/07 14:14:57 [foreign call] param: 
+2026/12/07 14:14:57 proxy_debug_log: [transformer] [nil] [test-request-id-default] contentType:application/x-www-form-urlencoded, isValidRequestContent:true, isBodyChange:true, needBodyMapSource:false, hasRequestBody:true
+2026/12/07 14:14:57 [foreign call] funcname: get_log_level
+2026/12/07 14:14:57 [foreign call] param: 
+2026/12/07 14:14:57 proxy_debug_log: [transformer] [nil] [test-request-id-default] on http request body ...
+    rename_same_key_test.go:112: 
+        	Error Trace:	/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec7-rename-verify/baseline/plugins/wasm-go/extensions/transformer/rename_same_key_test.go:112
+        	            				/Users/yuanzhihao/go/pkg/mod/github.com/higress-group/wasm-go@v1.2.1/pkg/test/test.go:176
+        	Error:      	Not equal: 
+        	            	expected: url.Values{"label":[]string{"stay"}, "target":[]string{"keep", "1"}}
+        	            	actual  : url.Values{"target":[]string{"keep", "1"}}
+        	            	
+        	            	Diff:
+        	            	--- Expected
+        	            	+++ Actual
+        	            	@@ -1,5 +1,2 @@
+        	            	-(url.Values) (len=2) {
+        	            	- (string) (len=5) "label": ([]string) (len=1) {
+        	            	-  (string) (len=4) "stay"
+        	            	- },
+        	            	+(url.Values) (len=1) {
+        	            	  (string) (len=6) "target": ([]string) (len=2) {
+        	Test:       	TestRenameThroughPluginConfig/wasm#01
+--- FAIL: TestRenameThroughPluginConfig (10.88s)
+    --- FAIL: TestRenameThroughPluginConfig/go (0.00s)
+    --- FAIL: TestRenameThroughPluginConfig/wasm (5.40s)
+    --- FAIL: TestRenameThroughPluginConfig/go#01 (0.00s)
+    --- FAIL: TestRenameThroughPluginConfig/wasm#01 (5.48s)
+=== RUN   TestJSONRenameSamePathPreservesBytes
+    rename_same_key_test.go:128: 
+        	Error Trace:	/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec7-rename-verify/baseline/plugins/wasm-go/extensions/transformer/rename_same_key_test.go:128
+        	Error:      	Not equal: 
+        	            	expected: "{\n  \"label\" : { \"items\": [9007199254740993], \"text\": \"\\u0061\" },\n  \"untouched\" : 1\n}\n"
+        	            	actual  : "{\n  \"untouched\" : 1\n}\n"
+        	            	
+        	            	Diff:
+        	            	--- Expected
+        	            	+++ Actual
+        	            	@@ -1,3 +1,2 @@
+        	            	 {
+        	            	-  "label" : { "items": [9007199254740993], "text": "\u0061" },
+        	            	   "untouched" : 1
+        	Test:       	TestJSONRenameSamePathPreservesBytes
+--- FAIL: TestJSONRenameSamePathPreservesBytes (0.00s)
+FAIL
+FAIL	github.com/alibaba/higress/plugins/wasm-go/extensions/transformer	10.913s
+FAIL
