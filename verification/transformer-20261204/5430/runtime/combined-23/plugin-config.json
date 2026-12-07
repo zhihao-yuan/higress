@@ -1,0 +1,167 @@
+{
+  "reroute": false,
+  "reqRules": [
+    {
+      "operate": "rename",
+      "body": [
+        {
+          "oldKey": "old",
+          "newKey": "renamed"
+        },
+        {
+          "oldKey": "absent",
+          "newKey": "missingRename"
+        }
+      ]
+    },
+    {
+      "operate": "map",
+      "mapSource": "body",
+      "body": [
+        {
+          "fromKey": "old",
+          "toKey": "copied"
+        },
+        {
+          "fromKey": "absent",
+          "toKey": "missingCopy"
+        }
+      ]
+    },
+    {
+      "operate": "map",
+      "mapSource": "headers",
+      "body": [
+        {
+          "fromKey": "X-Fragment-Control",
+          "toKey": "fromHeader"
+        }
+      ]
+    },
+    {
+      "operate": "append",
+      "body": [
+        {
+          "key": "arr",
+          "appendValue": "1"
+        },
+        {
+          "key": "obj",
+          "appendValue": "1"
+        },
+        {
+          "key": "empty",
+          "appendValue": "1"
+        },
+        {
+          "key": "nullValue",
+          "appendValue": "1"
+        },
+        {
+          "key": "new",
+          "appendValue": "1"
+        },
+        {
+          "key": "configured",
+          "appendValue": "9007199254740993",
+          "value_type": "number"
+        }
+      ]
+    },
+    {
+      "operate": "dedupe",
+      "body": [
+        {
+          "key": "values",
+          "strategy": "RETAIN_UNIQUE"
+        },
+        {
+          "key": "nulls",
+          "strategy": "RETAIN_UNIQUE"
+        }
+      ]
+    }
+  ],
+  "respRules": [
+    {
+      "operate": "rename",
+      "body": [
+        {
+          "oldKey": "old",
+          "newKey": "renamed"
+        },
+        {
+          "oldKey": "absent",
+          "newKey": "missingRename"
+        }
+      ]
+    },
+    {
+      "operate": "map",
+      "mapSource": "body",
+      "body": [
+        {
+          "fromKey": "old",
+          "toKey": "copied"
+        },
+        {
+          "fromKey": "absent",
+          "toKey": "missingCopy"
+        }
+      ]
+    },
+    {
+      "operate": "map",
+      "mapSource": "headers",
+      "body": [
+        {
+          "fromKey": "X-Fragment-Control",
+          "toKey": "fromHeader"
+        }
+      ]
+    },
+    {
+      "operate": "append",
+      "body": [
+        {
+          "key": "arr",
+          "appendValue": "1"
+        },
+        {
+          "key": "obj",
+          "appendValue": "1"
+        },
+        {
+          "key": "empty",
+          "appendValue": "1"
+        },
+        {
+          "key": "nullValue",
+          "appendValue": "1"
+        },
+        {
+          "key": "new",
+          "appendValue": "1"
+        },
+        {
+          "key": "configured",
+          "appendValue": "9007199254740993",
+          "value_type": "number"
+        }
+      ]
+    },
+    {
+      "operate": "dedupe",
+      "body": [
+        {
+          "key": "values",
+          "strategy": "RETAIN_UNIQUE"
+        },
+        {
+          "key": "nulls",
+          "strategy": "RETAIN_UNIQUE"
+        }
+      ]
+    }
+  ]
+}

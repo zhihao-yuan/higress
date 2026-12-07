@@ -29,7 +29,88 @@ def rename_rule(source, target):
     return {"oldKey": source, "newKey": target}
 
 
+def precision_plan(variant):
+    rules = [
+        {
+            "operate": "rename",
+            "body": [rename_rule("old", "renamed"), rename_rule("absent", "missingRename")],
+        },
+        {
+            "operate": "map", "mapSource": "body",
+            "body": [{"fromKey": "old", "toKey": "copied"}, {"fromKey": "absent", "toKey": "missingCopy"}],
+        },
+        {
+            "operate": "map", "mapSource": "headers",
+            "body": [{"fromKey": "X-Fragment-Control", "toKey": "fromHeader"}],
+        },
+        {
+            "operate": "append",
+            "body": [
+                {"key": key, "appendValue": "1"} for key in ("arr", "obj", "empty", "nullValue", "new")
+            ] + [{"key": "configured", "appendValue": "9007199254740993", "value_type": "number"}],
+        },
+    ]
+    cases = [
+        (
+            "rename-map-large",
+            '{"old":9007199254740993}',
+            '"renamed":9007199254740993,"copied":9007199254740993',
+            '"renamed":9007199254740992,"copied":9007199254740992',
+        ),
+        (
+            "rename-map-lexical",
+            r'{"old":{"z":[-9007199254740993,1.0,1e3,"\u0061"],"a":2}}',
+            r'"renamed":{"z":[-9007199254740993,1.0,1e3,"\u0061"],"a":2},"copied":{"z":[-9007199254740993,1.0,1e3,"\u0061"],"a":2}',
+            '"renamed":{"a":2,"z":[-9007199254740992,1,1000,"a"]},"copied":{"a":2,"z":[-9007199254740992,1,1000,"a"]}',
+        ),
+        (
+            "append-array",
+            r'{"arr":[9007199254740993,1.0,1e3,{"z":1,"a":2},"\u0061"]}',
+            r'"arr":[9007199254740993,1.0,1e3,{"z":1,"a":2},"\u0061","1"]',
+            '"arr":[9007199254740992,1,1000,{"a":2,"z":1},"a","1"]',
+        ),
+        (
+            "append-object",
+            '{"obj":{"z":9007199254740993,"a":1,"a":2}}',
+            '"obj":[{"z":9007199254740993,"a":1,"a":2},"1"]',
+            '"obj":[{"a":1,"z":9007199254740992},"1"]',
+        ),
+        (
+            "append-controls",
+            '{"empty":[ ],"nullValue":null,"configured":["existing"]}',
+            '"empty":["1"],"nullValue":[null,"1"],"configured":["existing",9007199254740992]',
+            '"empty":["1"],"nullValue":[null,"1"],"configured":["existing",9007199254740992]',
+        ),
+    ]
+    missing_append_values = {
+        "arr": '"1"', "obj": '"1"', "empty": '"1"', "nullValue": '"1"', "new": '"1"',
+        "configured": "9007199254740992",
+    }
+
+    def output(raw, fields):
+        existing = json.loads(raw)
+        missing = [f'"{key}":{value}' for key, value in missing_append_values.items() if key not in existing]
+        return ("{" + ",".join((fields, '"fromHeader":["from-header"]', *missing)) + "}").encode()
+
+    fixtures = [
+        (name, "application/json", raw.encode(),
+         output(raw, before if variant == "baseline" else fixed))
+        for name, raw, fixed, before in cases
+    ]
+    if variant == "combined":
+        rules.append({"operate": "dedupe", "body": [
+            {"key": "values", "strategy": "RETAIN_UNIQUE"},
+            {"key": "nulls", "strategy": "RETAIN_UNIQUE"},
+        ]})
+        raw = '{"old":9007199254740993,"arr":[9007199254740993],"values":[1e1000,2e1000,0,0.0],"nulls":[null,null]}'
+        fields = '"arr":[9007199254740993,"1"],"values":[1e1000,2e1000,0],"nulls":null,"renamed":9007199254740993,"copied":9007199254740993'
+        fixtures.append(("precision-and-dedupe", "application/json", raw.encode(), output(raw, fields)))
+    return {"reroute": False, "reqRules": rules, "respRules": rules}, fixtures
+
+
 def fixture_plan(kind, variant):
+    if kind == "precision":
+        return precision_plan(variant)
     fixed = variant != "baseline"
     if kind == "rename":
         body = [rename_rule("label", "label"), rename_rule("absent", "absent"),
@@ -130,6 +211,8 @@ def run(root, kind, variant, iteration):
             self.send_response(200)
             self.send_header("content-type", content_type)
             self.send_header("x-trace-id", "trace-123")
+            if kind == "precision":
+                self.send_header("x-fragment-control", "from-header")
             self.send_header("content-length", str(len(response)))
             self.end_headers()
             self.wfile.write(response)
@@ -196,6 +279,8 @@ def run(root, kind, variant, iteration):
                     path = "/check?stay=yes&Q=case&old=1&target=keep"
                     sent = {"content-type": content_type, "x-observation-id": obs, "x-fixture-case": case,
                             "x-client-id": "client-123", "x-old": "1", "x-target": "keep"}
+                    if kind == "precision":
+                        sent["x-fragment-control"] = "from-header"
                     status, returned_headers, returned = request(port, "POST", path, raw, sent)
                     assert status == 200, (obs, status, returned)
                     upstream = requests[obs]
@@ -255,7 +340,7 @@ def run(root, kind, variant, iteration):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("root", type=Path)
-    parser.add_argument("kind", choices=("rename", "dedupe"))
+    parser.add_argument("kind", choices=("rename", "dedupe", "precision"))
     parser.add_argument("variant", choices=("baseline", "fixed", "combined"))
     parser.add_argument("iteration", type=int)
     args = parser.parse_args()
