@@ -1,0 +1,194 @@
+[
+  {
+    "case": "known",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"template\":\"summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "upstream": "{\"model\": \"fixture-chat\", \"messages\": [{\"role\": \"user\", \"content\": \"Summarize the plan.\"}]}",
+    "reply": "{\"upstream\":\"received\"}"
+  },
+  {
+    "case": "known",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"template\":\"summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "upstream": "{\"model\": \"fixture-chat\", \"messages\": [{\"role\": \"user\", \"content\": \"Summarize the plan.\"}]}",
+    "reply": "{\"upstream\":\"received\"}"
+  },
+  {
+    "case": "known",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"template\":\"summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "upstream": "{\"model\": \"fixture-chat\", \"messages\": [{\"role\": \"user\", \"content\": \"Summarize the plan.\"}]}",
+    "reply": "{\"upstream\":\"received\"}"
+  },
+  {
+    "case": "known",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"template\":\"summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "upstream": "{\"template\":\"summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "reply": "{\"upstream\":\"received\"}"
+  },
+  {
+    "case": "known",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"template\":\"summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "upstream": "{\"template\":\"summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "reply": "{\"upstream\":\"received\"}"
+  },
+  {
+    "case": "known",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"template\":\"summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "upstream": "{\"template\":\"summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "reply": "{\"upstream\":\"received\"}"
+  },
+  {
+    "case": "missing",
+    "route": "plugin",
+    "status": 422,
+    "sent": "{\"template\":\"retired-summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "upstream": "",
+    "reply": "{\"upstream\":\"body-required\"}"
+  },
+  {
+    "case": "missing",
+    "route": "plugin",
+    "status": 422,
+    "sent": "{\"template\":\"retired-summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "upstream": "",
+    "reply": "{\"upstream\":\"body-required\"}"
+  },
+  {
+    "case": "missing",
+    "route": "plugin",
+    "status": 422,
+    "sent": "{\"template\":\"retired-summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "upstream": "",
+    "reply": "{\"upstream\":\"body-required\"}"
+  },
+  {
+    "case": "missing",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"template\":\"retired-summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "upstream": "{\"template\":\"retired-summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "reply": "{\"upstream\":\"received\"}"
+  },
+  {
+    "case": "missing",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"template\":\"retired-summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "upstream": "{\"template\":\"retired-summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "reply": "{\"upstream\":\"received\"}"
+  },
+  {
+    "case": "missing",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"template\":\"retired-summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "upstream": "{\"template\":\"retired-summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "reply": "{\"upstream\":\"received\"}"
+  },
+  {
+    "case": "disabled",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"template\":\"retired-summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "upstream": "{\"template\":\"retired-summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "reply": "{\"upstream\":\"received\"}"
+  },
+  {
+    "case": "disabled",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"template\":\"retired-summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "upstream": "{\"template\":\"retired-summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "reply": "{\"upstream\":\"received\"}"
+  },
+  {
+    "case": "disabled",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"template\":\"retired-summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "upstream": "{\"template\":\"retired-summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "reply": "{\"upstream\":\"received\"}"
+  },
+  {
+    "case": "disabled",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"template\":\"retired-summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "upstream": "{\"template\":\"retired-summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "reply": "{\"upstream\":\"received\"}"
+  },
+  {
+    "case": "disabled",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"template\":\"retired-summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "upstream": "{\"template\":\"retired-summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "reply": "{\"upstream\":\"received\"}"
+  },
+  {
+    "case": "disabled",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"template\":\"retired-summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "upstream": "{\"template\":\"retired-summary\",\"properties\":{\"topic\":\"the plan\"}}",
+    "reply": "{\"upstream\":\"received\"}"
+  },
+  {
+    "case": "direct",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"model\":\"fixture-chat\",\"messages\":[{\"role\":\"user\",\"content\":\"Summarize status.\"}]}",
+    "upstream": "{\"model\":\"fixture-chat\",\"messages\":[{\"role\":\"user\",\"content\":\"Summarize status.\"}]}",
+    "reply": "{\"upstream\":\"received\"}"
+  },
+  {
+    "case": "direct",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"model\":\"fixture-chat\",\"messages\":[{\"role\":\"user\",\"content\":\"Summarize status.\"}]}",
+    "upstream": "{\"model\":\"fixture-chat\",\"messages\":[{\"role\":\"user\",\"content\":\"Summarize status.\"}]}",
+    "reply": "{\"upstream\":\"received\"}"
+  },
+  {
+    "case": "direct",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"model\":\"fixture-chat\",\"messages\":[{\"role\":\"user\",\"content\":\"Summarize status.\"}]}",
+    "upstream": "{\"model\":\"fixture-chat\",\"messages\":[{\"role\":\"user\",\"content\":\"Summarize status.\"}]}",
+    "reply": "{\"upstream\":\"received\"}"
+  },
+  {
+    "case": "direct",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"model\":\"fixture-chat\",\"messages\":[{\"role\":\"user\",\"content\":\"Summarize status.\"}]}",
+    "upstream": "{\"model\":\"fixture-chat\",\"messages\":[{\"role\":\"user\",\"content\":\"Summarize status.\"}]}",
+    "reply": "{\"upstream\":\"received\"}"
+  },
+  {
+    "case": "direct",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"model\":\"fixture-chat\",\"messages\":[{\"role\":\"user\",\"content\":\"Summarize status.\"}]}",
+    "upstream": "{\"model\":\"fixture-chat\",\"messages\":[{\"role\":\"user\",\"content\":\"Summarize status.\"}]}",
+    "reply": "{\"upstream\":\"received\"}"
+  },
+  {
+    "case": "direct",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"model\":\"fixture-chat\",\"messages\":[{\"role\":\"user\",\"content\":\"Summarize status.\"}]}",
+    "upstream": "{\"model\":\"fixture-chat\",\"messages\":[{\"role\":\"user\",\"content\":\"Summarize status.\"}]}",
+    "reply": "{\"upstream\":\"received\"}"
+  }
+]
