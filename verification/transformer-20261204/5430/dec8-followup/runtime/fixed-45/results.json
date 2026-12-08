@@ -1,0 +1,4538 @@
+[
+  {
+    "case": "rename-map-large",
+    "route": "plugin",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "rename-map-large-plugin-0",
+      "x-fixture-case": "rename-map-large",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"old\":9007199254740993}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "x-fixture-case",
+          "rename-map-large"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-observation-id",
+          "rename-map-large-plugin-0"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-request-id",
+          "7b20040c-e02a-4c3c-8b3c-6cc8449b6ce4"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333147"
+        ],
+        [
+          "transfer-encoding",
+          "chunked"
+        ]
+      ],
+      "body": "{\n  \"renamed\": 9007199254740993,\n  \"copied\": 9007199254740993,\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"obj\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n"
+    },
+    "response_headers": [
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333147"
+      ],
+      [
+        "req-cost-time",
+        "63"
+      ],
+      [
+        "resp-start-time",
+        "1796721333211"
+      ],
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "32"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "transfer-encoding",
+        "chunked"
+      ]
+    ],
+    "response_body": "{\n  \"renamed\": 9007199254740993,\n  \"copied\": 9007199254740993,\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"obj\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n",
+    "response_sha256": "45e3ed8ef9141bbcebb0382f62fb9ab1c2bb541fe29c5fd9ff8514d598c86ffc"
+  },
+  {
+    "case": "rename-map-large",
+    "route": "plugin",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "rename-map-large-plugin-1",
+      "x-fixture-case": "rename-map-large",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"old\":9007199254740993}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "x-fixture-case",
+          "rename-map-large"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-observation-id",
+          "rename-map-large-plugin-1"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-request-id",
+          "055326b4-fdb6-492b-94e1-0cad5c149c5f"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333221"
+        ],
+        [
+          "transfer-encoding",
+          "chunked"
+        ]
+      ],
+      "body": "{\n  \"renamed\": 9007199254740993,\n  \"copied\": 9007199254740993,\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"obj\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n"
+    },
+    "response_headers": [
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333221"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "resp-start-time",
+        "1796721333224"
+      ],
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "transfer-encoding",
+        "chunked"
+      ]
+    ],
+    "response_body": "{\n  \"renamed\": 9007199254740993,\n  \"copied\": 9007199254740993,\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"obj\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n",
+    "response_sha256": "45e3ed8ef9141bbcebb0382f62fb9ab1c2bb541fe29c5fd9ff8514d598c86ffc"
+  },
+  {
+    "case": "rename-map-large",
+    "route": "plugin",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "rename-map-large-plugin-2",
+      "x-fixture-case": "rename-map-large",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"old\":9007199254740993}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "x-fixture-case",
+          "rename-map-large"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-observation-id",
+          "rename-map-large-plugin-2"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-request-id",
+          "d7b902cc-9411-4166-b897-f1de202cfe88"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333229"
+        ],
+        [
+          "transfer-encoding",
+          "chunked"
+        ]
+      ],
+      "body": "{\n  \"renamed\": 9007199254740993,\n  \"copied\": 9007199254740993,\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"obj\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n"
+    },
+    "response_headers": [
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333229"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "resp-start-time",
+        "1796721333233"
+      ],
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "transfer-encoding",
+        "chunked"
+      ]
+    ],
+    "response_body": "{\n  \"renamed\": 9007199254740993,\n  \"copied\": 9007199254740993,\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"obj\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n",
+    "response_sha256": "45e3ed8ef9141bbcebb0382f62fb9ab1c2bb541fe29c5fd9ff8514d598c86ffc"
+  },
+  {
+    "case": "rename-map-large",
+    "route": "bypass",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "rename-map-large-bypass-0",
+      "x-fixture-case": "rename-map-large",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"old\":9007199254740993}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-length",
+          "24"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-observation-id",
+          "rename-map-large-bypass-0"
+        ],
+        [
+          "x-fixture-case",
+          "rename-map-large"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "x-request-id",
+          "2870848d-f389-475b-89b6-ae2d155b5030"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333241"
+        ]
+      ],
+      "body": "{\"old\":9007199254740993}"
+    },
+    "response_headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "content-length",
+        "24"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333241"
+      ],
+      [
+        "resp-start-time",
+        "1796721333244"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "3"
+      ]
+    ],
+    "response_body": "{\"old\":9007199254740993}",
+    "response_sha256": "ebe458490e1fb5f4f1fe20fb94712e7100c8cf7a3be70a84683c61309ab9a600"
+  },
+  {
+    "case": "rename-map-large",
+    "route": "bypass",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "rename-map-large-bypass-1",
+      "x-fixture-case": "rename-map-large",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"old\":9007199254740993}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-length",
+          "24"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-observation-id",
+          "rename-map-large-bypass-1"
+        ],
+        [
+          "x-fixture-case",
+          "rename-map-large"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "x-request-id",
+          "a5f68d70-0ca9-4f29-99c8-bbdcf6b976bc"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333255"
+        ]
+      ],
+      "body": "{\"old\":9007199254740993}"
+    },
+    "response_headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "content-length",
+        "24"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333255"
+      ],
+      [
+        "resp-start-time",
+        "1796721333258"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "3"
+      ]
+    ],
+    "response_body": "{\"old\":9007199254740993}",
+    "response_sha256": "ebe458490e1fb5f4f1fe20fb94712e7100c8cf7a3be70a84683c61309ab9a600"
+  },
+  {
+    "case": "rename-map-large",
+    "route": "bypass",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "rename-map-large-bypass-2",
+      "x-fixture-case": "rename-map-large",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"old\":9007199254740993}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-length",
+          "24"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-observation-id",
+          "rename-map-large-bypass-2"
+        ],
+        [
+          "x-fixture-case",
+          "rename-map-large"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "x-request-id",
+          "62c493b6-5508-4f17-af49-7f3470cbcbcd"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333268"
+        ]
+      ],
+      "body": "{\"old\":9007199254740993}"
+    },
+    "response_headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "content-length",
+        "24"
+      ],
+      [
+        "req-cost-time",
+        "4"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333268"
+      ],
+      [
+        "resp-start-time",
+        "1796721333272"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "3"
+      ]
+    ],
+    "response_body": "{\"old\":9007199254740993}",
+    "response_sha256": "ebe458490e1fb5f4f1fe20fb94712e7100c8cf7a3be70a84683c61309ab9a600"
+  },
+  {
+    "case": "rename-map-lexical",
+    "route": "plugin",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "rename-map-lexical-plugin-0",
+      "x-fixture-case": "rename-map-lexical",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"old\":{\"z\":[-9007199254740993,1.0,1e3,\"\\u0061\"],\"a\":2}}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "x-fixture-case",
+          "rename-map-lexical"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-observation-id",
+          "rename-map-lexical-plugin-0"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-request-id",
+          "eb3bdcf2-ed8f-45c8-918a-56b87e00a4d3"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333284"
+        ],
+        [
+          "transfer-encoding",
+          "chunked"
+        ]
+      ],
+      "body": "{\n  \"renamed\": {\n    \"z\": [-9007199254740993, 1.0, 1e3, \"\\u0061\"],\n    \"a\": 2\n  },\n  \"copied\": {\n    \"z\": [-9007199254740993, 1.0, 1e3, \"\\u0061\"],\n    \"a\": 2\n  },\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"obj\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n"
+    },
+    "response_headers": [
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333284"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "resp-start-time",
+        "1796721333288"
+      ],
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "transfer-encoding",
+        "chunked"
+      ]
+    ],
+    "response_body": "{\n  \"renamed\": {\n    \"z\": [-9007199254740993, 1.0, 1e3, \"\\u0061\"],\n    \"a\": 2\n  },\n  \"copied\": {\n    \"z\": [-9007199254740993, 1.0, 1e3, \"\\u0061\"],\n    \"a\": 2\n  },\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"obj\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n",
+    "response_sha256": "fdd45a23131f2dafd5e7ba31186388cb7e15c802e711493ddb985a452fde8d46"
+  },
+  {
+    "case": "rename-map-lexical",
+    "route": "plugin",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "rename-map-lexical-plugin-1",
+      "x-fixture-case": "rename-map-lexical",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"old\":{\"z\":[-9007199254740993,1.0,1e3,\"\\u0061\"],\"a\":2}}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "x-fixture-case",
+          "rename-map-lexical"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-observation-id",
+          "rename-map-lexical-plugin-1"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-request-id",
+          "ab997681-a9c4-4542-8784-2f05c81258e1"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333307"
+        ],
+        [
+          "transfer-encoding",
+          "chunked"
+        ]
+      ],
+      "body": "{\n  \"renamed\": {\n    \"z\": [-9007199254740993, 1.0, 1e3, \"\\u0061\"],\n    \"a\": 2\n  },\n  \"copied\": {\n    \"z\": [-9007199254740993, 1.0, 1e3, \"\\u0061\"],\n    \"a\": 2\n  },\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"obj\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n"
+    },
+    "response_headers": [
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333307"
+      ],
+      [
+        "req-cost-time",
+        "4"
+      ],
+      [
+        "resp-start-time",
+        "1796721333312"
+      ],
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "3"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "transfer-encoding",
+        "chunked"
+      ]
+    ],
+    "response_body": "{\n  \"renamed\": {\n    \"z\": [-9007199254740993, 1.0, 1e3, \"\\u0061\"],\n    \"a\": 2\n  },\n  \"copied\": {\n    \"z\": [-9007199254740993, 1.0, 1e3, \"\\u0061\"],\n    \"a\": 2\n  },\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"obj\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n",
+    "response_sha256": "fdd45a23131f2dafd5e7ba31186388cb7e15c802e711493ddb985a452fde8d46"
+  },
+  {
+    "case": "rename-map-lexical",
+    "route": "plugin",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "rename-map-lexical-plugin-2",
+      "x-fixture-case": "rename-map-lexical",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"old\":{\"z\":[-9007199254740993,1.0,1e3,\"\\u0061\"],\"a\":2}}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "x-fixture-case",
+          "rename-map-lexical"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-observation-id",
+          "rename-map-lexical-plugin-2"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-request-id",
+          "6651ff8d-e76a-40a1-9ff0-2178ace1e4f4"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333323"
+        ],
+        [
+          "transfer-encoding",
+          "chunked"
+        ]
+      ],
+      "body": "{\n  \"renamed\": {\n    \"z\": [-9007199254740993, 1.0, 1e3, \"\\u0061\"],\n    \"a\": 2\n  },\n  \"copied\": {\n    \"z\": [-9007199254740993, 1.0, 1e3, \"\\u0061\"],\n    \"a\": 2\n  },\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"obj\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n"
+    },
+    "response_headers": [
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333323"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "resp-start-time",
+        "1796721333326"
+      ],
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "transfer-encoding",
+        "chunked"
+      ]
+    ],
+    "response_body": "{\n  \"renamed\": {\n    \"z\": [-9007199254740993, 1.0, 1e3, \"\\u0061\"],\n    \"a\": 2\n  },\n  \"copied\": {\n    \"z\": [-9007199254740993, 1.0, 1e3, \"\\u0061\"],\n    \"a\": 2\n  },\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"obj\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n",
+    "response_sha256": "fdd45a23131f2dafd5e7ba31186388cb7e15c802e711493ddb985a452fde8d46"
+  },
+  {
+    "case": "rename-map-lexical",
+    "route": "bypass",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "rename-map-lexical-bypass-0",
+      "x-fixture-case": "rename-map-lexical",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"old\":{\"z\":[-9007199254740993,1.0,1e3,\"\\u0061\"],\"a\":2}}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-length",
+          "56"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-observation-id",
+          "rename-map-lexical-bypass-0"
+        ],
+        [
+          "x-fixture-case",
+          "rename-map-lexical"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "x-request-id",
+          "14072edb-9e3e-4aee-b51b-df55abbde4cd"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333387"
+        ]
+      ],
+      "body": "{\"old\":{\"z\":[-9007199254740993,1.0,1e3,\"\\u0061\"],\"a\":2}}"
+    },
+    "response_headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "content-length",
+        "56"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333387"
+      ],
+      [
+        "resp-start-time",
+        "1796721333391"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "response_body": "{\"old\":{\"z\":[-9007199254740993,1.0,1e3,\"\\u0061\"],\"a\":2}}",
+    "response_sha256": "545276c55d7b79b9447c4c1c6bfcda6c0437587cbc7f83ef583257bcdc5f131d"
+  },
+  {
+    "case": "rename-map-lexical",
+    "route": "bypass",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "rename-map-lexical-bypass-1",
+      "x-fixture-case": "rename-map-lexical",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"old\":{\"z\":[-9007199254740993,1.0,1e3,\"\\u0061\"],\"a\":2}}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-length",
+          "56"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-observation-id",
+          "rename-map-lexical-bypass-1"
+        ],
+        [
+          "x-fixture-case",
+          "rename-map-lexical"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "x-request-id",
+          "91a182a4-92e1-4027-bf23-55888b42edbf"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333398"
+        ]
+      ],
+      "body": "{\"old\":{\"z\":[-9007199254740993,1.0,1e3,\"\\u0061\"],\"a\":2}}"
+    },
+    "response_headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "content-length",
+        "56"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333398"
+      ],
+      [
+        "resp-start-time",
+        "1796721333401"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "response_body": "{\"old\":{\"z\":[-9007199254740993,1.0,1e3,\"\\u0061\"],\"a\":2}}",
+    "response_sha256": "545276c55d7b79b9447c4c1c6bfcda6c0437587cbc7f83ef583257bcdc5f131d"
+  },
+  {
+    "case": "rename-map-lexical",
+    "route": "bypass",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "rename-map-lexical-bypass-2",
+      "x-fixture-case": "rename-map-lexical",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"old\":{\"z\":[-9007199254740993,1.0,1e3,\"\\u0061\"],\"a\":2}}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-length",
+          "56"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-observation-id",
+          "rename-map-lexical-bypass-2"
+        ],
+        [
+          "x-fixture-case",
+          "rename-map-lexical"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "x-request-id",
+          "741696a4-1245-4e16-946d-e08185e331b5"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333410"
+        ]
+      ],
+      "body": "{\"old\":{\"z\":[-9007199254740993,1.0,1e3,\"\\u0061\"],\"a\":2}}"
+    },
+    "response_headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "content-length",
+        "56"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333410"
+      ],
+      [
+        "resp-start-time",
+        "1796721333413"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "response_body": "{\"old\":{\"z\":[-9007199254740993,1.0,1e3,\"\\u0061\"],\"a\":2}}",
+    "response_sha256": "545276c55d7b79b9447c4c1c6bfcda6c0437587cbc7f83ef583257bcdc5f131d"
+  },
+  {
+    "case": "append-array",
+    "route": "plugin",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "append-array-plugin-0",
+      "x-fixture-case": "append-array",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"arr\":[9007199254740993,1.0,1e3,{\"z\":1,\"a\":2},\"\\u0061\"]}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "x-fixture-case",
+          "append-array"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-observation-id",
+          "append-array-plugin-0"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-request-id",
+          "9b86d9ce-989b-4d8a-87c8-fdfe10ab525d"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333419"
+        ],
+        [
+          "transfer-encoding",
+          "chunked"
+        ]
+      ],
+      "body": "{\n  \"arr\": [\n    9007199254740993,\n    1.0,\n    1e3,\n    {\n      \"z\": 1,\n      \"a\": 2\n    },\n    \"\\u0061\",\n    \"1\"\n  ],\n  \"fromHeader\": [\"from-header\"],\n  \"obj\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n"
+    },
+    "response_headers": [
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333419"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "resp-start-time",
+        "1796721333421"
+      ],
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "transfer-encoding",
+        "chunked"
+      ]
+    ],
+    "response_body": "{\n  \"arr\": [\n    9007199254740993,\n    1.0,\n    1e3,\n    {\n      \"z\": 1,\n      \"a\": 2\n    },\n    \"\\u0061\",\n    \"1\"\n  ],\n  \"fromHeader\": [\"from-header\"],\n  \"obj\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n",
+    "response_sha256": "ad7c33184fedc8ee984d18eaf6ffbfddab0a57313c2f21186c0e7c9f5566035e"
+  },
+  {
+    "case": "append-array",
+    "route": "plugin",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "append-array-plugin-1",
+      "x-fixture-case": "append-array",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"arr\":[9007199254740993,1.0,1e3,{\"z\":1,\"a\":2},\"\\u0061\"]}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "x-fixture-case",
+          "append-array"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-observation-id",
+          "append-array-plugin-1"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-request-id",
+          "92bc340c-8d9d-4d5f-a4af-b16e92f3d8f8"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333429"
+        ],
+        [
+          "transfer-encoding",
+          "chunked"
+        ]
+      ],
+      "body": "{\n  \"arr\": [\n    9007199254740993,\n    1.0,\n    1e3,\n    {\n      \"z\": 1,\n      \"a\": 2\n    },\n    \"\\u0061\",\n    \"1\"\n  ],\n  \"fromHeader\": [\"from-header\"],\n  \"obj\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n"
+    },
+    "response_headers": [
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333429"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "resp-start-time",
+        "1796721333432"
+      ],
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "transfer-encoding",
+        "chunked"
+      ]
+    ],
+    "response_body": "{\n  \"arr\": [\n    9007199254740993,\n    1.0,\n    1e3,\n    {\n      \"z\": 1,\n      \"a\": 2\n    },\n    \"\\u0061\",\n    \"1\"\n  ],\n  \"fromHeader\": [\"from-header\"],\n  \"obj\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n",
+    "response_sha256": "ad7c33184fedc8ee984d18eaf6ffbfddab0a57313c2f21186c0e7c9f5566035e"
+  },
+  {
+    "case": "append-array",
+    "route": "plugin",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "append-array-plugin-2",
+      "x-fixture-case": "append-array",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"arr\":[9007199254740993,1.0,1e3,{\"z\":1,\"a\":2},\"\\u0061\"]}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "x-fixture-case",
+          "append-array"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-observation-id",
+          "append-array-plugin-2"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-request-id",
+          "30fae411-43c9-46a6-bd2f-bc24b523bf50"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333439"
+        ],
+        [
+          "transfer-encoding",
+          "chunked"
+        ]
+      ],
+      "body": "{\n  \"arr\": [\n    9007199254740993,\n    1.0,\n    1e3,\n    {\n      \"z\": 1,\n      \"a\": 2\n    },\n    \"\\u0061\",\n    \"1\"\n  ],\n  \"fromHeader\": [\"from-header\"],\n  \"obj\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n"
+    },
+    "response_headers": [
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333439"
+      ],
+      [
+        "req-cost-time",
+        "4"
+      ],
+      [
+        "resp-start-time",
+        "1796721333444"
+      ],
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "transfer-encoding",
+        "chunked"
+      ]
+    ],
+    "response_body": "{\n  \"arr\": [\n    9007199254740993,\n    1.0,\n    1e3,\n    {\n      \"z\": 1,\n      \"a\": 2\n    },\n    \"\\u0061\",\n    \"1\"\n  ],\n  \"fromHeader\": [\"from-header\"],\n  \"obj\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n",
+    "response_sha256": "ad7c33184fedc8ee984d18eaf6ffbfddab0a57313c2f21186c0e7c9f5566035e"
+  },
+  {
+    "case": "append-array",
+    "route": "bypass",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "append-array-bypass-0",
+      "x-fixture-case": "append-array",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"arr\":[9007199254740993,1.0,1e3,{\"z\":1,\"a\":2},\"\\u0061\"]}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-length",
+          "57"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-observation-id",
+          "append-array-bypass-0"
+        ],
+        [
+          "x-fixture-case",
+          "append-array"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "x-request-id",
+          "c9aa165e-7f31-4d38-be4d-ff7aa9b7bb06"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333452"
+        ]
+      ],
+      "body": "{\"arr\":[9007199254740993,1.0,1e3,{\"z\":1,\"a\":2},\"\\u0061\"]}"
+    },
+    "response_headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "content-length",
+        "57"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333452"
+      ],
+      [
+        "resp-start-time",
+        "1796721333454"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "response_body": "{\"arr\":[9007199254740993,1.0,1e3,{\"z\":1,\"a\":2},\"\\u0061\"]}",
+    "response_sha256": "a1efca270b125eda07102cd6abff5a45f65787e7110778e4e0269beffe697362"
+  },
+  {
+    "case": "append-array",
+    "route": "bypass",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "append-array-bypass-1",
+      "x-fixture-case": "append-array",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"arr\":[9007199254740993,1.0,1e3,{\"z\":1,\"a\":2},\"\\u0061\"]}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-length",
+          "57"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-observation-id",
+          "append-array-bypass-1"
+        ],
+        [
+          "x-fixture-case",
+          "append-array"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "x-request-id",
+          "88713278-7a9a-4042-be76-c7ad0381d76f"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333462"
+        ]
+      ],
+      "body": "{\"arr\":[9007199254740993,1.0,1e3,{\"z\":1,\"a\":2},\"\\u0061\"]}"
+    },
+    "response_headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "content-length",
+        "57"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333462"
+      ],
+      [
+        "resp-start-time",
+        "1796721333465"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "response_body": "{\"arr\":[9007199254740993,1.0,1e3,{\"z\":1,\"a\":2},\"\\u0061\"]}",
+    "response_sha256": "a1efca270b125eda07102cd6abff5a45f65787e7110778e4e0269beffe697362"
+  },
+  {
+    "case": "append-array",
+    "route": "bypass",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "append-array-bypass-2",
+      "x-fixture-case": "append-array",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"arr\":[9007199254740993,1.0,1e3,{\"z\":1,\"a\":2},\"\\u0061\"]}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-length",
+          "57"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-observation-id",
+          "append-array-bypass-2"
+        ],
+        [
+          "x-fixture-case",
+          "append-array"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "x-request-id",
+          "daeecbee-fc10-46bf-8a00-a2d9867bef73"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333471"
+        ]
+      ],
+      "body": "{\"arr\":[9007199254740993,1.0,1e3,{\"z\":1,\"a\":2},\"\\u0061\"]}"
+    },
+    "response_headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "content-length",
+        "57"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333471"
+      ],
+      [
+        "resp-start-time",
+        "1796721333474"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "response_body": "{\"arr\":[9007199254740993,1.0,1e3,{\"z\":1,\"a\":2},\"\\u0061\"]}",
+    "response_sha256": "a1efca270b125eda07102cd6abff5a45f65787e7110778e4e0269beffe697362"
+  },
+  {
+    "case": "append-string",
+    "route": "plugin",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "append-string-plugin-0",
+      "x-fixture-case": "append-string",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"obj\":\"abc\"}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "x-fixture-case",
+          "append-string"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-observation-id",
+          "append-string-plugin-0"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-request-id",
+          "a61bbbf2-4b24-4bbb-942b-1c82705674d3"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333482"
+        ],
+        [
+          "transfer-encoding",
+          "chunked"
+        ]
+      ],
+      "body": "{\n  \"obj\": [\"abc\", \"1\"],\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n"
+    },
+    "response_headers": [
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333482"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "resp-start-time",
+        "1796721333486"
+      ],
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "transfer-encoding",
+        "chunked"
+      ]
+    ],
+    "response_body": "{\n  \"obj\": [\"abc\", \"1\"],\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n",
+    "response_sha256": "1527cf913589221ae6ba9c90a3620d0cb680ab571119785f07b14918afa3f700"
+  },
+  {
+    "case": "append-string",
+    "route": "plugin",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "append-string-plugin-1",
+      "x-fixture-case": "append-string",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"obj\":\"abc\"}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "x-fixture-case",
+          "append-string"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-observation-id",
+          "append-string-plugin-1"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-request-id",
+          "96f374fa-e4a1-4765-9b63-ef18d05c3d5b"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333494"
+        ],
+        [
+          "transfer-encoding",
+          "chunked"
+        ]
+      ],
+      "body": "{\n  \"obj\": [\"abc\", \"1\"],\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n"
+    },
+    "response_headers": [
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333494"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "resp-start-time",
+        "1796721333498"
+      ],
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "transfer-encoding",
+        "chunked"
+      ]
+    ],
+    "response_body": "{\n  \"obj\": [\"abc\", \"1\"],\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n",
+    "response_sha256": "1527cf913589221ae6ba9c90a3620d0cb680ab571119785f07b14918afa3f700"
+  },
+  {
+    "case": "append-string",
+    "route": "plugin",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "append-string-plugin-2",
+      "x-fixture-case": "append-string",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"obj\":\"abc\"}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "x-fixture-case",
+          "append-string"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-observation-id",
+          "append-string-plugin-2"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-request-id",
+          "64b8fc8c-c01b-4bd8-a62c-c2b36febf70b"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333504"
+        ],
+        [
+          "transfer-encoding",
+          "chunked"
+        ]
+      ],
+      "body": "{\n  \"obj\": [\"abc\", \"1\"],\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n"
+    },
+    "response_headers": [
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333504"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "resp-start-time",
+        "1796721333508"
+      ],
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "transfer-encoding",
+        "chunked"
+      ]
+    ],
+    "response_body": "{\n  \"obj\": [\"abc\", \"1\"],\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n",
+    "response_sha256": "1527cf913589221ae6ba9c90a3620d0cb680ab571119785f07b14918afa3f700"
+  },
+  {
+    "case": "append-string",
+    "route": "bypass",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "append-string-bypass-0",
+      "x-fixture-case": "append-string",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"obj\":\"abc\"}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-length",
+          "13"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-observation-id",
+          "append-string-bypass-0"
+        ],
+        [
+          "x-fixture-case",
+          "append-string"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "x-request-id",
+          "277743ea-eee8-416b-8ea9-5c1704b59e59"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333516"
+        ]
+      ],
+      "body": "{\"obj\":\"abc\"}"
+    },
+    "response_headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "content-length",
+        "13"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333516"
+      ],
+      [
+        "resp-start-time",
+        "1796721333518"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "response_body": "{\"obj\":\"abc\"}",
+    "response_sha256": "45ff9de0fd0d12e52e8f439f7936190baca9478669eb291309d7cf552247235c"
+  },
+  {
+    "case": "append-string",
+    "route": "bypass",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "append-string-bypass-1",
+      "x-fixture-case": "append-string",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"obj\":\"abc\"}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-length",
+          "13"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-observation-id",
+          "append-string-bypass-1"
+        ],
+        [
+          "x-fixture-case",
+          "append-string"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "x-request-id",
+          "7c1f9a6f-a2c7-4d2a-b2e8-91d82f32ba73"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333524"
+        ]
+      ],
+      "body": "{\"obj\":\"abc\"}"
+    },
+    "response_headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "content-length",
+        "13"
+      ],
+      [
+        "req-cost-time",
+        "9"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333524"
+      ],
+      [
+        "resp-start-time",
+        "1796721333533"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "9"
+      ]
+    ],
+    "response_body": "{\"obj\":\"abc\"}",
+    "response_sha256": "45ff9de0fd0d12e52e8f439f7936190baca9478669eb291309d7cf552247235c"
+  },
+  {
+    "case": "append-string",
+    "route": "bypass",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "append-string-bypass-2",
+      "x-fixture-case": "append-string",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"obj\":\"abc\"}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-length",
+          "13"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-observation-id",
+          "append-string-bypass-2"
+        ],
+        [
+          "x-fixture-case",
+          "append-string"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "x-request-id",
+          "b104c658-f503-44cb-ad82-583d5aafe4b5"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333581"
+        ]
+      ],
+      "body": "{\"obj\":\"abc\"}"
+    },
+    "response_headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "content-length",
+        "13"
+      ],
+      [
+        "req-cost-time",
+        "4"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333581"
+      ],
+      [
+        "resp-start-time",
+        "1796721333586"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "3"
+      ]
+    ],
+    "response_body": "{\"obj\":\"abc\"}",
+    "response_sha256": "45ff9de0fd0d12e52e8f439f7936190baca9478669eb291309d7cf552247235c"
+  },
+  {
+    "case": "append-object",
+    "route": "plugin",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "append-object-plugin-0",
+      "x-fixture-case": "append-object",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"obj\":{\"z\":9007199254740993,\"a\":1,\"a\":2}}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "x-fixture-case",
+          "append-object"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-observation-id",
+          "append-object-plugin-0"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-request-id",
+          "88ad8b62-1ccb-420d-a3eb-7dd1dc828ec9"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333600"
+        ],
+        [
+          "transfer-encoding",
+          "chunked"
+        ]
+      ],
+      "body": "{\n  \"obj\": [\n    {\n      \"z\": 9007199254740993,\n      \"a\": 1,\n      \"a\": 2\n    },\n    \"1\"\n  ],\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n"
+    },
+    "response_headers": [
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333600"
+      ],
+      [
+        "req-cost-time",
+        "5"
+      ],
+      [
+        "resp-start-time",
+        "1796721333606"
+      ],
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "4"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "transfer-encoding",
+        "chunked"
+      ]
+    ],
+    "response_body": "{\n  \"obj\": [\n    {\n      \"z\": 9007199254740993,\n      \"a\": 1,\n      \"a\": 2\n    },\n    \"1\"\n  ],\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n",
+    "response_sha256": "0c0d643892d194cb9b80b4237a13c3ec9eeb2ad4b2b4797d1b785095cc4795df"
+  },
+  {
+    "case": "append-object",
+    "route": "plugin",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "append-object-plugin-1",
+      "x-fixture-case": "append-object",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"obj\":{\"z\":9007199254740993,\"a\":1,\"a\":2}}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "x-fixture-case",
+          "append-object"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-observation-id",
+          "append-object-plugin-1"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-request-id",
+          "891bc7c1-5ffc-4ac9-8bde-754b8873a436"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333618"
+        ],
+        [
+          "transfer-encoding",
+          "chunked"
+        ]
+      ],
+      "body": "{\n  \"obj\": [\n    {\n      \"z\": 9007199254740993,\n      \"a\": 1,\n      \"a\": 2\n    },\n    \"1\"\n  ],\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n"
+    },
+    "response_headers": [
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333618"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "resp-start-time",
+        "1796721333622"
+      ],
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "transfer-encoding",
+        "chunked"
+      ]
+    ],
+    "response_body": "{\n  \"obj\": [\n    {\n      \"z\": 9007199254740993,\n      \"a\": 1,\n      \"a\": 2\n    },\n    \"1\"\n  ],\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n",
+    "response_sha256": "0c0d643892d194cb9b80b4237a13c3ec9eeb2ad4b2b4797d1b785095cc4795df"
+  },
+  {
+    "case": "append-object",
+    "route": "plugin",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "append-object-plugin-2",
+      "x-fixture-case": "append-object",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"obj\":{\"z\":9007199254740993,\"a\":1,\"a\":2}}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "x-fixture-case",
+          "append-object"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-observation-id",
+          "append-object-plugin-2"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-request-id",
+          "fedc21b9-6139-4624-ad33-a58a55210faf"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333631"
+        ],
+        [
+          "transfer-encoding",
+          "chunked"
+        ]
+      ],
+      "body": "{\n  \"obj\": [\n    {\n      \"z\": 9007199254740993,\n      \"a\": 1,\n      \"a\": 2\n    },\n    \"1\"\n  ],\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n"
+    },
+    "response_headers": [
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333631"
+      ],
+      [
+        "req-cost-time",
+        "5"
+      ],
+      [
+        "resp-start-time",
+        "1796721333636"
+      ],
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "3"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "transfer-encoding",
+        "chunked"
+      ]
+    ],
+    "response_body": "{\n  \"obj\": [\n    {\n      \"z\": 9007199254740993,\n      \"a\": 1,\n      \"a\": 2\n    },\n    \"1\"\n  ],\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"empty\": \"1\",\n  \"nullValue\": \"1\",\n  \"new\": \"1\",\n  \"configured\": 9007199254740992\n}\n",
+    "response_sha256": "0c0d643892d194cb9b80b4237a13c3ec9eeb2ad4b2b4797d1b785095cc4795df"
+  },
+  {
+    "case": "append-object",
+    "route": "bypass",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "append-object-bypass-0",
+      "x-fixture-case": "append-object",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"obj\":{\"z\":9007199254740993,\"a\":1,\"a\":2}}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-length",
+          "42"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-observation-id",
+          "append-object-bypass-0"
+        ],
+        [
+          "x-fixture-case",
+          "append-object"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "x-request-id",
+          "6b1f0f83-9a59-456b-8bdb-56d606d409dd"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333643"
+        ]
+      ],
+      "body": "{\"obj\":{\"z\":9007199254740993,\"a\":1,\"a\":2}}"
+    },
+    "response_headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "content-length",
+        "42"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333643"
+      ],
+      [
+        "resp-start-time",
+        "1796721333645"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "response_body": "{\"obj\":{\"z\":9007199254740993,\"a\":1,\"a\":2}}",
+    "response_sha256": "5eddddfd18881919a2c82e1d9becf9f3ee1805d94addeeee896130303f632953"
+  },
+  {
+    "case": "append-object",
+    "route": "bypass",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "append-object-bypass-1",
+      "x-fixture-case": "append-object",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"obj\":{\"z\":9007199254740993,\"a\":1,\"a\":2}}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-length",
+          "42"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-observation-id",
+          "append-object-bypass-1"
+        ],
+        [
+          "x-fixture-case",
+          "append-object"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "x-request-id",
+          "f88f4954-7059-4f5d-9738-46218faf034e"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333652"
+        ]
+      ],
+      "body": "{\"obj\":{\"z\":9007199254740993,\"a\":1,\"a\":2}}"
+    },
+    "response_headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "content-length",
+        "42"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333652"
+      ],
+      [
+        "resp-start-time",
+        "1796721333655"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "response_body": "{\"obj\":{\"z\":9007199254740993,\"a\":1,\"a\":2}}",
+    "response_sha256": "5eddddfd18881919a2c82e1d9becf9f3ee1805d94addeeee896130303f632953"
+  },
+  {
+    "case": "append-object",
+    "route": "bypass",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "append-object-bypass-2",
+      "x-fixture-case": "append-object",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"obj\":{\"z\":9007199254740993,\"a\":1,\"a\":2}}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-length",
+          "42"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-observation-id",
+          "append-object-bypass-2"
+        ],
+        [
+          "x-fixture-case",
+          "append-object"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "x-request-id",
+          "2c4e726b-fc69-4819-8f28-507299029d67"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333661"
+        ]
+      ],
+      "body": "{\"obj\":{\"z\":9007199254740993,\"a\":1,\"a\":2}}"
+    },
+    "response_headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "content-length",
+        "42"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333661"
+      ],
+      [
+        "resp-start-time",
+        "1796721333664"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "response_body": "{\"obj\":{\"z\":9007199254740993,\"a\":1,\"a\":2}}",
+    "response_sha256": "5eddddfd18881919a2c82e1d9becf9f3ee1805d94addeeee896130303f632953"
+  },
+  {
+    "case": "append-controls",
+    "route": "plugin",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "append-controls-plugin-0",
+      "x-fixture-case": "append-controls",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"empty\":[ ],\"nullValue\":null,\"configured\":[\"existing\"]}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "x-fixture-case",
+          "append-controls"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-observation-id",
+          "append-controls-plugin-0"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-request-id",
+          "0baf5245-3521-43ed-8fda-5a5443b1719d"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333670"
+        ],
+        [
+          "transfer-encoding",
+          "chunked"
+        ]
+      ],
+      "body": "{\n  \"empty\": [\"1\"],\n  \"nullValue\": [null, \"1\"],\n  \"configured\": [\"existing\", 9007199254740992],\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"obj\": \"1\",\n  \"new\": \"1\"\n}\n"
+    },
+    "response_headers": [
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333670"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "resp-start-time",
+        "1796721333672"
+      ],
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "transfer-encoding",
+        "chunked"
+      ]
+    ],
+    "response_body": "{\n  \"empty\": [\"1\"],\n  \"nullValue\": [null, \"1\"],\n  \"configured\": [\"existing\", 9007199254740992],\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"obj\": \"1\",\n  \"new\": \"1\"\n}\n",
+    "response_sha256": "b9acf0295d424f54bab7147e8bd33ee8d74c87b2545fa330442e62ef6b547e97"
+  },
+  {
+    "case": "append-controls",
+    "route": "plugin",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "append-controls-plugin-1",
+      "x-fixture-case": "append-controls",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"empty\":[ ],\"nullValue\":null,\"configured\":[\"existing\"]}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "x-fixture-case",
+          "append-controls"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-observation-id",
+          "append-controls-plugin-1"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-request-id",
+          "91b9a5e2-82ab-4a2e-8a67-bd0f7b259490"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333677"
+        ],
+        [
+          "transfer-encoding",
+          "chunked"
+        ]
+      ],
+      "body": "{\n  \"empty\": [\"1\"],\n  \"nullValue\": [null, \"1\"],\n  \"configured\": [\"existing\", 9007199254740992],\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"obj\": \"1\",\n  \"new\": \"1\"\n}\n"
+    },
+    "response_headers": [
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333677"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "resp-start-time",
+        "1796721333680"
+      ],
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "transfer-encoding",
+        "chunked"
+      ]
+    ],
+    "response_body": "{\n  \"empty\": [\"1\"],\n  \"nullValue\": [null, \"1\"],\n  \"configured\": [\"existing\", 9007199254740992],\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"obj\": \"1\",\n  \"new\": \"1\"\n}\n",
+    "response_sha256": "b9acf0295d424f54bab7147e8bd33ee8d74c87b2545fa330442e62ef6b547e97"
+  },
+  {
+    "case": "append-controls",
+    "route": "plugin",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "append-controls-plugin-2",
+      "x-fixture-case": "append-controls",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"empty\":[ ],\"nullValue\":null,\"configured\":[\"existing\"]}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61667"
+        ],
+        [
+          "x-fixture-case",
+          "append-controls"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-observation-id",
+          "append-controls-plugin-2"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-request-id",
+          "e096f839-c718-4caf-81d1-939c5aceacb1"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333685"
+        ],
+        [
+          "transfer-encoding",
+          "chunked"
+        ]
+      ],
+      "body": "{\n  \"empty\": [\"1\"],\n  \"nullValue\": [null, \"1\"],\n  \"configured\": [\"existing\", 9007199254740992],\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"obj\": \"1\",\n  \"new\": \"1\"\n}\n"
+    },
+    "response_headers": [
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333685"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "resp-start-time",
+        "1796721333687"
+      ],
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "transfer-encoding",
+        "chunked"
+      ]
+    ],
+    "response_body": "{\n  \"empty\": [\"1\"],\n  \"nullValue\": [null, \"1\"],\n  \"configured\": [\"existing\", 9007199254740992],\n  \"fromHeader\": [\"from-header\"],\n  \"arr\": \"1\",\n  \"obj\": \"1\",\n  \"new\": \"1\"\n}\n",
+    "response_sha256": "b9acf0295d424f54bab7147e8bd33ee8d74c87b2545fa330442e62ef6b547e97"
+  },
+  {
+    "case": "append-controls",
+    "route": "bypass",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "append-controls-bypass-0",
+      "x-fixture-case": "append-controls",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"empty\":[ ],\"nullValue\":null,\"configured\":[\"existing\"]}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-length",
+          "56"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-observation-id",
+          "append-controls-bypass-0"
+        ],
+        [
+          "x-fixture-case",
+          "append-controls"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "x-request-id",
+          "08c73d17-99a5-4a97-b80b-9f52dff9ced7"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333692"
+        ]
+      ],
+      "body": "{\"empty\":[ ],\"nullValue\":null,\"configured\":[\"existing\"]}"
+    },
+    "response_headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "content-length",
+        "56"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333692"
+      ],
+      [
+        "resp-start-time",
+        "1796721333694"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "response_body": "{\"empty\":[ ],\"nullValue\":null,\"configured\":[\"existing\"]}",
+    "response_sha256": "4e02235e9e1250dae110f2a8b201739fa02b0e01ca93365db601ac4943ae0d64"
+  },
+  {
+    "case": "append-controls",
+    "route": "bypass",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "append-controls-bypass-1",
+      "x-fixture-case": "append-controls",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"empty\":[ ],\"nullValue\":null,\"configured\":[\"existing\"]}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-length",
+          "56"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-observation-id",
+          "append-controls-bypass-1"
+        ],
+        [
+          "x-fixture-case",
+          "append-controls"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "x-request-id",
+          "1afb787c-5516-46d0-8f67-2d19ffabdbda"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333698"
+        ]
+      ],
+      "body": "{\"empty\":[ ],\"nullValue\":null,\"configured\":[\"existing\"]}"
+    },
+    "response_headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "content-length",
+        "56"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333698"
+      ],
+      [
+        "resp-start-time",
+        "1796721333700"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "response_body": "{\"empty\":[ ],\"nullValue\":null,\"configured\":[\"existing\"]}",
+    "response_sha256": "4e02235e9e1250dae110f2a8b201739fa02b0e01ca93365db601ac4943ae0d64"
+  },
+  {
+    "case": "append-controls",
+    "route": "bypass",
+    "status": 200,
+    "path": "/check?stay=yes&Q=case&old=1&target=keep",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "append-controls-bypass-2",
+      "x-fixture-case": "append-controls",
+      "x-client-id": "client-123",
+      "x-old": "1",
+      "x-target": "keep",
+      "x-fragment-control": "from-header"
+    },
+    "request_body": "{\"empty\":[ ],\"nullValue\":null,\"configured\":[\"existing\"]}",
+    "upstream": {
+      "path": "/check?stay=yes&Q=case&old=1&target=keep",
+      "headers": [
+        [
+          "host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "accept-encoding",
+          "identity"
+        ],
+        [
+          "content-length",
+          "56"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "x-observation-id",
+          "append-controls-bypass-2"
+        ],
+        [
+          "x-fixture-case",
+          "append-controls"
+        ],
+        [
+          "x-client-id",
+          "client-123"
+        ],
+        [
+          "x-old",
+          "1"
+        ],
+        [
+          "x-target",
+          "keep"
+        ],
+        [
+          "x-fragment-control",
+          "from-header"
+        ],
+        [
+          "x-forwarded-proto",
+          "http"
+        ],
+        [
+          "x-envoy-original-host",
+          "127.0.0.1:61666"
+        ],
+        [
+          "x-request-id",
+          "a97c4581-a95b-4a37-a75c-e7568146b822"
+        ],
+        [
+          "x-envoy-expected-rq-timeout-ms",
+          "120000"
+        ],
+        [
+          "req-start-time",
+          "1796721333704"
+        ]
+      ],
+      "body": "{\"empty\":[ ],\"nullValue\":null,\"configured\":[\"existing\"]}"
+    },
+    "response_headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Tue, 08 Dec 2026 09:15:33 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "x-trace-id",
+        "trace-123"
+      ],
+      [
+        "x-fragment-control",
+        "from-header"
+      ],
+      [
+        "content-length",
+        "56"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796721333704"
+      ],
+      [
+        "resp-start-time",
+        "1796721333706"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "response_body": "{\"empty\":[ ],\"nullValue\":null,\"configured\":[\"existing\"]}",
+    "response_sha256": "4e02235e9e1250dae110f2a8b201739fa02b0e01ca93365db601ac4943ae0d64"
+  }
+]

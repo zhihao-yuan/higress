@@ -1,0 +1,184 @@
+[
+  {
+    "label": "baseline-export",
+    "argv": [
+      "git",
+      "archive",
+      "--output=/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec8-verify-precision/baseline.tar",
+      "5fc4a8b2f3f4e0a41d78e065b0d820e630706094",
+      "plugins/wasm-go/extensions/transformer"
+    ],
+    "cwd": "/Users/yuanzhihao/Documents/ChatGPT/PR/work/pr-batch-20261125/transformer-json-number-precision",
+    "env": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off"
+    },
+    "started": "2026-12-08T09:13:03.513808+00:00",
+    "exit": 0,
+    "finished": "2026-12-08T09:13:03.785010+00:00"
+  },
+  {
+    "label": "baseline-extract",
+    "argv": [
+      "tar",
+      "-xf",
+      "/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec8-verify-precision/baseline.tar"
+    ],
+    "cwd": "/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec8-verify-precision/baseline-source",
+    "env": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off"
+    },
+    "started": "2026-12-08T09:13:03.786910+00:00",
+    "exit": 0,
+    "finished": "2026-12-08T09:13:03.873956+00:00"
+  },
+  {
+    "label": "baseline-build",
+    "argv": [
+      "/Users/yuanzhihao/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/bin/go",
+      "build",
+      "-mod=readonly",
+      "-buildvcs=false",
+      "-trimpath",
+      "-buildmode=c-shared",
+      "-o",
+      "/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec8-verify-precision/transformer-baseline.wasm",
+      "."
+    ],
+    "cwd": "/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec8-verify-precision/baseline-source/plugins/wasm-go/extensions/transformer",
+    "env": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off",
+      "GOOS": "wasip1",
+      "GOARCH": "wasm"
+    },
+    "started": "2026-12-08T09:13:03.880851+00:00",
+    "exit": 0,
+    "finished": "2026-12-08T09:13:07.674632+00:00"
+  },
+  {
+    "label": "baseline-targeted",
+    "argv": [
+      "/Users/yuanzhihao/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/bin/go",
+      "test",
+      "-mod=readonly",
+      "-run",
+      "^TestJSONBodyPreservesSourceFragments$",
+      "-count=1",
+      "-v",
+      "-timeout=5m",
+      "./..."
+    ],
+    "cwd": "/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec8-verify-precision/baseline-source/plugins/wasm-go/extensions/transformer",
+    "env": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off",
+      "WASM_FILE_PATH": "/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec8-verify-precision/transformer-baseline.wasm"
+    },
+    "started": "2026-12-08T09:13:07.720540+00:00",
+    "exit": 0,
+    "finished": "2026-12-08T09:13:19.724427+00:00"
+  },
+  {
+    "label": "fixed-export",
+    "argv": [
+      "git",
+      "archive",
+      "--output=/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec8-verify-precision/fixed.tar",
+      "fc3ece97198fad7181590e58259cf8de1f2897b1",
+      "plugins/wasm-go/extensions/transformer"
+    ],
+    "cwd": "/Users/yuanzhihao/Documents/ChatGPT/PR/work/pr-batch-20261125/transformer-json-number-precision",
+    "env": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off"
+    },
+    "started": "2026-12-08T09:13:19.727877+00:00",
+    "exit": 0,
+    "finished": "2026-12-08T09:13:19.919715+00:00"
+  },
+  {
+    "label": "fixed-extract",
+    "argv": [
+      "tar",
+      "-xf",
+      "/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec8-verify-precision/fixed.tar"
+    ],
+    "cwd": "/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec8-verify-precision/fixed-source",
+    "env": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off"
+    },
+    "started": "2026-12-08T09:13:19.920672+00:00",
+    "exit": 0,
+    "finished": "2026-12-08T09:13:19.942572+00:00"
+  },
+  {
+    "label": "fixed-build",
+    "argv": [
+      "/Users/yuanzhihao/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/bin/go",
+      "build",
+      "-mod=readonly",
+      "-buildvcs=false",
+      "-trimpath",
+      "-buildmode=c-shared",
+      "-o",
+      "/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec8-verify-precision/transformer-fixed.wasm",
+      "."
+    ],
+    "cwd": "/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec8-verify-precision/fixed-source/plugins/wasm-go/extensions/transformer",
+    "env": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off",
+      "GOOS": "wasip1",
+      "GOARCH": "wasm"
+    },
+    "started": "2026-12-08T09:13:19.944583+00:00",
+    "exit": 0,
+    "finished": "2026-12-08T09:13:22.542385+00:00"
+  },
+  {
+    "label": "fixed-targeted",
+    "argv": [
+      "/Users/yuanzhihao/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/bin/go",
+      "test",
+      "-mod=readonly",
+      "-run",
+      "^TestJSONBodyPreservesSourceFragments$",
+      "-count=1",
+      "-v",
+      "-timeout=5m",
+      "./..."
+    ],
+    "cwd": "/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec8-verify-precision/fixed-source/plugins/wasm-go/extensions/transformer",
+    "env": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off",
+      "WASM_FILE_PATH": "/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec8-verify-precision/transformer-fixed.wasm"
+    },
+    "started": "2026-12-08T09:13:22.575267+00:00",
+    "exit": 0,
+    "finished": "2026-12-08T09:13:33.101263+00:00"
+  },
+  {
+    "label": "fixed-full",
+    "argv": [
+      "/Users/yuanzhihao/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/bin/go",
+      "test",
+      "-mod=readonly",
+      "-count=1",
+      "-timeout=15m",
+      "./..."
+    ],
+    "cwd": "/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec8-verify-precision/fixed-source/plugins/wasm-go/extensions/transformer",
+    "env": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off",
+      "WASM_FILE_PATH": "/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec8-verify-precision/transformer-fixed.wasm"
+    },
+    "started": "2026-12-08T09:13:33.110417+00:00",
+    "exit": 0,
+    "finished": "2026-12-08T09:18:30.614866+00:00"
+  }
+]
