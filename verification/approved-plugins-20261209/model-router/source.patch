@@ -1,0 +1,171 @@
+diff --git a/plugins/wasm-go/extensions/model-router/README.md b/plugins/wasm-go/extensions/model-router/README.md
+index c541e6f34..793ff3ae3 100644
+--- a/plugins/wasm-go/extensions/model-router/README.md
++++ b/plugins/wasm-go/extensions/model-router/README.md
+@@ -216,3 +216,7 @@ x-higress-llm-model: qwen-vl-max
+ - 支持标准 Go 正则语法
+ - 推荐使用 `(?i)` 标志实现大小写不敏感匹配
+ - 使用 `|` 可以匹配多个关键词
++
++自动选出目标后，先向 modelToHeader（未配置时为 x-higress-llm-model）写完整目标，再按 addProviderHeader 写供应商，最后按 keepOriginalModelName 写 body。同名头按此顺序覆盖，最终保留供应商值。供应商取首个斜线前的部分，剩余模型名保留后续斜线。无目标时沿用当前头和 body。
++
++已有自动模式配置升级后会开始写入供应商头，keepOriginalModelName 为 false 时 body 去掉供应商前缀。更新采用与直接指定模型相同的尽力处理：头更新失败继续处理，body JSON 构造失败记录错误并放行，宿主 body 替换失败也放行。先前成功的头更新不回滚。
+diff --git a/plugins/wasm-go/extensions/model-router/README_EN.md b/plugins/wasm-go/extensions/model-router/README_EN.md
+index 51a8ffa86..c1d2616ad 100644
+--- a/plugins/wasm-go/extensions/model-router/README_EN.md
++++ b/plugins/wasm-go/extensions/model-router/README_EN.md
+@@ -112,3 +112,7 @@ keepOriginalModelName: true
+ For example, with model `MiniMax/MiniMax-M2.7`, after processing by the plugin:
+ - Request header `x-higress-llm-provider` is set to `MiniMax`
+ - The model field in the request body remains `MiniMax/MiniMax-M2.7` (not rewritten)
++
++After automatic selection, the full target is written to modelToHeader (or x-higress-llm-model), followed by addProviderHeader, then the body model according to keepOriginalModelName. When both headers share a name, the provider write wins. The first slash separates the provider. Later slashes remain in the model. An unresolved selection preserves the request headers and body.
++
++Existing automatic-routing configurations now apply provider headers and strip the body prefix when keepOriginalModelName is false. Updates use the same best-effort behavior as explicit models: header failures do not stop processing, JSON construction errors are logged and forwarded, and host body replacement errors also continue. Earlier successful header writes are not rolled back.
+diff --git a/plugins/wasm-go/extensions/model-router/auto_provider_test.go b/plugins/wasm-go/extensions/model-router/auto_provider_test.go
+new file mode 100644
+index 000000000..943a78a95
+--- /dev/null
++++ b/plugins/wasm-go/extensions/model-router/auto_provider_test.go
+@@ -0,0 +1,89 @@
++// Copyright (c) 2022 Alibaba Group Holding Ltd.
++//
++// Licensed under the Apache License, Version 2.0 (the "License");
++// you may not use this file except in compliance with the License.
++// You may obtain a copy of the License at
++//
++//      http://www.apache.org/licenses/LICENSE-2.0
++//
++// Unless required by applicable law or agreed to in writing, software
++// distributed under the License is distributed on an "AS IS" BASIS,
++// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++// See the License for the specific language governing permissions and
++// limitations under the License.
++
++package main
++
++import (
++	"encoding/json"
++	"github.com/higress-group/proxy-wasm-go-sdk/proxywasm/types"
++	"github.com/higress-group/wasm-go/pkg/test"
++	"github.com/stretchr/testify/require"
++	"github.com/tidwall/gjson"
++	"testing"
++)
++
++func TestAutoRoutingProviderThroughPluginConfig(t *testing.T) {
++	cases := []struct {
++		name, input, target, modelHeader, providerHeader, wantModel, wantHeader, wantProvider string
++		enabled, keep, noDefault                                                              bool
++	}{
++		{"rule", "higress/auto", "acme/coder", "x-model", "x-provider", "coder", "acme/coder", "acme", true, false, false},
++		{"keep", "higress/auto", "acme/coder", "x-model", "x-provider", "acme/coder", "acme/coder", "acme", true, true, false},
++		{"default", "higress/auto", "acme/basic", "", "x-provider", "basic", "acme/basic", "acme", true, false, false},
++		{"none", "higress/auto", "", "x-model", "x-provider", "higress/auto", "original-model", "original-provider", true, false, true},
++		{"no-provider", "higress/auto", "acme/coder", "x-model", "", "acme/coder", "acme/coder", "", true, false, false},
++		{"plain", "higress/auto", "coder", "x-model", "x-provider", "coder", "coder", "original-provider", true, false, false},
++		{"slashes", "higress/auto", "acme/team/coder", "x-model", "x-provider", "team/coder", "acme/team/coder", "acme", true, false, false},
++		{"same-header", "higress/auto", "acme/coder", "x-shared", "x-shared", "coder", "acme", "acme", true, false, false},
++		{"explicit", "acme/coder", "acme/coder", "x-model", "x-provider", "coder", "acme/coder", "acme", true, false, false},
++		{"disabled", "higress/auto", "acme/coder", "x-model", "x-provider", "auto", "higress/auto", "higress", false, false, false},
++	}
++	test.RunTest(t, func(t *testing.T) {
++		for _, tc := range cases {
++			t.Run(tc.name, func(t *testing.T) {
++				rules := []map[string]string{{"pattern": "code", "model": tc.target}}
++				def := tc.target
++				if tc.noDefault {
++					rules = nil
++					def = ""
++				}
++				message := "code please"
++				if tc.name == "default" {
++					message = "hello"
++					rules = nil
++				}
++				cfg := map[string]any{"modelToHeader": tc.modelHeader, "addProviderHeader": tc.providerHeader, "keepOriginalModelName": tc.keep, "autoRouting": map[string]any{"enable": tc.enabled, "defaultModel": def, "rules": rules}}
++				raw, err := json.Marshal(cfg)
++				require.NoError(t, err)
++				host, status := test.NewTestHost(raw)
++				defer host.Reset()
++				defer host.CompleteHttp()
++				require.Equal(t, types.OnPluginStartStatusOK, status)
++				headers := [][2]string{{":authority", "example.com"}, {":path", "/v1/chat/completions"}, {":method", "POST"}, {"content-type", "application/json"}}
++				if tc.modelHeader != "" {
++					headers = append(headers, [2]string{tc.modelHeader, "original-model"})
++				}
++				if tc.providerHeader != "" && tc.providerHeader != tc.modelHeader {
++					headers = append(headers, [2]string{tc.providerHeader, "original-provider"})
++				}
++				host.CallOnHttpRequestHeaders(headers)
++				body, _ := json.Marshal(map[string]any{"model": tc.input, "messages": []map[string]string{{"role": "user", "content": message}}})
++				require.Equal(t, types.ActionContinue, host.CallOnHttpRequestBody(body))
++				require.Equal(t, tc.wantModel, gjson.GetBytes(host.GetRequestBody(), "model").String())
++				mh := tc.modelHeader
++				if mh == "" {
++					mh = DefaultModelHeader
++				}
++				value, ok := getHeader(host.GetRequestHeaders(), mh)
++				require.True(t, ok)
++				require.Equal(t, tc.wantHeader, value)
++				if tc.providerHeader != "" {
++					value, ok = getHeader(host.GetRequestHeaders(), tc.providerHeader)
++					require.True(t, ok)
++					require.Equal(t, tc.wantProvider, value)
++				}
++			})
++		}
++	})
++}
+diff --git a/plugins/wasm-go/extensions/model-router/main.go b/plugins/wasm-go/extensions/model-router/main.go
+index a90493518..f2cfc0021 100644
+--- a/plugins/wasm-go/extensions/model-router/main.go
++++ b/plugins/wasm-go/extensions/model-router/main.go
+@@ -250,24 +250,31 @@ func handleJsonBody(ctx wrapper.HttpContext, config ModelRouterConfig, body []by
+ 			log.Infof("auto routing: no rule matched, using default model: %s", config.defaultModel)
+ 		}
+ 
+-		if targetModel != "" {
+-			// Set the matched model to the header for routing
+-			modelHeader := DefaultModelHeader
+-			if config.modelToHeader != "" {
+-				modelHeader = config.modelToHeader
+-			}
+-			_ = proxywasm.ReplaceHttpRequestHeader(modelHeader, targetModel)
+-			// Update the model field in the request body
+-			newBody, err := sjson.SetBytes(body, config.modelKey, targetModel)
+-			if err != nil {
+-				log.Errorf("failed to update model in auto routing json body: %v", err)
+-				return types.ActionContinue
+-			}
+-			_ = proxywasm.ReplaceHttpRequestBody(newBody)
+-			log.Debugf("auto routing: updated body model field to: %s", targetModel)
+-		} else {
++		if targetModel == "" {
+ 			log.Warnf("auto routing: no rule matched and no default model configured")
++			return types.ActionContinue
++		}
++		modelValue = targetModel
++		modelHeader := config.modelToHeader
++		if modelHeader == "" {
++			modelHeader = DefaultModelHeader
++		}
++		_ = proxywasm.ReplaceHttpRequestHeader(modelHeader, modelValue)
++		bodyModel := modelValue
++		if config.addProviderHeader != "" {
++			if provider, model, found := strings.Cut(modelValue, "/"); found {
++				_ = proxywasm.ReplaceHttpRequestHeader(config.addProviderHeader, provider)
++				if !config.keepOriginalModelName {
++					bodyModel = model
++				}
++			}
++		}
++		newBody, err := sjson.SetBytes(body, config.modelKey, bodyModel)
++		if err != nil {
++			log.Errorf("failed to update model in auto routing json body: %v", err)
++			return types.ActionContinue
+ 		}
++		_ = proxywasm.ReplaceHttpRequestBody(newBody)
+ 		return types.ActionContinue
+ 	}
+ 

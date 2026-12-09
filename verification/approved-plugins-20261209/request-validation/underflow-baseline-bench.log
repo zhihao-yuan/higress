@@ -1,0 +1,31 @@
+goos: darwin
+goarch: amd64
+pkg: github.com/alibaba/higress/plugins/wasm-go/extensions/request-validation
+cpu: Intel(R) Core(TM) i5-1038NG7 CPU @ 2.00GHz
+BenchmarkNormalizeJSONNumber/0-8 	  354706	       418.4 ns/op	      48 B/op	       3 allocs/op
+BenchmarkNormalizeJSONNumber/0-8 	  330669	       330.3 ns/op	      48 B/op	       3 allocs/op
+BenchmarkNormalizeJSONNumber/0-8 	  522054	       329.4 ns/op	      48 B/op	       3 allocs/op
+BenchmarkNormalizeJSONNumber/0-8 	  395862	       373.1 ns/op	      48 B/op	       3 allocs/op
+BenchmarkNormalizeJSONNumber/0-8 	  490569	       376.1 ns/op	      48 B/op	       3 allocs/op
+BenchmarkNormalizeJSONNumber/1.25-8         	  153762	      1254 ns/op	     168 B/op	       8 allocs/op
+BenchmarkNormalizeJSONNumber/1.25-8         	  127308	      1025 ns/op	     168 B/op	       8 allocs/op
+BenchmarkNormalizeJSONNumber/1.25-8         	  112033	      1065 ns/op	     168 B/op	       8 allocs/op
+BenchmarkNormalizeJSONNumber/1.25-8         	  114302	      1288 ns/op	     168 B/op	       8 allocs/op
+BenchmarkNormalizeJSONNumber/1.25-8         	  148906	       874.1 ns/op	     168 B/op	       8 allocs/op
+BenchmarkNormalizeJSONNumber/1e-400-8       	   46744	      3046 ns/op	    1544 B/op	      16 allocs/op
+BenchmarkNormalizeJSONNumber/1e-400-8       	   36987	      3064 ns/op	    1544 B/op	      16 allocs/op
+BenchmarkNormalizeJSONNumber/1e-400-8       	   43245	      2693 ns/op	    1544 B/op	      16 allocs/op
+BenchmarkNormalizeJSONNumber/1e-400-8       	   37286	      2733 ns/op	    1544 B/op	      16 allocs/op
+BenchmarkNormalizeJSONNumber/1e-400-8       	   35977	      3082 ns/op	    1544 B/op	      16 allocs/op
+BenchmarkNormalizeJSONNumber/1e-100000-8    	     100	   1579700 ns/op	  402122 B/op	      29 allocs/op
+BenchmarkNormalizeJSONNumber/1e-100000-8    	      72	   1447739 ns/op	  380004 B/op	      28 allocs/op
+BenchmarkNormalizeJSONNumber/1e-100000-8    	     100	   1131324 ns/op	  379618 B/op	      28 allocs/op
+BenchmarkNormalizeJSONNumber/1e-100000-8    	      88	   1328986 ns/op	  388372 B/op	      28 allocs/op
+BenchmarkNormalizeJSONNumber/1e-100000-8    	     100	   1303246 ns/op	  389394 B/op	      28 allocs/op
+BenchmarkNormalizeJSONNumber/1e-1000000-8   	       3	  38342216 ns/op	 5388005 B/op	      54 allocs/op
+BenchmarkNormalizeJSONNumber/1e-1000000-8   	       3	  34229438 ns/op	 5669578 B/op	      56 allocs/op
+BenchmarkNormalizeJSONNumber/1e-1000000-8   	       3	  36822250 ns/op	 6007005 B/op	      69 allocs/op
+BenchmarkNormalizeJSONNumber/1e-1000000-8   	       3	  34215013 ns/op	 5809949 B/op	      62 allocs/op
+BenchmarkNormalizeJSONNumber/1e-1000000-8   	       3	  45765501 ns/op	 5817192 B/op	      59 allocs/op
+PASS
+ok  	github.com/alibaba/higress/plugins/wasm-go/extensions/request-validation	4.419s

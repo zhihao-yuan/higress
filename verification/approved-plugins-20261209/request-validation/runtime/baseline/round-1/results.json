@@ -1,0 +1,4270 @@
+[
+  {
+    "id": "round-1-warmup-zero-bypass-0",
+    "phase": "warmup",
+    "case": "zero",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 11,
+    "sha256": "23d7b286bd429460b92a2a1c21b6afc34110446c5034c17363fda363aa0a7c5d",
+    "elapsed_ns": 33297882,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:06 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "11"
+      ],
+      [
+        "req-cost-time",
+        "23"
+      ],
+      [
+        "req-arrive-time",
+        "1796782626721"
+      ],
+      [
+        "resp-start-time",
+        "1796782626744"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "20"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-warmup-zero-bypass-0",
+      "status": 200,
+      "duration_ms": 23,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-warmup-zero-plugin-0",
+    "phase": "warmup",
+    "case": "zero",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 11,
+    "sha256": "23d7b286bd429460b92a2a1c21b6afc34110446c5034c17363fda363aa0a7c5d",
+    "elapsed_ns": 8841093,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:06 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "11"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796782626755"
+      ],
+      [
+        "resp-start-time",
+        "1796782626759"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-warmup-zero-plugin-0",
+      "status": 200,
+      "duration_ms": 3,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-zero-bypass-0",
+    "phase": "formal",
+    "case": "zero",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 11,
+    "sha256": "23d7b286bd429460b92a2a1c21b6afc34110446c5034c17363fda363aa0a7c5d",
+    "elapsed_ns": 8805565,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:06 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "11"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782626767"
+      ],
+      [
+        "resp-start-time",
+        "1796782626770"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-zero-bypass-0",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-zero-plugin-0",
+    "phase": "formal",
+    "case": "zero",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 11,
+    "sha256": "23d7b286bd429460b92a2a1c21b6afc34110446c5034c17363fda363aa0a7c5d",
+    "elapsed_ns": 6812493,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:06 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "11"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782626775"
+      ],
+      [
+        "resp-start-time",
+        "1796782626777"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-zero-plugin-0",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-400-bypass-0",
+    "phase": "formal",
+    "case": "underflow-400",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 16,
+    "sha256": "04dd22859b8a20c1a604ec39bd3a8068ed730c7e8a0eb1daf98b03a6f32f3ed0",
+    "elapsed_ns": 6740890,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:06 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "16"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782626785"
+      ],
+      [
+        "resp-start-time",
+        "1796782626787"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-400-bypass-0",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-400-plugin-0",
+    "phase": "formal",
+    "case": "underflow-400",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 16,
+    "sha256": "04dd22859b8a20c1a604ec39bd3a8068ed730c7e8a0eb1daf98b03a6f32f3ed0",
+    "elapsed_ns": 10636949,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:06 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "16"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782626795"
+      ],
+      [
+        "resp-start-time",
+        "1796782626798"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-400-plugin-0",
+      "status": 200,
+      "duration_ms": 3,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-100000-bypass-0",
+    "phase": "formal",
+    "case": "underflow-100000",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 19,
+    "sha256": "dd3ba4c0c5513da0cd62d9762e3fc61562d9ed916fc52054f00962d5c138beba",
+    "elapsed_ns": 6494676,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:06 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "19"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782626804"
+      ],
+      [
+        "resp-start-time",
+        "1796782626806"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-100000-bypass-0",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-100000-plugin-0",
+    "phase": "formal",
+    "case": "underflow-100000",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 19,
+    "sha256": "dd3ba4c0c5513da0cd62d9762e3fc61562d9ed916fc52054f00962d5c138beba",
+    "elapsed_ns": 23889696,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:06 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "19"
+      ],
+      [
+        "req-cost-time",
+        "18"
+      ],
+      [
+        "req-arrive-time",
+        "1796782626815"
+      ],
+      [
+        "resp-start-time",
+        "1796782626833"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-100000-plugin-0",
+      "status": 200,
+      "duration_ms": 18,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-1000000-bypass-0",
+    "phase": "formal",
+    "case": "underflow-1000000",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 20,
+    "sha256": "b85f68e9c91f1a5f7e5264740283841b139ef5081273e8020e0dbfe621b895af",
+    "elapsed_ns": 5769032,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:06 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "20"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782626837"
+      ],
+      [
+        "resp-start-time",
+        "1796782626839"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-1000000-bypass-0",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-1000000-plugin-0",
+    "phase": "formal",
+    "case": "underflow-1000000",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 20,
+    "sha256": "b85f68e9c91f1a5f7e5264740283841b139ef5081273e8020e0dbfe621b895af",
+    "elapsed_ns": 533477494,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:07 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "20"
+      ],
+      [
+        "req-cost-time",
+        "529"
+      ],
+      [
+        "req-arrive-time",
+        "1796782626845"
+      ],
+      [
+        "resp-start-time",
+        "1796782627375"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-1000000-plugin-0",
+      "status": 200,
+      "duration_ms": 530,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-negative-underflow-bypass-0",
+    "phase": "formal",
+    "case": "negative-underflow",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 17,
+    "sha256": "ef58731d215f2225d272e9356f851461e5eb75ea331b437efdfd1dbec6f6104b",
+    "elapsed_ns": 5810414,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:07 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "17"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782627381"
+      ],
+      [
+        "resp-start-time",
+        "1796782627383"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-negative-underflow-bypass-0",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-negative-underflow-plugin-0",
+    "phase": "formal",
+    "case": "negative-underflow",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 17,
+    "sha256": "ef58731d215f2225d272e9356f851461e5eb75ea331b437efdfd1dbec6f6104b",
+    "elapsed_ns": 6037659,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:07 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "17"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782627388"
+      ],
+      [
+        "resp-start-time",
+        "1796782627390"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-negative-underflow-plugin-0",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-subnormal-bypass-0",
+    "phase": "formal",
+    "case": "subnormal",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 16,
+    "sha256": "8f275eb622ce665f3cf21739b40600308dcea7c36627451f1c210a4152343c85",
+    "elapsed_ns": 9025285,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:07 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "16"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782627399"
+      ],
+      [
+        "resp-start-time",
+        "1796782627400"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-subnormal-bypass-0",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-subnormal-plugin-0",
+    "phase": "formal",
+    "case": "subnormal",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 16,
+    "sha256": "8f275eb622ce665f3cf21739b40600308dcea7c36627451f1c210a4152343c85",
+    "elapsed_ns": 7985511,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:07 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "16"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782627408"
+      ],
+      [
+        "resp-start-time",
+        "1796782627410"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-subnormal-plugin-0",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-integer-bypass-0",
+    "phase": "formal",
+    "case": "integer",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 26,
+    "sha256": "16943e87887a1f1c481ac6bb576c4fa30b70320d4684fd5435adef62d2c5364e",
+    "elapsed_ns": 5733137,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:07 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "26"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782627415"
+      ],
+      [
+        "resp-start-time",
+        "1796782627417"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-integer-bypass-0",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-integer-plugin-0",
+    "phase": "formal",
+    "case": "integer",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 26,
+    "sha256": "16943e87887a1f1c481ac6bb576c4fa30b70320d4684fd5435adef62d2c5364e",
+    "elapsed_ns": 31773915,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:07 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "26"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782627448"
+      ],
+      [
+        "resp-start-time",
+        "1796782627450"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-integer-plugin-0",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-precise-bypass-0",
+    "phase": "formal",
+    "case": "precise",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 30,
+    "sha256": "41bc52e61e614b0e19b1c934a3487c798ca92b64bf1054f3383ca6dce752ba6b",
+    "elapsed_ns": 5409486,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:07 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "30"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782627455"
+      ],
+      [
+        "resp-start-time",
+        "1796782627457"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-precise-bypass-0",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-precise-plugin-0",
+    "phase": "formal",
+    "case": "precise",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 30,
+    "sha256": "41bc52e61e614b0e19b1c934a3487c798ca92b64bf1054f3383ca6dce752ba6b",
+    "elapsed_ns": 7523825,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:07 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "30"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782627464"
+      ],
+      [
+        "resp-start-time",
+        "1796782627466"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-precise-plugin-0",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-reject-exponent-bypass-0",
+    "phase": "formal",
+    "case": "reject-exponent",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 20,
+    "sha256": "12828d1ed67ed59b1f61d67cb7e589886acddd5740cd1f3d502bd66c48b64a07",
+    "elapsed_ns": 5310159,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:07 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "20"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782627471"
+      ],
+      [
+        "resp-start-time",
+        "1796782627473"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-reject-exponent-bypass-0",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-reject-exponent-plugin-0",
+    "phase": "formal",
+    "case": "reject-exponent",
+    "route": "plugin",
+    "status": 422,
+    "bytes": 20,
+    "sha256": "c7a4de4324cc0f6874044652f715c23fb56930cc129a9155808e6624652e468a",
+    "elapsed_ns": 5741493,
+    "headers": [
+      [
+        "content-length",
+        "15"
+      ],
+      [
+        "content-type",
+        "text/plain"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:07 GMT"
+      ],
+      [
+        "server",
+        "envoy"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-reject-exponent-plugin-0",
+      "status": 422,
+      "duration_ms": 3,
+      "detail": "via_wasm::request-validation::request-validation.invalid_body"
+    }
+  },
+  {
+    "id": "round-1-formal-reject-negative-bypass-0",
+    "phase": "formal",
+    "case": "reject-negative",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 12,
+    "sha256": "f32d4354160a457984a54414824b84c196a5ddf65d6ee6c992317a5fb7a53b0c",
+    "elapsed_ns": 5308343,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:07 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "12"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782627484"
+      ],
+      [
+        "resp-start-time",
+        "1796782627486"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-reject-negative-bypass-0",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-reject-negative-plugin-0",
+    "phase": "formal",
+    "case": "reject-negative",
+    "route": "plugin",
+    "status": 422,
+    "bytes": 12,
+    "sha256": "c7a4de4324cc0f6874044652f715c23fb56930cc129a9155808e6624652e468a",
+    "elapsed_ns": 4562508,
+    "headers": [
+      [
+        "content-length",
+        "15"
+      ],
+      [
+        "content-type",
+        "text/plain"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:07 GMT"
+      ],
+      [
+        "server",
+        "envoy"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-reject-negative-plugin-0",
+      "status": 422,
+      "duration_ms": 0,
+      "detail": "via_wasm::request-validation::request-validation.invalid_body"
+    }
+  },
+  {
+    "id": "round-1-formal-zero-plugin-1",
+    "phase": "formal",
+    "case": "zero",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 11,
+    "sha256": "23d7b286bd429460b92a2a1c21b6afc34110446c5034c17363fda363aa0a7c5d",
+    "elapsed_ns": 5703585,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:07 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "11"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782627498"
+      ],
+      [
+        "resp-start-time",
+        "1796782627500"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-zero-plugin-1",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-zero-bypass-1",
+    "phase": "formal",
+    "case": "zero",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 11,
+    "sha256": "23d7b286bd429460b92a2a1c21b6afc34110446c5034c17363fda363aa0a7c5d",
+    "elapsed_ns": 6833053,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:07 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "11"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782627506"
+      ],
+      [
+        "resp-start-time",
+        "1796782627508"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-zero-bypass-1",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-400-plugin-1",
+    "phase": "formal",
+    "case": "underflow-400",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 16,
+    "sha256": "04dd22859b8a20c1a604ec39bd3a8068ed730c7e8a0eb1daf98b03a6f32f3ed0",
+    "elapsed_ns": 5266274,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:07 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "16"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782627513"
+      ],
+      [
+        "resp-start-time",
+        "1796782627515"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-400-plugin-1",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-400-bypass-1",
+    "phase": "formal",
+    "case": "underflow-400",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 16,
+    "sha256": "04dd22859b8a20c1a604ec39bd3a8068ed730c7e8a0eb1daf98b03a6f32f3ed0",
+    "elapsed_ns": 5776515,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:07 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "16"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782627519"
+      ],
+      [
+        "resp-start-time",
+        "1796782627521"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-400-bypass-1",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-100000-plugin-1",
+    "phase": "formal",
+    "case": "underflow-100000",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 19,
+    "sha256": "dd3ba4c0c5513da0cd62d9762e3fc61562d9ed916fc52054f00962d5c138beba",
+    "elapsed_ns": 21954892,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:07 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "19"
+      ],
+      [
+        "req-cost-time",
+        "18"
+      ],
+      [
+        "req-arrive-time",
+        "1796782627526"
+      ],
+      [
+        "resp-start-time",
+        "1796782627545"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-100000-plugin-1",
+      "status": 200,
+      "duration_ms": 18,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-100000-bypass-1",
+    "phase": "formal",
+    "case": "underflow-100000",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 19,
+    "sha256": "dd3ba4c0c5513da0cd62d9762e3fc61562d9ed916fc52054f00962d5c138beba",
+    "elapsed_ns": 5147202,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:07 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "19"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782627549"
+      ],
+      [
+        "resp-start-time",
+        "1796782627552"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-100000-bypass-1",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-1000000-plugin-1",
+    "phase": "formal",
+    "case": "underflow-1000000",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 20,
+    "sha256": "b85f68e9c91f1a5f7e5264740283841b139ef5081273e8020e0dbfe621b895af",
+    "elapsed_ns": 655996059,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:08 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "20"
+      ],
+      [
+        "req-cost-time",
+        "652"
+      ],
+      [
+        "req-arrive-time",
+        "1796782627556"
+      ],
+      [
+        "resp-start-time",
+        "1796782628209"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-1000000-plugin-1",
+      "status": 200,
+      "duration_ms": 653,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-1000000-bypass-1",
+    "phase": "formal",
+    "case": "underflow-1000000",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 20,
+    "sha256": "b85f68e9c91f1a5f7e5264740283841b139ef5081273e8020e0dbfe621b895af",
+    "elapsed_ns": 4454357,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:08 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "20"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782628213"
+      ],
+      [
+        "resp-start-time",
+        "1796782628215"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-1000000-bypass-1",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-negative-underflow-plugin-1",
+    "phase": "formal",
+    "case": "negative-underflow",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 17,
+    "sha256": "ef58731d215f2225d272e9356f851461e5eb75ea331b437efdfd1dbec6f6104b",
+    "elapsed_ns": 5386690,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:08 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "17"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782628220"
+      ],
+      [
+        "resp-start-time",
+        "1796782628221"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-negative-underflow-plugin-1",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-negative-underflow-bypass-1",
+    "phase": "formal",
+    "case": "negative-underflow",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 17,
+    "sha256": "ef58731d215f2225d272e9356f851461e5eb75ea331b437efdfd1dbec6f6104b",
+    "elapsed_ns": 5125044,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:08 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "17"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782628227"
+      ],
+      [
+        "resp-start-time",
+        "1796782628229"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-negative-underflow-bypass-1",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-subnormal-plugin-1",
+    "phase": "formal",
+    "case": "subnormal",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 16,
+    "sha256": "8f275eb622ce665f3cf21739b40600308dcea7c36627451f1c210a4152343c85",
+    "elapsed_ns": 7351197,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:08 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "16"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782628235"
+      ],
+      [
+        "resp-start-time",
+        "1796782628238"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-subnormal-plugin-1",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-subnormal-bypass-1",
+    "phase": "formal",
+    "case": "subnormal",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 16,
+    "sha256": "8f275eb622ce665f3cf21739b40600308dcea7c36627451f1c210a4152343c85",
+    "elapsed_ns": 6396530,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:08 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "16"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782628243"
+      ],
+      [
+        "resp-start-time",
+        "1796782628245"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-subnormal-bypass-1",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-integer-plugin-1",
+    "phase": "formal",
+    "case": "integer",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 26,
+    "sha256": "16943e87887a1f1c481ac6bb576c4fa30b70320d4684fd5435adef62d2c5364e",
+    "elapsed_ns": 8232758,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:08 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "26"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782628252"
+      ],
+      [
+        "resp-start-time",
+        "1796782628254"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-integer-plugin-1",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-integer-bypass-1",
+    "phase": "formal",
+    "case": "integer",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 26,
+    "sha256": "16943e87887a1f1c481ac6bb576c4fa30b70320d4684fd5435adef62d2c5364e",
+    "elapsed_ns": 4510821,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:08 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "26"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782628260"
+      ],
+      [
+        "resp-start-time",
+        "1796782628262"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-integer-bypass-1",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-precise-plugin-1",
+    "phase": "formal",
+    "case": "precise",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 30,
+    "sha256": "41bc52e61e614b0e19b1c934a3487c798ca92b64bf1054f3383ca6dce752ba6b",
+    "elapsed_ns": 6957471,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:08 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "30"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782628268"
+      ],
+      [
+        "resp-start-time",
+        "1796782628271"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-precise-plugin-1",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-precise-bypass-1",
+    "phase": "formal",
+    "case": "precise",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 30,
+    "sha256": "41bc52e61e614b0e19b1c934a3487c798ca92b64bf1054f3383ca6dce752ba6b",
+    "elapsed_ns": 5818652,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:08 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "30"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782628275"
+      ],
+      [
+        "resp-start-time",
+        "1796782628277"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-precise-bypass-1",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-zero-bypass-2",
+    "phase": "formal",
+    "case": "zero",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 11,
+    "sha256": "23d7b286bd429460b92a2a1c21b6afc34110446c5034c17363fda363aa0a7c5d",
+    "elapsed_ns": 6346758,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:08 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "11"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782628282"
+      ],
+      [
+        "resp-start-time",
+        "1796782628285"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-zero-bypass-2",
+      "status": 200,
+      "duration_ms": 3,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-zero-plugin-2",
+    "phase": "formal",
+    "case": "zero",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 11,
+    "sha256": "23d7b286bd429460b92a2a1c21b6afc34110446c5034c17363fda363aa0a7c5d",
+    "elapsed_ns": 5154983,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:08 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "11"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782628290"
+      ],
+      [
+        "resp-start-time",
+        "1796782628292"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-zero-plugin-2",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-400-bypass-2",
+    "phase": "formal",
+    "case": "underflow-400",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 16,
+    "sha256": "04dd22859b8a20c1a604ec39bd3a8068ed730c7e8a0eb1daf98b03a6f32f3ed0",
+    "elapsed_ns": 8158092,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:08 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "16"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796782628299"
+      ],
+      [
+        "resp-start-time",
+        "1796782628302"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-400-bypass-2",
+      "status": 200,
+      "duration_ms": 3,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-400-plugin-2",
+    "phase": "formal",
+    "case": "underflow-400",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 16,
+    "sha256": "04dd22859b8a20c1a604ec39bd3a8068ed730c7e8a0eb1daf98b03a6f32f3ed0",
+    "elapsed_ns": 6641583,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:08 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "16"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782628308"
+      ],
+      [
+        "resp-start-time",
+        "1796782628310"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-400-plugin-2",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-100000-bypass-2",
+    "phase": "formal",
+    "case": "underflow-100000",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 19,
+    "sha256": "dd3ba4c0c5513da0cd62d9762e3fc61562d9ed916fc52054f00962d5c138beba",
+    "elapsed_ns": 7991174,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:08 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "19"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782628317"
+      ],
+      [
+        "resp-start-time",
+        "1796782628320"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-100000-bypass-2",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-100000-plugin-2",
+    "phase": "formal",
+    "case": "underflow-100000",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 19,
+    "sha256": "dd3ba4c0c5513da0cd62d9762e3fc61562d9ed916fc52054f00962d5c138beba",
+    "elapsed_ns": 23842218,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:08 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "19"
+      ],
+      [
+        "req-cost-time",
+        "21"
+      ],
+      [
+        "req-arrive-time",
+        "1796782628324"
+      ],
+      [
+        "resp-start-time",
+        "1796782628346"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-100000-plugin-2",
+      "status": 200,
+      "duration_ms": 21,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-1000000-bypass-2",
+    "phase": "formal",
+    "case": "underflow-1000000",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 20,
+    "sha256": "b85f68e9c91f1a5f7e5264740283841b139ef5081273e8020e0dbfe621b895af",
+    "elapsed_ns": 5792409,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:08 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "20"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782628351"
+      ],
+      [
+        "resp-start-time",
+        "1796782628353"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-1000000-bypass-2",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-1000000-plugin-2",
+    "phase": "formal",
+    "case": "underflow-1000000",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 20,
+    "sha256": "b85f68e9c91f1a5f7e5264740283841b139ef5081273e8020e0dbfe621b895af",
+    "elapsed_ns": 586669910,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:08 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "20"
+      ],
+      [
+        "req-cost-time",
+        "581"
+      ],
+      [
+        "req-arrive-time",
+        "1796782628360"
+      ],
+      [
+        "resp-start-time",
+        "1796782628941"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-1000000-plugin-2",
+      "status": 200,
+      "duration_ms": 582,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-negative-underflow-bypass-2",
+    "phase": "formal",
+    "case": "negative-underflow",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 17,
+    "sha256": "ef58731d215f2225d272e9356f851461e5eb75ea331b437efdfd1dbec6f6104b",
+    "elapsed_ns": 5369899,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:08 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "17"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782628947"
+      ],
+      [
+        "resp-start-time",
+        "1796782628948"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-negative-underflow-bypass-2",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-negative-underflow-plugin-2",
+    "phase": "formal",
+    "case": "negative-underflow",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 17,
+    "sha256": "ef58731d215f2225d272e9356f851461e5eb75ea331b437efdfd1dbec6f6104b",
+    "elapsed_ns": 7035176,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:08 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "17"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782628953"
+      ],
+      [
+        "resp-start-time",
+        "1796782628955"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-negative-underflow-plugin-2",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-subnormal-bypass-2",
+    "phase": "formal",
+    "case": "subnormal",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 16,
+    "sha256": "8f275eb622ce665f3cf21739b40600308dcea7c36627451f1c210a4152343c85",
+    "elapsed_ns": 5119995,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:08 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "16"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782628962"
+      ],
+      [
+        "resp-start-time",
+        "1796782628963"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-subnormal-bypass-2",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-subnormal-plugin-2",
+    "phase": "formal",
+    "case": "subnormal",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 16,
+    "sha256": "8f275eb622ce665f3cf21739b40600308dcea7c36627451f1c210a4152343c85",
+    "elapsed_ns": 6534633,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:08 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "16"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782628968"
+      ],
+      [
+        "resp-start-time",
+        "1796782628971"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-subnormal-plugin-2",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-integer-bypass-2",
+    "phase": "formal",
+    "case": "integer",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 26,
+    "sha256": "16943e87887a1f1c481ac6bb576c4fa30b70320d4684fd5435adef62d2c5364e",
+    "elapsed_ns": 5068632,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:08 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "26"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782628976"
+      ],
+      [
+        "resp-start-time",
+        "1796782628978"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-integer-bypass-2",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-integer-plugin-2",
+    "phase": "formal",
+    "case": "integer",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 26,
+    "sha256": "16943e87887a1f1c481ac6bb576c4fa30b70320d4684fd5435adef62d2c5364e",
+    "elapsed_ns": 5791677,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:08 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "26"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782628982"
+      ],
+      [
+        "resp-start-time",
+        "1796782628984"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-integer-plugin-2",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-precise-bypass-2",
+    "phase": "formal",
+    "case": "precise",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 30,
+    "sha256": "41bc52e61e614b0e19b1c934a3487c798ca92b64bf1054f3383ca6dce752ba6b",
+    "elapsed_ns": 5052827,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:09 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "30"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782628990"
+      ],
+      [
+        "resp-start-time",
+        "1796782628992"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-precise-bypass-2",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-precise-plugin-2",
+    "phase": "formal",
+    "case": "precise",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 30,
+    "sha256": "41bc52e61e614b0e19b1c934a3487c798ca92b64bf1054f3383ca6dce752ba6b",
+    "elapsed_ns": 6450786,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:09 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "30"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782628997"
+      ],
+      [
+        "resp-start-time",
+        "1796782629000"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-precise-plugin-2",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-zero-plugin-3",
+    "phase": "formal",
+    "case": "zero",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 11,
+    "sha256": "23d7b286bd429460b92a2a1c21b6afc34110446c5034c17363fda363aa0a7c5d",
+    "elapsed_ns": 6140030,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:09 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "11"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782629006"
+      ],
+      [
+        "resp-start-time",
+        "1796782629007"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-zero-plugin-3",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-zero-bypass-3",
+    "phase": "formal",
+    "case": "zero",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 11,
+    "sha256": "23d7b286bd429460b92a2a1c21b6afc34110446c5034c17363fda363aa0a7c5d",
+    "elapsed_ns": 6483921,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:09 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "11"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782629012"
+      ],
+      [
+        "resp-start-time",
+        "1796782629015"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-zero-bypass-3",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-400-plugin-3",
+    "phase": "formal",
+    "case": "underflow-400",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 16,
+    "sha256": "04dd22859b8a20c1a604ec39bd3a8068ed730c7e8a0eb1daf98b03a6f32f3ed0",
+    "elapsed_ns": 5824625,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:09 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "16"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782629021"
+      ],
+      [
+        "resp-start-time",
+        "1796782629022"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-400-plugin-3",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-400-bypass-3",
+    "phase": "formal",
+    "case": "underflow-400",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 16,
+    "sha256": "04dd22859b8a20c1a604ec39bd3a8068ed730c7e8a0eb1daf98b03a6f32f3ed0",
+    "elapsed_ns": 5828989,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:09 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "16"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782629028"
+      ],
+      [
+        "resp-start-time",
+        "1796782629029"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-400-bypass-3",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-100000-plugin-3",
+    "phase": "formal",
+    "case": "underflow-100000",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 19,
+    "sha256": "dd3ba4c0c5513da0cd62d9762e3fc61562d9ed916fc52054f00962d5c138beba",
+    "elapsed_ns": 23423209,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:09 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "19"
+      ],
+      [
+        "req-cost-time",
+        "20"
+      ],
+      [
+        "req-arrive-time",
+        "1796782629034"
+      ],
+      [
+        "resp-start-time",
+        "1796782629055"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-100000-plugin-3",
+      "status": 200,
+      "duration_ms": 20,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-100000-bypass-3",
+    "phase": "formal",
+    "case": "underflow-100000",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 19,
+    "sha256": "dd3ba4c0c5513da0cd62d9762e3fc61562d9ed916fc52054f00962d5c138beba",
+    "elapsed_ns": 5826337,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:09 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "19"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782629059"
+      ],
+      [
+        "resp-start-time",
+        "1796782629062"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-100000-bypass-3",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-1000000-plugin-3",
+    "phase": "formal",
+    "case": "underflow-1000000",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 20,
+    "sha256": "b85f68e9c91f1a5f7e5264740283841b139ef5081273e8020e0dbfe621b895af",
+    "elapsed_ns": 530271046,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:09 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "20"
+      ],
+      [
+        "req-cost-time",
+        "526"
+      ],
+      [
+        "req-arrive-time",
+        "1796782629067"
+      ],
+      [
+        "resp-start-time",
+        "1796782629594"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-1000000-plugin-3",
+      "status": 200,
+      "duration_ms": 526,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-1000000-bypass-3",
+    "phase": "formal",
+    "case": "underflow-1000000",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 20,
+    "sha256": "b85f68e9c91f1a5f7e5264740283841b139ef5081273e8020e0dbfe621b895af",
+    "elapsed_ns": 5813930,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:09 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "20"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782629598"
+      ],
+      [
+        "resp-start-time",
+        "1796782629601"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-1000000-bypass-3",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-negative-underflow-plugin-3",
+    "phase": "formal",
+    "case": "negative-underflow",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 17,
+    "sha256": "ef58731d215f2225d272e9356f851461e5eb75ea331b437efdfd1dbec6f6104b",
+    "elapsed_ns": 5702303,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:09 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "17"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782629605"
+      ],
+      [
+        "resp-start-time",
+        "1796782629608"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-negative-underflow-plugin-3",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-negative-underflow-bypass-3",
+    "phase": "formal",
+    "case": "negative-underflow",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 17,
+    "sha256": "ef58731d215f2225d272e9356f851461e5eb75ea331b437efdfd1dbec6f6104b",
+    "elapsed_ns": 8125766,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:09 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "17"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782629615"
+      ],
+      [
+        "resp-start-time",
+        "1796782629618"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-negative-underflow-bypass-3",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-subnormal-plugin-3",
+    "phase": "formal",
+    "case": "subnormal",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 16,
+    "sha256": "8f275eb622ce665f3cf21739b40600308dcea7c36627451f1c210a4152343c85",
+    "elapsed_ns": 6508725,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:09 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "16"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782629625"
+      ],
+      [
+        "resp-start-time",
+        "1796782629626"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-subnormal-plugin-3",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-subnormal-bypass-3",
+    "phase": "formal",
+    "case": "subnormal",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 16,
+    "sha256": "8f275eb622ce665f3cf21739b40600308dcea7c36627451f1c210a4152343c85",
+    "elapsed_ns": 4425806,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:09 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "16"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782629631"
+      ],
+      [
+        "resp-start-time",
+        "1796782629633"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-subnormal-bypass-3",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-integer-plugin-3",
+    "phase": "formal",
+    "case": "integer",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 26,
+    "sha256": "16943e87887a1f1c481ac6bb576c4fa30b70320d4684fd5435adef62d2c5364e",
+    "elapsed_ns": 4668766,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:09 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "26"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782629637"
+      ],
+      [
+        "resp-start-time",
+        "1796782629639"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-integer-plugin-3",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-integer-bypass-3",
+    "phase": "formal",
+    "case": "integer",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 26,
+    "sha256": "16943e87887a1f1c481ac6bb576c4fa30b70320d4684fd5435adef62d2c5364e",
+    "elapsed_ns": 4954038,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:09 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "26"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782629643"
+      ],
+      [
+        "resp-start-time",
+        "1796782629645"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-integer-bypass-3",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-precise-plugin-3",
+    "phase": "formal",
+    "case": "precise",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 30,
+    "sha256": "41bc52e61e614b0e19b1c934a3487c798ca92b64bf1054f3383ca6dce752ba6b",
+    "elapsed_ns": 5712507,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:09 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "30"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782629650"
+      ],
+      [
+        "resp-start-time",
+        "1796782629652"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-precise-plugin-3",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-precise-bypass-3",
+    "phase": "formal",
+    "case": "precise",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 30,
+    "sha256": "41bc52e61e614b0e19b1c934a3487c798ca92b64bf1054f3383ca6dce752ba6b",
+    "elapsed_ns": 6148746,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:09 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "30"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782629657"
+      ],
+      [
+        "resp-start-time",
+        "1796782629659"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-precise-bypass-3",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-zero-bypass-4",
+    "phase": "formal",
+    "case": "zero",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 11,
+    "sha256": "23d7b286bd429460b92a2a1c21b6afc34110446c5034c17363fda363aa0a7c5d",
+    "elapsed_ns": 8081766,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:09 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "11"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782629669"
+      ],
+      [
+        "resp-start-time",
+        "1796782629670"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-zero-bypass-4",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-zero-plugin-4",
+    "phase": "formal",
+    "case": "zero",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 11,
+    "sha256": "23d7b286bd429460b92a2a1c21b6afc34110446c5034c17363fda363aa0a7c5d",
+    "elapsed_ns": 5478167,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:09 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "11"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782629675"
+      ],
+      [
+        "resp-start-time",
+        "1796782629676"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-zero-plugin-4",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-400-bypass-4",
+    "phase": "formal",
+    "case": "underflow-400",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 16,
+    "sha256": "04dd22859b8a20c1a604ec39bd3a8068ed730c7e8a0eb1daf98b03a6f32f3ed0",
+    "elapsed_ns": 5379357,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:09 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "16"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782629681"
+      ],
+      [
+        "resp-start-time",
+        "1796782629683"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-400-bypass-4",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-400-plugin-4",
+    "phase": "formal",
+    "case": "underflow-400",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 16,
+    "sha256": "04dd22859b8a20c1a604ec39bd3a8068ed730c7e8a0eb1daf98b03a6f32f3ed0",
+    "elapsed_ns": 4663669,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:09 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "16"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782629688"
+      ],
+      [
+        "resp-start-time",
+        "1796782629690"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-400-plugin-4",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-100000-bypass-4",
+    "phase": "formal",
+    "case": "underflow-100000",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 19,
+    "sha256": "dd3ba4c0c5513da0cd62d9762e3fc61562d9ed916fc52054f00962d5c138beba",
+    "elapsed_ns": 5320366,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:09 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "19"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782629694"
+      ],
+      [
+        "resp-start-time",
+        "1796782629695"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-100000-bypass-4",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-100000-plugin-4",
+    "phase": "formal",
+    "case": "underflow-100000",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 19,
+    "sha256": "dd3ba4c0c5513da0cd62d9762e3fc61562d9ed916fc52054f00962d5c138beba",
+    "elapsed_ns": 22200873,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:09 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "19"
+      ],
+      [
+        "req-cost-time",
+        "19"
+      ],
+      [
+        "req-arrive-time",
+        "1796782629701"
+      ],
+      [
+        "resp-start-time",
+        "1796782629720"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-100000-plugin-4",
+      "status": 200,
+      "duration_ms": 19,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-1000000-bypass-4",
+    "phase": "formal",
+    "case": "underflow-1000000",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 20,
+    "sha256": "b85f68e9c91f1a5f7e5264740283841b139ef5081273e8020e0dbfe621b895af",
+    "elapsed_ns": 5708332,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:09 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "20"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782629725"
+      ],
+      [
+        "resp-start-time",
+        "1796782629726"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-1000000-bypass-4",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-underflow-1000000-plugin-4",
+    "phase": "formal",
+    "case": "underflow-1000000",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 20,
+    "sha256": "b85f68e9c91f1a5f7e5264740283841b139ef5081273e8020e0dbfe621b895af",
+    "elapsed_ns": 518682303,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:10 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "20"
+      ],
+      [
+        "req-cost-time",
+        "514"
+      ],
+      [
+        "req-arrive-time",
+        "1796782629732"
+      ],
+      [
+        "resp-start-time",
+        "1796782630247"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-underflow-1000000-plugin-4",
+      "status": 200,
+      "duration_ms": 514,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-negative-underflow-bypass-4",
+    "phase": "formal",
+    "case": "negative-underflow",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 17,
+    "sha256": "ef58731d215f2225d272e9356f851461e5eb75ea331b437efdfd1dbec6f6104b",
+    "elapsed_ns": 4784523,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:10 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "17"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782630252"
+      ],
+      [
+        "resp-start-time",
+        "1796782630254"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-negative-underflow-bypass-4",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-negative-underflow-plugin-4",
+    "phase": "formal",
+    "case": "negative-underflow",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 17,
+    "sha256": "ef58731d215f2225d272e9356f851461e5eb75ea331b437efdfd1dbec6f6104b",
+    "elapsed_ns": 8789521,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:10 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "17"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782630262"
+      ],
+      [
+        "resp-start-time",
+        "1796782630264"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-negative-underflow-plugin-4",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-subnormal-bypass-4",
+    "phase": "formal",
+    "case": "subnormal",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 16,
+    "sha256": "8f275eb622ce665f3cf21739b40600308dcea7c36627451f1c210a4152343c85",
+    "elapsed_ns": 6701786,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:10 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "16"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782630272"
+      ],
+      [
+        "resp-start-time",
+        "1796782630273"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-subnormal-bypass-4",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-subnormal-plugin-4",
+    "phase": "formal",
+    "case": "subnormal",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 16,
+    "sha256": "8f275eb622ce665f3cf21739b40600308dcea7c36627451f1c210a4152343c85",
+    "elapsed_ns": 6755693,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:10 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "16"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782630279"
+      ],
+      [
+        "resp-start-time",
+        "1796782630281"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-subnormal-plugin-4",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-integer-bypass-4",
+    "phase": "formal",
+    "case": "integer",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 26,
+    "sha256": "16943e87887a1f1c481ac6bb576c4fa30b70320d4684fd5435adef62d2c5364e",
+    "elapsed_ns": 4703788,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:10 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "26"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782630286"
+      ],
+      [
+        "resp-start-time",
+        "1796782630288"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-integer-bypass-4",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-integer-plugin-4",
+    "phase": "formal",
+    "case": "integer",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 26,
+    "sha256": "16943e87887a1f1c481ac6bb576c4fa30b70320d4684fd5435adef62d2c5364e",
+    "elapsed_ns": 6170824,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:10 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "26"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782630293"
+      ],
+      [
+        "resp-start-time",
+        "1796782630295"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-integer-plugin-4",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-precise-bypass-4",
+    "phase": "formal",
+    "case": "precise",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 30,
+    "sha256": "41bc52e61e614b0e19b1c934a3487c798ca92b64bf1054f3383ca6dce752ba6b",
+    "elapsed_ns": 5229642,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:10 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "30"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782630301"
+      ],
+      [
+        "resp-start-time",
+        "1796782630303"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-precise-bypass-4",
+      "status": 200,
+      "duration_ms": 1,
+      "detail": "via_upstream"
+    }
+  },
+  {
+    "id": "round-1-formal-precise-plugin-4",
+    "phase": "formal",
+    "case": "precise",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 30,
+    "sha256": "41bc52e61e614b0e19b1c934a3487c798ca92b64bf1054f3383ca6dce752ba6b",
+    "elapsed_ns": 7791189,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:10 GMT"
+      ],
+      [
+        "content-type",
+        "application/json"
+      ],
+      [
+        "content-length",
+        "30"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782630307"
+      ],
+      [
+        "resp-start-time",
+        "1796782630310"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "envoy": {
+      "id": "round-1-formal-precise-plugin-4",
+      "status": 200,
+      "duration_ms": 2,
+      "detail": "via_upstream"
+    }
+  }
+]

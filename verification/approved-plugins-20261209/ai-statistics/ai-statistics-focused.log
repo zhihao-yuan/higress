@@ -1,0 +1,495 @@
+=== RUN   TestClaudeStreamingToolArgumentsThroughPluginConfig
+[WASM_PATH] Using environment variable WASM_FILE_PATH: /Users/yuanzhihao/Documents/ChatGPT/PR/work/approved-plugin-designs-20261208/dec9-results/ai-statistics.wasm
+=== RUN   TestClaudeStreamingToolArgumentsThroughPluginConfig/go
+    test.go:158: go mode test start
+=== RUN   TestClaudeStreamingToolArgumentsThroughPluginConfig/go/empty-with-delta
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_info_log: [ai-statistics] [nil] [nil] request body buffer limit: 104857600 bytes
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_info_log: [ai-statistics] [nil] [nil] plugin start successfully
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {}
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] Used built-in extraction for tool_calls: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:{"city":"Beijing"}}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:{"city":"Beijing"}}}]
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] source type: response_streaming_body, key: tool_calls, value: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:{"city":"Beijing"}}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:{"city":"Beijing"}}}]
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {"chat_id":"msg-1","input_token":12,"input_token_details":{},"llm_first_token_duration":0,"llm_service_duration":1,"model":"fixture","output_token":8,"output_token_details":{},"response_type":"stream","tool_calls":[{"id":"tool-0","type":"tool_use","function":{"name":"weather","arguments":"{\"city\":\"Beijing\"}"}},{"index":3,"id":"tool-3","type":"tool_use","function":{"name":"weather","arguments":"{\"city\":\"Beijing\"}"}}],"total_token":20}
+=== RUN   TestClaudeStreamingToolArgumentsThroughPluginConfig/go/nonempty-no-delta
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_info_log: [ai-statistics] [nil] [nil] request body buffer limit: 104857600 bytes
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_info_log: [ai-statistics] [nil] [nil] plugin start successfully
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {}
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] Used built-in extraction for tool_calls: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:{"old":1}}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:{"old":1}}}]
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] source type: response_streaming_body, key: tool_calls, value: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:{"old":1}}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:{"old":1}}}]
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {"chat_id":"msg-1","input_token":12,"input_token_details":{},"llm_first_token_duration":0,"llm_service_duration":1,"model":"fixture","output_token":8,"output_token_details":{},"response_type":"stream","tool_calls":[{"id":"tool-0","type":"tool_use","function":{"name":"weather","arguments":"{\"old\":1}"}},{"index":3,"id":"tool-3","type":"tool_use","function":{"name":"weather","arguments":"{\"old\":1}"}}],"total_token":20}
+=== RUN   TestClaudeStreamingToolArgumentsThroughPluginConfig/go/nonempty-valid-delta
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_info_log: [ai-statistics] [nil] [nil] request body buffer limit: 104857600 bytes
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_info_log: [ai-statistics] [nil] [nil] plugin start successfully
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {}
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] Used built-in extraction for tool_calls: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:{"new":2}}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:{"new":2}}}]
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] source type: response_streaming_body, key: tool_calls, value: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:{"new":2}}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:{"new":2}}}]
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {"chat_id":"msg-1","input_token":12,"input_token_details":{},"llm_first_token_duration":0,"llm_service_duration":0,"model":"fixture","output_token":8,"output_token_details":{},"response_type":"stream","tool_calls":[{"id":"tool-0","type":"tool_use","function":{"name":"weather","arguments":"{\"new\":2}"}},{"index":3,"id":"tool-3","type":"tool_use","function":{"name":"weather","arguments":"{\"new\":2}"}}],"total_token":20}
+=== RUN   TestClaudeStreamingToolArgumentsThroughPluginConfig/go/nonempty-invalid-delta
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_info_log: [ai-statistics] [nil] [nil] request body buffer limit: 104857600 bytes
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_info_log: [ai-statistics] [nil] [nil] plugin start successfully
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {}
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] Used built-in extraction for tool_calls: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:{"old":1}}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:{"old":1}}}]
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] source type: response_streaming_body, key: tool_calls, value: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:{"old":1}}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:{"old":1}}}]
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {"chat_id":"msg-1","input_token":12,"input_token_details":{},"llm_first_token_duration":0,"llm_service_duration":0,"model":"fixture","output_token":8,"output_token_details":{},"response_type":"stream","tool_calls":[{"id":"tool-0","type":"tool_use","function":{"name":"weather","arguments":"{\"old\":1}"}},{"index":3,"id":"tool-3","type":"tool_use","function":{"name":"weather","arguments":"{\"old\":1}"}}],"total_token":20}
+=== RUN   TestClaudeStreamingToolArgumentsThroughPluginConfig/go/nonobject-delta
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_info_log: [ai-statistics] [nil] [nil] request body buffer limit: 104857600 bytes
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_info_log: [ai-statistics] [nil] [nil] plugin start successfully
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {}
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] Used built-in extraction for tool_calls: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:{"old":1}}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:{"old":1}}}]
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] source type: response_streaming_body, key: tool_calls, value: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:{"old":1}}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:{"old":1}}}]
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {"chat_id":"msg-1","input_token":12,"input_token_details":{},"llm_first_token_duration":1,"llm_service_duration":1,"model":"fixture","output_token":8,"output_token_details":{},"response_type":"stream","tool_calls":[{"id":"tool-0","type":"tool_use","function":{"name":"weather","arguments":"{\"old\":1}"}},{"index":3,"id":"tool-3","type":"tool_use","function":{"name":"weather","arguments":"{\"old\":1}"}}],"total_token":20}
+=== RUN   TestClaudeStreamingToolArgumentsThroughPluginConfig/go/no-arguments
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_info_log: [ai-statistics] [nil] [nil] request body buffer limit: 104857600 bytes
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_info_log: [ai-statistics] [nil] [nil] plugin start successfully
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {}
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] Used built-in extraction for tool_calls: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:{}}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:{}}}]
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] source type: response_streaming_body, key: tool_calls, value: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:{}}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:{}}}]
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {"chat_id":"msg-1","input_token":12,"input_token_details":{},"llm_first_token_duration":0,"llm_service_duration":0,"model":"fixture","output_token":8,"output_token_details":{},"response_type":"stream","tool_calls":[{"id":"tool-0","type":"tool_use","function":{"name":"weather","arguments":"{}"}},{"index":3,"id":"tool-3","type":"tool_use","function":{"name":"weather","arguments":"{}"}}],"total_token":20}
+=== RUN   TestClaudeStreamingToolArgumentsThroughPluginConfig/go/empty-invalid-delta
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_info_log: [ai-statistics] [nil] [nil] request body buffer limit: 104857600 bytes
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_info_log: [ai-statistics] [nil] [nil] plugin start successfully
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {}
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] Used built-in extraction for tool_calls: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:{}}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:{}}}]
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] source type: response_streaming_body, key: tool_calls, value: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:{}}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:{}}}]
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {"chat_id":"msg-1","input_token":12,"input_token_details":{},"llm_first_token_duration":0,"llm_service_duration":0,"model":"fixture","output_token":8,"output_token_details":{},"response_type":"stream","tool_calls":[{"id":"tool-0","type":"tool_use","function":{"name":"weather","arguments":"{}"}},{"index":3,"id":"tool-3","type":"tool_use","function":{"name":"weather","arguments":"{}"}}],"total_token":20}
+=== RUN   TestClaudeStreamingToolArgumentsThroughPluginConfig/go/missing-invalid-delta
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_info_log: [ai-statistics] [nil] [nil] request body buffer limit: 104857600 bytes
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_info_log: [ai-statistics] [nil] [nil] plugin start successfully
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {}
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] Used built-in extraction for tool_calls: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:}}]
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] source type: response_streaming_body, key: tool_calls, value: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:}}]
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 [foreign call] funcname: get_log_level
+2026/12/09 10:15:37 [foreign call] param: 
+2026/12/09 10:15:37 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {"chat_id":"tool-3","input_token":12,"input_token_details":{},"llm_first_token_duration":0,"llm_service_duration":0,"model":"fixture","output_token":8,"output_token_details":{},"response_type":"stream","tool_calls":[{"id":"tool-0","type":"tool_use","function":{"name":"weather"}},{"index":3,"id":"tool-3","type":"tool_use","function":{"name":"weather"}}],"total_token":20}
+=== NAME  TestClaudeStreamingToolArgumentsThroughPluginConfig/go
+    test.go:162: go mode test end
+=== RUN   TestClaudeStreamingToolArgumentsThroughPluginConfig/wasm
+    test.go:166: wasm mode test start
+=== RUN   TestClaudeStreamingToolArgumentsThroughPluginConfig/wasm/empty-with-delta
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_info_log: [ai-statistics] [nil] [nil] request body buffer limit: 104857600 bytes
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_info_log: [ai-statistics] [nil] [nil] plugin start successfully
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {}
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] Used built-in extraction for tool_calls: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:{"city":"Beijing"}}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:{"city":"Beijing"}}}]
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] source type: response_streaming_body, key: tool_calls, value: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:{"city":"Beijing"}}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:{"city":"Beijing"}}}]
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {"chat_id":"msg-1","input_token":12,"input_token_details":{},"llm_first_token_duration":1,"llm_service_duration":2,"model":"fixture","output_token":8,"output_token_details":{},"response_type":"stream","tool_calls":[{"id":"tool-0","type":"tool_use","function":{"name":"weather","arguments":"{\"city\":\"Beijing\"}"}},{"index":3,"id":"tool-3","type":"tool_use","function":{"name":"weather","arguments":"{\"city\":\"Beijing\"}"}}],"total_token":20}
+=== RUN   TestClaudeStreamingToolArgumentsThroughPluginConfig/wasm/nonempty-no-delta
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_info_log: [ai-statistics] [nil] [nil] request body buffer limit: 104857600 bytes
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_info_log: [ai-statistics] [nil] [nil] plugin start successfully
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {}
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] Used built-in extraction for tool_calls: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:{"old":1}}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:{"old":1}}}]
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] source type: response_streaming_body, key: tool_calls, value: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:{"old":1}}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:{"old":1}}}]
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {"chat_id":"msg-1","input_token":12,"input_token_details":{},"llm_first_token_duration":1,"llm_service_duration":2,"model":"fixture","output_token":8,"output_token_details":{},"response_type":"stream","tool_calls":[{"id":"tool-0","type":"tool_use","function":{"name":"weather","arguments":"{\"old\":1}"}},{"index":3,"id":"tool-3","type":"tool_use","function":{"name":"weather","arguments":"{\"old\":1}"}}],"total_token":20}
+=== RUN   TestClaudeStreamingToolArgumentsThroughPluginConfig/wasm/nonempty-valid-delta
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_info_log: [ai-statistics] [nil] [nil] request body buffer limit: 104857600 bytes
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_info_log: [ai-statistics] [nil] [nil] plugin start successfully
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {}
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] Used built-in extraction for tool_calls: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:{"new":2}}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:{"new":2}}}]
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] source type: response_streaming_body, key: tool_calls, value: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:{"new":2}}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:{"new":2}}}]
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {"chat_id":"msg-1","input_token":12,"input_token_details":{},"llm_first_token_duration":1,"llm_service_duration":2,"model":"fixture","output_token":8,"output_token_details":{},"response_type":"stream","tool_calls":[{"id":"tool-0","type":"tool_use","function":{"name":"weather","arguments":"{\"new\":2}"}},{"index":3,"id":"tool-3","type":"tool_use","function":{"name":"weather","arguments":"{\"new\":2}"}}],"total_token":20}
+=== RUN   TestClaudeStreamingToolArgumentsThroughPluginConfig/wasm/nonempty-invalid-delta
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_info_log: [ai-statistics] [nil] [nil] request body buffer limit: 104857600 bytes
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_info_log: [ai-statistics] [nil] [nil] plugin start successfully
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {}
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] Used built-in extraction for tool_calls: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:{"old":1}}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:{"old":1}}}]
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] source type: response_streaming_body, key: tool_calls, value: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:{"old":1}}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:{"old":1}}}]
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {"chat_id":"msg-1","input_token":12,"input_token_details":{},"llm_first_token_duration":1,"llm_service_duration":2,"model":"fixture","output_token":8,"output_token_details":{},"response_type":"stream","tool_calls":[{"id":"tool-0","type":"tool_use","function":{"name":"weather","arguments":"{\"old\":1}"}},{"index":3,"id":"tool-3","type":"tool_use","function":{"name":"weather","arguments":"{\"old\":1}"}}],"total_token":20}
+=== RUN   TestClaudeStreamingToolArgumentsThroughPluginConfig/wasm/nonobject-delta
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_info_log: [ai-statistics] [nil] [nil] request body buffer limit: 104857600 bytes
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_info_log: [ai-statistics] [nil] [nil] plugin start successfully
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {}
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] Used built-in extraction for tool_calls: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:{"old":1}}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:{"old":1}}}]
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] source type: response_streaming_body, key: tool_calls, value: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:{"old":1}}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:{"old":1}}}]
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {"chat_id":"msg-1","input_token":12,"input_token_details":{},"llm_first_token_duration":1,"llm_service_duration":2,"model":"fixture","output_token":8,"output_token_details":{},"response_type":"stream","tool_calls":[{"id":"tool-0","type":"tool_use","function":{"name":"weather","arguments":"{\"old\":1}"}},{"index":3,"id":"tool-3","type":"tool_use","function":{"name":"weather","arguments":"{\"old\":1}"}}],"total_token":20}
+=== RUN   TestClaudeStreamingToolArgumentsThroughPluginConfig/wasm/no-arguments
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_info_log: [ai-statistics] [nil] [nil] request body buffer limit: 104857600 bytes
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_info_log: [ai-statistics] [nil] [nil] plugin start successfully
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {}
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] Used built-in extraction for tool_calls: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:{}}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:{}}}]
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] source type: response_streaming_body, key: tool_calls, value: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:{}}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:{}}}]
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {"chat_id":"msg-1","input_token":12,"input_token_details":{},"llm_first_token_duration":1,"llm_service_duration":2,"model":"fixture","output_token":8,"output_token_details":{},"response_type":"stream","tool_calls":[{"id":"tool-0","type":"tool_use","function":{"name":"weather","arguments":"{}"}},{"index":3,"id":"tool-3","type":"tool_use","function":{"name":"weather","arguments":"{}"}}],"total_token":20}
+=== RUN   TestClaudeStreamingToolArgumentsThroughPluginConfig/wasm/empty-invalid-delta
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_info_log: [ai-statistics] [nil] [nil] request body buffer limit: 104857600 bytes
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_info_log: [ai-statistics] [nil] [nil] plugin start successfully
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {}
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] Used built-in extraction for tool_calls: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:{}}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:{}}}]
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] source type: response_streaming_body, key: tool_calls, value: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:{}}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:{}}}]
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {"chat_id":"msg-1","input_token":12,"input_token_details":{},"llm_first_token_duration":1,"llm_service_duration":2,"model":"fixture","output_token":8,"output_token_details":{},"response_type":"stream","tool_calls":[{"id":"tool-0","type":"tool_use","function":{"name":"weather","arguments":"{}"}},{"index":3,"id":"tool-3","type":"tool_use","function":{"name":"weather","arguments":"{}"}}],"total_token":20}
+=== RUN   TestClaudeStreamingToolArgumentsThroughPluginConfig/wasm/missing-invalid-delta
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_info_log: [ai-statistics] [nil] [nil] request body buffer limit: 104857600 bytes
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_info_log: [ai-statistics] [nil] [nil] plugin start successfully
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {}
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] Used built-in extraction for tool_calls: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:}}]
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [attribute] source type: response_streaming_body, key: tool_calls, value: [{Index:0 ID:tool-0 Type:tool_use Function:{Name:weather Arguments:}} {Index:3 ID:tool-3 Type:tool_use Function:{Name:weather Arguments:}}]
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 [foreign call] funcname: get_log_level
+2026/12/09 10:15:44 [foreign call] param: 
+2026/12/09 10:15:44 proxy_debug_log: [ai-statistics] [nil] [test-request-id-default] [ai_log] attributes to be written: {"chat_id":"tool-3","input_token":12,"input_token_details":{},"llm_first_token_duration":1,"llm_service_duration":2,"model":"fixture","output_token":8,"output_token_details":{},"response_type":"stream","tool_calls":[{"id":"tool-0","type":"tool_use","function":{"name":"weather"}},{"index":3,"id":"tool-3","type":"tool_use","function":{"name":"weather"}}],"total_token":20}
+=== NAME  TestClaudeStreamingToolArgumentsThroughPluginConfig/wasm
+    test.go:177: wasm mode test end
+--- PASS: TestClaudeStreamingToolArgumentsThroughPluginConfig (6.50s)
+    --- PASS: TestClaudeStreamingToolArgumentsThroughPluginConfig/go (0.01s)
+        --- PASS: TestClaudeStreamingToolArgumentsThroughPluginConfig/go/empty-with-delta (0.00s)
+        --- PASS: TestClaudeStreamingToolArgumentsThroughPluginConfig/go/nonempty-no-delta (0.00s)
+        --- PASS: TestClaudeStreamingToolArgumentsThroughPluginConfig/go/nonempty-valid-delta (0.00s)
+        --- PASS: TestClaudeStreamingToolArgumentsThroughPluginConfig/go/nonempty-invalid-delta (0.00s)
+        --- PASS: TestClaudeStreamingToolArgumentsThroughPluginConfig/go/nonobject-delta (0.00s)
+        --- PASS: TestClaudeStreamingToolArgumentsThroughPluginConfig/go/no-arguments (0.00s)
+        --- PASS: TestClaudeStreamingToolArgumentsThroughPluginConfig/go/empty-invalid-delta (0.00s)
+        --- PASS: TestClaudeStreamingToolArgumentsThroughPluginConfig/go/missing-invalid-delta (0.00s)
+    --- PASS: TestClaudeStreamingToolArgumentsThroughPluginConfig/wasm (6.49s)
+        --- PASS: TestClaudeStreamingToolArgumentsThroughPluginConfig/wasm/empty-with-delta (0.01s)
+        --- PASS: TestClaudeStreamingToolArgumentsThroughPluginConfig/wasm/nonempty-no-delta (0.00s)
+        --- PASS: TestClaudeStreamingToolArgumentsThroughPluginConfig/wasm/nonempty-valid-delta (0.00s)
+        --- PASS: TestClaudeStreamingToolArgumentsThroughPluginConfig/wasm/nonempty-invalid-delta (0.00s)
+        --- PASS: TestClaudeStreamingToolArgumentsThroughPluginConfig/wasm/nonobject-delta (0.01s)
+        --- PASS: TestClaudeStreamingToolArgumentsThroughPluginConfig/wasm/no-arguments (0.01s)
+        --- PASS: TestClaudeStreamingToolArgumentsThroughPluginConfig/wasm/empty-invalid-delta (0.01s)
+        --- PASS: TestClaudeStreamingToolArgumentsThroughPluginConfig/wasm/missing-invalid-delta (0.00s)
+PASS
+ok  	ai-statistics	6.540s

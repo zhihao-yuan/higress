@@ -1,0 +1,188 @@
+diff --git a/plugins/wasm-go/extensions/request-validation/README.md b/plugins/wasm-go/extensions/request-validation/README.md
+index eef6c785c..0f24cdbb1 100644
+--- a/plugins/wasm-go/extensions/request-validation/README.md
++++ b/plugins/wasm-go/extensions/request-validation/README.md
+@@ -152,3 +152,5 @@ rejected_code: 403
+ rejected_msg: "请求被拒绝"
+ ```
+ 
++
++数字归一化对部分向零舍入的十进制整数系数与负指数输入使用快路径。快路径按 Go 1.24.4 的 math/big 指数接受边界限定，保留原有接受、拒绝及负零结果。小数系数、非零次正规数和其他输入继续使用原有归一化路径。
+diff --git a/plugins/wasm-go/extensions/request-validation/README_EN.md b/plugins/wasm-go/extensions/request-validation/README_EN.md
+index 5d898f850..dc632fa11 100644
+--- a/plugins/wasm-go/extensions/request-validation/README_EN.md
++++ b/plugins/wasm-go/extensions/request-validation/README_EN.md
+@@ -147,3 +147,5 @@ body_schema:
+ rejected_code: 403
+ rejected_msg: "Request rejected"
+ ```
++
++Number normalization uses a fast path for a bounded subset of decimal integer coefficients with negative exponents that round to zero. It follows the Go 1.24.4 math/big exponent acceptance boundary and preserves acceptance, rejection, and negative zero. Other forms use the existing normalization path.
+diff --git a/plugins/wasm-go/extensions/request-validation/main.go b/plugins/wasm-go/extensions/request-validation/main.go
+index c06073e1c..816e24407 100644
+--- a/plugins/wasm-go/extensions/request-validation/main.go
++++ b/plugins/wasm-go/extensions/request-validation/main.go
+@@ -96,6 +96,9 @@ func normalizeJSONNumber(number json.Number) (json.Number, error) {
+ 	if err != nil {
+ 		return "", fmt.Errorf("invalid JSON number")
+ 	}
++	if value == 0 && acceptsDecimalUnderflow(literal) {
++		return json.Number(strconv.FormatFloat(value, 'g', -1, 64)), nil
++	}
+ 	rational, ok := new(big.Rat).SetString(literal)
+ 	if !ok {
+ 		return "", fmt.Errorf("invalid JSON number")
+@@ -112,6 +115,36 @@ func normalizeJSONNumber(number json.Number) (json.Number, error) {
+ 	return number, nil
+ }
+ 
++// acceptsDecimalUnderflow recognizes a conservative subset of JSON decimals.
++// Go 1.24.4 math/big/ratconv.go accepts a nonzero decimal mantissa with
++// no fractional digits when the absolute exponent is at most 1e6.
++// Call only after ParseFloat succeeds and rounds the literal to zero.
++func acceptsDecimalUnderflow(literal string) bool {
++	coefficient, exponent, found := strings.Cut(strings.ToLower(literal), "e-")
++	if !found {
++		return false
++	}
++	coefficient = strings.TrimPrefix(coefficient, "-")
++	if len(coefficient) == 0 || len(coefficient) > 19 || coefficient[0] < '1' || coefficient[0] > '9' {
++		return false
++	}
++	for _, digit := range coefficient {
++		if digit < '0' || digit > '9' {
++			return false
++		}
++	}
++	if len(exponent) == 0 {
++		return false
++	}
++	for _, digit := range exponent {
++		if digit < '0' || digit > '9' {
++			return false
++		}
++	}
++	parsed, err := strconv.ParseUint(exponent, 10, 64)
++	return err == nil && parsed <= 1_000_000
++}
++
+ func validateJSONDocument(schema *jsonschema.Schema, document interface{}) (err error) {
+ 	// Defense against upstream library panics: report them as validation failures rather than crashing.
+ 	defer func() {
+diff --git a/plugins/wasm-go/extensions/request-validation/underflow_test.go b/plugins/wasm-go/extensions/request-validation/underflow_test.go
+new file mode 100644
+index 000000000..c2150493b
+--- /dev/null
++++ b/plugins/wasm-go/extensions/request-validation/underflow_test.go
+@@ -0,0 +1,111 @@
++// Copyright (c) 2022 Alibaba Group Holding Ltd.
++//
++// Licensed under the Apache License, Version 2.0 (the "License");
++// you may not use this file except in compliance with the License.
++// You may obtain a copy of the License at
++//
++//      http://www.apache.org/licenses/LICENSE-2.0
++//
++// Unless required by applicable law or agreed to in writing, software
++// distributed under the License is distributed on an "AS IS" BASIS,
++// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++// See the License for the specific language governing permissions and
++// limitations under the License.
++
++package main
++
++import (
++	"encoding/json"
++	"github.com/higress-group/proxy-wasm-go-sdk/proxywasm/types"
++	"github.com/higress-group/wasm-go/pkg/test"
++	"github.com/stretchr/testify/require"
++	"math"
++	"math/big"
++	"strconv"
++	"testing"
++)
++
++// The oracle follows Go 1.24.4's original normalization after ParseFloat.
++func originalNumber(number json.Number) (json.Number, bool) {
++	value, err := strconv.ParseFloat(string(number), 64)
++	if err != nil {
++		return "", false
++	}
++	rational, ok := new(big.Rat).SetString(string(number))
++	if !ok {
++		return "", false
++	}
++	if rational.IsInt() {
++		return json.Number(rational.Num().String()), true
++	}
++	if _, exact := rational.Float64(); !exact && math.Abs(value) < 0x1p-1022 {
++		return json.Number(strconv.FormatFloat(value, 'g', -1, 64)), true
++	}
++	return number, true
++}
++
++func TestNormalizeJSONNumberCompatibility(t *testing.T) {
++	cases := []struct {
++		literal, want string
++		reject        bool
++	}{
++		{"1e-400", "0", false}, {"-1e-400", "-0", false},
++		{"1e-1000000", "0", false}, {"-1E-1000000", "-0", false},
++		{"0", "0", false}, {"-0e-1000000", "0", false},
++		{"1e-1000001", "", true}, {"1.0e-1000000", "", true},
++		{"1e-9223372036854775809", "", true},
++		{"0e-9223372036854775809", "", true},
++		{"5e-324", "5e-324", false}, {"-5e-324", "-5e-324", false},
++		{"2e-324", "0", false}, {"3e-324", "5e-324", false},
++		{"2.2250738585072014e-308", "2.2250738585072014e-308", false},
++		{"9007199254740993", "9007199254740993", false},
++		{"1.234567890123456789", "1.234567890123456789", false},
++		{"1e309", "", true}, {"1E-0000400", "0", false},
++	}
++	for _, tc := range cases {
++		t.Run(tc.literal, func(t *testing.T) {
++			want, allowed := originalNumber(json.Number(tc.literal))
++			got, err := normalizeJSONNumber(json.Number(tc.literal))
++			require.Equal(t, !tc.reject, allowed)
++			require.Equal(t, tc.reject, err != nil)
++			if !tc.reject {
++				require.Equal(t, json.Number(tc.want), want)
++				require.Equal(t, want, got)
++			}
++		})
++	}
++}
++
++func TestRequestValidationUnderflowThroughPluginConfig(t *testing.T) {
++	test.RunTest(t, func(t *testing.T) {
++		for _, literal := range []string{"1e-400", "-1e-400", "0", "5e-324", "9007199254740993", "1e-1000001", "-1"} {
++			t.Run(literal, func(t *testing.T) {
++				config := json.RawMessage(`{"body_schema":{"type":"object","properties":{"value":{"type":"number","minimum":0}},"required":["value"]},"rejected_code":422,"rejected_msg":"schema rejected"}`)
++				host, status := test.NewTestHost(config)
++				defer host.Reset()
++				defer host.CompleteHttp()
++				require.Equal(t, types.OnPluginStartStatusOK, status)
++				host.CallOnHttpRequestHeaders([][2]string{{":method", "POST"}, {":path", "/"}, {":authority", "example.com"}, {"content-type", "application/json"}})
++				host.CallOnHttpRequestBody([]byte(`{"value":` + literal + `}`))
++				if literal == "1e-1000001" || literal == "-1" {
++					require.NotNil(t, host.GetLocalResponse())
++				} else {
++					require.Nil(t, host.GetLocalResponse())
++				}
++			})
++		}
++	})
++}
++
++var numberResult json.Number
++
++func BenchmarkNormalizeJSONNumber(b *testing.B) {
++	for _, literal := range []string{"0", "1.25", "1e-400", "1e-100000", "1e-1000000"} {
++		b.Run(literal, func(b *testing.B) {
++			b.ReportAllocs()
++			for i := 0; i < b.N; i++ {
++				numberResult, _ = normalizeJSONNumber(json.Number(literal))
++			}
++		})
++	}
++}

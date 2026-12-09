@@ -1,0 +1,4292 @@
+[
+  {
+    "id": "round-1-empty-standard-bypass-0",
+    "case": "empty-standard",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 869,
+    "sha256": "49e2d6f30288485684db40494ca414d18c27a3f500adfe34433594adeab52596",
+    "elapsed_ns": 27488395,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:43 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "869"
+      ],
+      [
+        "req-cost-time",
+        "17"
+      ],
+      [
+        "req-arrive-time",
+        "1796782663731"
+      ],
+      [
+        "resp-start-time",
+        "1796782663748"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "16"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "17",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-empty-standard-bypass-1",
+    "case": "empty-standard",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 869,
+    "sha256": "49e2d6f30288485684db40494ca414d18c27a3f500adfe34433594adeab52596",
+    "elapsed_ns": 32939583,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:43 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "869"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796782663756"
+      ],
+      [
+        "resp-start-time",
+        "1796782663760"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "3",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-empty-standard-bypass-2",
+    "case": "empty-standard",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 869,
+    "sha256": "49e2d6f30288485684db40494ca414d18c27a3f500adfe34433594adeab52596",
+    "elapsed_ns": 26213305,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:43 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "869"
+      ],
+      [
+        "req-cost-time",
+        "6"
+      ],
+      [
+        "req-arrive-time",
+        "1796782663806"
+      ],
+      [
+        "resp-start-time",
+        "1796782663813"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "6"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "7",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-empty-standard-plugin-0",
+    "case": "empty-standard",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 869,
+    "sha256": "49e2d6f30288485684db40494ca414d18c27a3f500adfe34433594adeab52596",
+    "elapsed_ns": 42857640,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:43 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "869"
+      ],
+      [
+        "req-cost-time",
+        "12"
+      ],
+      [
+        "req-arrive-time",
+        "1796782663828"
+      ],
+      [
+        "resp-start-time",
+        "1796782663841"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "17",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 12,
+        "llm_service_duration": 12,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{}{\"city\":\"Beijing\"}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-empty-standard-plugin-1",
+    "case": "empty-standard",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 869,
+    "sha256": "49e2d6f30288485684db40494ca414d18c27a3f500adfe34433594adeab52596",
+    "elapsed_ns": 25912752,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:43 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "869"
+      ],
+      [
+        "req-cost-time",
+        "7"
+      ],
+      [
+        "req-arrive-time",
+        "1796782663861"
+      ],
+      [
+        "resp-start-time",
+        "1796782663868"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "3"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "20",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 5,
+        "llm_service_duration": 17,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{}{\"city\":\"Beijing\"}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-empty-standard-plugin-2",
+    "case": "empty-standard",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 869,
+    "sha256": "49e2d6f30288485684db40494ca414d18c27a3f500adfe34433594adeab52596",
+    "elapsed_ns": 18382699,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:43 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "869"
+      ],
+      [
+        "req-cost-time",
+        "8"
+      ],
+      [
+        "req-arrive-time",
+        "1796782663886"
+      ],
+      [
+        "resp-start-time",
+        "1796782663895"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "3"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "13",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 4,
+        "llm_service_duration": 7,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{}{\"city\":\"Beijing\"}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-nonempty-valid-bypass-0",
+    "case": "nonempty-valid",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 994,
+    "sha256": "4256b5963e84f1d0c1ac176469609a406e1f6625bda3cc526c10bef063e480c2",
+    "elapsed_ns": 8705200,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:43 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "994"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782663907"
+      ],
+      [
+        "resp-start-time",
+        "1796782663909"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "2",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-nonempty-valid-bypass-1",
+    "case": "nonempty-valid",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 994,
+    "sha256": "4256b5963e84f1d0c1ac176469609a406e1f6625bda3cc526c10bef063e480c2",
+    "elapsed_ns": 9495331,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:43 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "994"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782663916"
+      ],
+      [
+        "resp-start-time",
+        "1796782663918"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "2",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-nonempty-valid-bypass-2",
+    "case": "nonempty-valid",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 994,
+    "sha256": "4256b5963e84f1d0c1ac176469609a406e1f6625bda3cc526c10bef063e480c2",
+    "elapsed_ns": 6387099,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:43 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "994"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796782663925"
+      ],
+      [
+        "resp-start-time",
+        "1796782663928"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "3"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "3",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-nonempty-valid-plugin-0",
+    "case": "nonempty-valid",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 994,
+    "sha256": "4256b5963e84f1d0c1ac176469609a406e1f6625bda3cc526c10bef063e480c2",
+    "elapsed_ns": 10432029,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:43 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "994"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782663932"
+      ],
+      [
+        "resp-start-time",
+        "1796782663935"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "5",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 3,
+        "llm_service_duration": 5,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"old\":1}{\"new\":2}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-nonempty-valid-plugin-1",
+    "case": "nonempty-valid",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 994,
+    "sha256": "4256b5963e84f1d0c1ac176469609a406e1f6625bda3cc526c10bef063e480c2",
+    "elapsed_ns": 8109828,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:43 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "994"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782663941"
+      ],
+      [
+        "resp-start-time",
+        "1796782663944"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "6",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 3,
+        "llm_service_duration": 5,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"old\":1}{\"new\":2}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-nonempty-valid-plugin-2",
+    "case": "nonempty-valid",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 994,
+    "sha256": "4256b5963e84f1d0c1ac176469609a406e1f6625bda3cc526c10bef063e480c2",
+    "elapsed_ns": 14423054,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:43 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "994"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796782663952"
+      ],
+      [
+        "resp-start-time",
+        "1796782663955"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "9",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 4,
+        "llm_service_duration": 7,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"old\":1}{\"new\":2}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-nonempty-invalid-bypass-0",
+    "case": "nonempty-invalid",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 734,
+    "sha256": "f191ff844a3957b33e6180487fc990fdc97371e4e25d0315564b5f0ee41026e9",
+    "elapsed_ns": 25017609,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:43 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "734"
+      ],
+      [
+        "req-cost-time",
+        "21"
+      ],
+      [
+        "req-arrive-time",
+        "1796782663966"
+      ],
+      [
+        "resp-start-time",
+        "1796782663988"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "21"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "21",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-nonempty-invalid-bypass-1",
+    "case": "nonempty-invalid",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 734,
+    "sha256": "f191ff844a3957b33e6180487fc990fdc97371e4e25d0315564b5f0ee41026e9",
+    "elapsed_ns": 5706912,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:43 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "734"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782663991"
+      ],
+      [
+        "resp-start-time",
+        "1796782663993"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "2",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-nonempty-invalid-bypass-2",
+    "case": "nonempty-invalid",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 734,
+    "sha256": "f191ff844a3957b33e6180487fc990fdc97371e4e25d0315564b5f0ee41026e9",
+    "elapsed_ns": 3667419,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:43 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "734"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782663997"
+      ],
+      [
+        "resp-start-time",
+        "1796782663998"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "1",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-nonempty-invalid-plugin-0",
+    "case": "nonempty-invalid",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 734,
+    "sha256": "f191ff844a3957b33e6180487fc990fdc97371e4e25d0315564b5f0ee41026e9",
+    "elapsed_ns": 9225534,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "734"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664003"
+      ],
+      [
+        "resp-start-time",
+        "1796782664006"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "4",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 2,
+        "llm_service_duration": 3,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"old\":1}{\"new\":"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-nonempty-invalid-plugin-1",
+    "case": "nonempty-invalid",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 734,
+    "sha256": "f191ff844a3957b33e6180487fc990fdc97371e4e25d0315564b5f0ee41026e9",
+    "elapsed_ns": 8889925,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "734"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664010"
+      ],
+      [
+        "resp-start-time",
+        "1796782664014"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "5",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 3,
+        "llm_service_duration": 4,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"old\":1}{\"new\":"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-nonempty-invalid-plugin-2",
+    "case": "nonempty-invalid",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 734,
+    "sha256": "f191ff844a3957b33e6180487fc990fdc97371e4e25d0315564b5f0ee41026e9",
+    "elapsed_ns": 7390507,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "734"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664020"
+      ],
+      [
+        "resp-start-time",
+        "1796782664022"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "4",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 3,
+        "llm_service_duration": 4,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"old\":1}{\"new\":"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-nonempty-complete-bypass-0",
+    "case": "nonempty-complete",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 596,
+    "sha256": "e03c5c23edc144385c6a3a46ffe3efb4a87266148c181125e70cced965827aa7",
+    "elapsed_ns": 15519346,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "596"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664036"
+      ],
+      [
+        "resp-start-time",
+        "1796782664039"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "3"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "3",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-nonempty-complete-bypass-1",
+    "case": "nonempty-complete",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 596,
+    "sha256": "e03c5c23edc144385c6a3a46ffe3efb4a87266148c181125e70cced965827aa7",
+    "elapsed_ns": 4523716,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "596"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664044"
+      ],
+      [
+        "resp-start-time",
+        "1796782664046"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "2",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-nonempty-complete-bypass-2",
+    "case": "nonempty-complete",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 596,
+    "sha256": "e03c5c23edc144385c6a3a46ffe3efb4a87266148c181125e70cced965827aa7",
+    "elapsed_ns": 6785653,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "596"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664049"
+      ],
+      [
+        "resp-start-time",
+        "1796782664051"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "2",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-nonempty-complete-plugin-0",
+    "case": "nonempty-complete",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 596,
+    "sha256": "e03c5c23edc144385c6a3a46ffe3efb4a87266148c181125e70cced965827aa7",
+    "elapsed_ns": 9730939,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "596"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664057"
+      ],
+      [
+        "resp-start-time",
+        "1796782664059"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "6",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 2,
+        "llm_service_duration": 5,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"old\":1}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-nonempty-complete-plugin-1",
+    "case": "nonempty-complete",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 596,
+    "sha256": "e03c5c23edc144385c6a3a46ffe3efb4a87266148c181125e70cced965827aa7",
+    "elapsed_ns": 28284498,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "596"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664067"
+      ],
+      [
+        "resp-start-time",
+        "1796782664069"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "5",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 3,
+        "llm_service_duration": 5,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"old\":1}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-nonempty-complete-plugin-2",
+    "case": "nonempty-complete",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 596,
+    "sha256": "e03c5c23edc144385c6a3a46ffe3efb4a87266148c181125e70cced965827aa7",
+    "elapsed_ns": 8654035,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "596"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664096"
+      ],
+      [
+        "resp-start-time",
+        "1796782664098"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "4",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 2,
+        "llm_service_duration": 2,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"old\":1}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-noop-standard-bypass-0",
+    "case": "noop-standard",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 589,
+    "sha256": "8041c035d627f4aada54ee9a7774551fd704b99d4a0849da20d25f25475b0bbc",
+    "elapsed_ns": 9585345,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "589"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664108"
+      ],
+      [
+        "resp-start-time",
+        "1796782664110"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "2",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-noop-standard-bypass-1",
+    "case": "noop-standard",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 589,
+    "sha256": "8041c035d627f4aada54ee9a7774551fd704b99d4a0849da20d25f25475b0bbc",
+    "elapsed_ns": 5074848,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "589"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664114"
+      ],
+      [
+        "resp-start-time",
+        "1796782664116"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "1",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-noop-standard-bypass-2",
+    "case": "noop-standard",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 589,
+    "sha256": "8041c035d627f4aada54ee9a7774551fd704b99d4a0849da20d25f25475b0bbc",
+    "elapsed_ns": 12493280,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "589"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664127"
+      ],
+      [
+        "resp-start-time",
+        "1796782664130"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "3",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-noop-standard-plugin-0",
+    "case": "noop-standard",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 589,
+    "sha256": "8041c035d627f4aada54ee9a7774551fd704b99d4a0849da20d25f25475b0bbc",
+    "elapsed_ns": 7433709,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "589"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664133"
+      ],
+      [
+        "resp-start-time",
+        "1796782664136"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "4",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 2,
+        "llm_service_duration": 3,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-noop-standard-plugin-1",
+    "case": "noop-standard",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 589,
+    "sha256": "8041c035d627f4aada54ee9a7774551fd704b99d4a0849da20d25f25475b0bbc",
+    "elapsed_ns": 14996716,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "589"
+      ],
+      [
+        "req-cost-time",
+        "4"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664141"
+      ],
+      [
+        "resp-start-time",
+        "1796782664146"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "11",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 5,
+        "llm_service_duration": 9,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-noop-standard-plugin-2",
+    "case": "noop-standard",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 589,
+    "sha256": "8041c035d627f4aada54ee9a7774551fd704b99d4a0849da20d25f25475b0bbc",
+    "elapsed_ns": 8805561,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "589"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664155"
+      ],
+      [
+        "resp-start-time",
+        "1796782664157"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "6",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 3,
+        "llm_service_duration": 4,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-empty-only-empty-bypass-0",
+    "case": "empty-only-empty",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 718,
+    "sha256": "3da7b0343bf18b46ab367f3885fc1acaeda9fbfc03c76be693dc91ede85302aa",
+    "elapsed_ns": 30125268,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "718"
+      ],
+      [
+        "req-cost-time",
+        "18"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664169"
+      ],
+      [
+        "resp-start-time",
+        "1796782664187"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "17"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "18",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-empty-only-empty-bypass-1",
+    "case": "empty-only-empty",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 718,
+    "sha256": "3da7b0343bf18b46ab367f3885fc1acaeda9fbfc03c76be693dc91ede85302aa",
+    "elapsed_ns": 5931797,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "718"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664196"
+      ],
+      [
+        "resp-start-time",
+        "1796782664198"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "2",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-empty-only-empty-bypass-2",
+    "case": "empty-only-empty",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 718,
+    "sha256": "3da7b0343bf18b46ab367f3885fc1acaeda9fbfc03c76be693dc91ede85302aa",
+    "elapsed_ns": 5210377,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "718"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664201"
+      ],
+      [
+        "resp-start-time",
+        "1796782664205"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "3",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-empty-only-empty-plugin-0",
+    "case": "empty-only-empty",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 718,
+    "sha256": "3da7b0343bf18b46ab367f3885fc1acaeda9fbfc03c76be693dc91ede85302aa",
+    "elapsed_ns": 12247172,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "718"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664211"
+      ],
+      [
+        "resp-start-time",
+        "1796782664214"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "5",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 3,
+        "llm_service_duration": 3,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-empty-only-empty-plugin-1",
+    "case": "empty-only-empty",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 718,
+    "sha256": "3da7b0343bf18b46ab367f3885fc1acaeda9fbfc03c76be693dc91ede85302aa",
+    "elapsed_ns": 7936698,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "718"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664220"
+      ],
+      [
+        "resp-start-time",
+        "1796782664223"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "5",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 2,
+        "llm_service_duration": 4,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-empty-only-empty-plugin-2",
+    "case": "empty-only-empty",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 718,
+    "sha256": "3da7b0343bf18b46ab367f3885fc1acaeda9fbfc03c76be693dc91ede85302aa",
+    "elapsed_ns": 8263951,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "718"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664228"
+      ],
+      [
+        "resp-start-time",
+        "1796782664231"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "5",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 3,
+        "llm_service_duration": 3,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-missing-invalid-bypass-0",
+    "case": "missing-invalid",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 716,
+    "sha256": "c21ba358308ae98db57ac295aec6e028deb41e8fe79d265d0531a0af6bcc142a",
+    "elapsed_ns": 6739102,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "716"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664238"
+      ],
+      [
+        "resp-start-time",
+        "1796782664241"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "2",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-missing-invalid-bypass-1",
+    "case": "missing-invalid",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 716,
+    "sha256": "c21ba358308ae98db57ac295aec6e028deb41e8fe79d265d0531a0af6bcc142a",
+    "elapsed_ns": 4136630,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "716"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664245"
+      ],
+      [
+        "resp-start-time",
+        "1796782664247"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "1",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-missing-invalid-bypass-2",
+    "case": "missing-invalid",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 716,
+    "sha256": "c21ba358308ae98db57ac295aec6e028deb41e8fe79d265d0531a0af6bcc142a",
+    "elapsed_ns": 6171021,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "716"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664249"
+      ],
+      [
+        "resp-start-time",
+        "1796782664250"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "1",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-missing-invalid-plugin-0",
+    "case": "missing-invalid",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 716,
+    "sha256": "c21ba358308ae98db57ac295aec6e028deb41e8fe79d265d0531a0af6bcc142a",
+    "elapsed_ns": 8625994,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "716"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664255"
+      ],
+      [
+        "resp-start-time",
+        "1796782664258"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "5",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 4,
+        "llm_service_duration": 5,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"bad\":"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-missing-invalid-plugin-1",
+    "case": "missing-invalid",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 716,
+    "sha256": "c21ba358308ae98db57ac295aec6e028deb41e8fe79d265d0531a0af6bcc142a",
+    "elapsed_ns": 21752753,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "716"
+      ],
+      [
+        "req-cost-time",
+        "4"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664265"
+      ],
+      [
+        "resp-start-time",
+        "1796782664269"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "3"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "7",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 4,
+        "llm_service_duration": 7,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"bad\":"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-missing-invalid-plugin-2",
+    "case": "missing-invalid",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 716,
+    "sha256": "c21ba358308ae98db57ac295aec6e028deb41e8fe79d265d0531a0af6bcc142a",
+    "elapsed_ns": 4954578,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "716"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664286"
+      ],
+      [
+        "resp-start-time",
+        "1796782664288"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "2",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 1,
+        "llm_service_duration": 2,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"bad\":"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-missing-valid-bypass-0",
+    "case": "missing-valid",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 720,
+    "sha256": "f55a55d30dd8ed5550ff37f7325e70089bf5fe1e7d38a5085afcc4ce41f1453e",
+    "elapsed_ns": 8478547,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "720"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664297"
+      ],
+      [
+        "resp-start-time",
+        "1796782664299"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "1",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-missing-valid-bypass-1",
+    "case": "missing-valid",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 720,
+    "sha256": "f55a55d30dd8ed5550ff37f7325e70089bf5fe1e7d38a5085afcc4ce41f1453e",
+    "elapsed_ns": 5020887,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "720"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664302"
+      ],
+      [
+        "resp-start-time",
+        "1796782664305"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "3",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-missing-valid-bypass-2",
+    "case": "missing-valid",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 720,
+    "sha256": "f55a55d30dd8ed5550ff37f7325e70089bf5fe1e7d38a5085afcc4ce41f1453e",
+    "elapsed_ns": 3811690,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "720"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664307"
+      ],
+      [
+        "resp-start-time",
+        "1796782664308"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "2",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-missing-valid-plugin-0",
+    "case": "missing-valid",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 720,
+    "sha256": "f55a55d30dd8ed5550ff37f7325e70089bf5fe1e7d38a5085afcc4ce41f1453e",
+    "elapsed_ns": 10713334,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "720"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664313"
+      ],
+      [
+        "resp-start-time",
+        "1796782664316"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "5",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 3,
+        "llm_service_duration": 4,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"ok\":true}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-missing-valid-plugin-1",
+    "case": "missing-valid",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 720,
+    "sha256": "f55a55d30dd8ed5550ff37f7325e70089bf5fe1e7d38a5085afcc4ce41f1453e",
+    "elapsed_ns": 9843246,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "720"
+      ],
+      [
+        "req-cost-time",
+        "3"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664322"
+      ],
+      [
+        "resp-start-time",
+        "1796782664326"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "5",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 3,
+        "llm_service_duration": 4,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"ok\":true}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-missing-valid-plugin-2",
+    "case": "missing-valid",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 720,
+    "sha256": "f55a55d30dd8ed5550ff37f7325e70089bf5fe1e7d38a5085afcc4ce41f1453e",
+    "elapsed_ns": 5531759,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "720"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664332"
+      ],
+      [
+        "resp-start-time",
+        "1796782664334"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "3",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 3,
+        "llm_service_duration": 4,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"ok\":true}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-nonobject-bypass-0",
+    "case": "nonobject",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 727,
+    "sha256": "d697cb72330428296271b95075acca57cfebbeb905f74b90fc209fd1463f7b08",
+    "elapsed_ns": 3873883,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "727"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664339"
+      ],
+      [
+        "resp-start-time",
+        "1796782664340"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "1",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-nonobject-bypass-1",
+    "case": "nonobject",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 727,
+    "sha256": "d697cb72330428296271b95075acca57cfebbeb905f74b90fc209fd1463f7b08",
+    "elapsed_ns": 4561875,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "727"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664343"
+      ],
+      [
+        "resp-start-time",
+        "1796782664345"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "2",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-nonobject-bypass-2",
+    "case": "nonobject",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 727,
+    "sha256": "d697cb72330428296271b95075acca57cfebbeb905f74b90fc209fd1463f7b08",
+    "elapsed_ns": 5136768,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "727"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664348"
+      ],
+      [
+        "resp-start-time",
+        "1796782664350"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "3",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-nonobject-plugin-0",
+    "case": "nonobject",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 727,
+    "sha256": "d697cb72330428296271b95075acca57cfebbeb905f74b90fc209fd1463f7b08",
+    "elapsed_ns": 7709590,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "727"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664354"
+      ],
+      [
+        "resp-start-time",
+        "1796782664356"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "4",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 2,
+        "llm_service_duration": 3,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"old\":1}[]"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-nonobject-plugin-1",
+    "case": "nonobject",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 727,
+    "sha256": "d697cb72330428296271b95075acca57cfebbeb905f74b90fc209fd1463f7b08",
+    "elapsed_ns": 7946531,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "727"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664362"
+      ],
+      [
+        "resp-start-time",
+        "1796782664365"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "5",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 3,
+        "llm_service_duration": 4,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"old\":1}[]"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-nonobject-plugin-2",
+    "case": "nonobject",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 727,
+    "sha256": "d697cb72330428296271b95075acca57cfebbeb905f74b90fc209fd1463f7b08",
+    "elapsed_ns": 19723645,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "727"
+      ],
+      [
+        "req-cost-time",
+        "13"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664369"
+      ],
+      [
+        "resp-start-time",
+        "1796782664382"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "11"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "15",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 13,
+        "llm_service_duration": 14,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"old\":1}[]"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-multiple-values-bypass-0",
+    "case": "multiple-values",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 729,
+    "sha256": "c078788afd663b5cda5e92416094732597ce3925cf89c7f3f6bc3c139c6b6dba",
+    "elapsed_ns": 6556647,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "729"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664392"
+      ],
+      [
+        "resp-start-time",
+        "1796782664394"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "2",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-multiple-values-bypass-1",
+    "case": "multiple-values",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 729,
+    "sha256": "c078788afd663b5cda5e92416094732597ce3925cf89c7f3f6bc3c139c6b6dba",
+    "elapsed_ns": 4625229,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "729"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664397"
+      ],
+      [
+        "resp-start-time",
+        "1796782664399"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "1",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-multiple-values-bypass-2",
+    "case": "multiple-values",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 729,
+    "sha256": "c078788afd663b5cda5e92416094732597ce3925cf89c7f3f6bc3c139c6b6dba",
+    "elapsed_ns": 5991692,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "729"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664402"
+      ],
+      [
+        "resp-start-time",
+        "1796782664404"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "2",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-multiple-values-plugin-0",
+    "case": "multiple-values",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 729,
+    "sha256": "c078788afd663b5cda5e92416094732597ce3925cf89c7f3f6bc3c139c6b6dba",
+    "elapsed_ns": 8618003,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "729"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664409"
+      ],
+      [
+        "resp-start-time",
+        "1796782664412"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "4",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 2,
+        "llm_service_duration": 3,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"old\":1}{}{}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-multiple-values-plugin-1",
+    "case": "multiple-values",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 729,
+    "sha256": "c078788afd663b5cda5e92416094732597ce3925cf89c7f3f6bc3c139c6b6dba",
+    "elapsed_ns": 8145820,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "729"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664418"
+      ],
+      [
+        "resp-start-time",
+        "1796782664421"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "4",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 2,
+        "llm_service_duration": 3,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"old\":1}{}{}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-multiple-values-plugin-2",
+    "case": "multiple-values",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 729,
+    "sha256": "c078788afd663b5cda5e92416094732597ce3925cf89c7f3f6bc3c139c6b6dba",
+    "elapsed_ns": 6701949,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "729"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664425"
+      ],
+      [
+        "resp-start-time",
+        "1796782664427"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "4",
+      "value": {
+        "api": "-",
+        "chat_id": "msg-verify",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 2,
+        "llm_service_duration": 4,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"old\":1}{}{}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-multi-fragmented-bypass-0",
+    "case": "multi-fragmented",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 1375,
+    "sha256": "6b7d5a8416a2db06e90ffae9e22b9aa799288f5ac3d3a09645f293be928b4640",
+    "elapsed_ns": 202532062,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "1375"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664434"
+      ],
+      [
+        "resp-start-time",
+        "1796782664436"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "199",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-multi-fragmented-bypass-1",
+    "case": "multi-fragmented",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 1375,
+    "sha256": "6b7d5a8416a2db06e90ffae9e22b9aa799288f5ac3d3a09645f293be928b4640",
+    "elapsed_ns": 219470610,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "1375"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664636"
+      ],
+      [
+        "resp-start-time",
+        "1796782664638"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "216",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-multi-fragmented-bypass-2",
+    "case": "multi-fragmented",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 1375,
+    "sha256": "6b7d5a8416a2db06e90ffae9e22b9aa799288f5ac3d3a09645f293be928b4640",
+    "elapsed_ns": 213076114,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:44 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "1375"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782664857"
+      ],
+      [
+        "resp-start-time",
+        "1796782664859"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "2"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "209",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-multi-fragmented-plugin-0",
+    "case": "multi-fragmented",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 1375,
+    "sha256": "6b7d5a8416a2db06e90ffae9e22b9aa799288f5ac3d3a09645f293be928b4640",
+    "elapsed_ns": 232749309,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:45 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "1375"
+      ],
+      [
+        "req-cost-time",
+        "11"
+      ],
+      [
+        "req-arrive-time",
+        "1796782665081"
+      ],
+      [
+        "resp-start-time",
+        "1796782665092"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "10"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "219",
+      "value": {
+        "api": "-",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 11,
+        "llm_service_duration": 218,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{}{\"city\":\"Beijing\"}"
+            }
+          },
+          {
+            "index": 3,
+            "id": "tool-3",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{}{\"city\":\"Beijing\"}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-multi-fragmented-plugin-1",
+    "case": "multi-fragmented",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 1375,
+    "sha256": "6b7d5a8416a2db06e90ffae9e22b9aa799288f5ac3d3a09645f293be928b4640",
+    "elapsed_ns": 206670987,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:45 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "1375"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782665302"
+      ],
+      [
+        "resp-start-time",
+        "1796782665303"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "0"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "205",
+      "value": {
+        "api": "-",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 2,
+        "llm_service_duration": 205,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{}{\"city\":\"Beijing\"}"
+            }
+          },
+          {
+            "index": 3,
+            "id": "tool-3",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{}{\"city\":\"Beijing\"}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-multi-fragmented-plugin-2",
+    "case": "multi-fragmented",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 1375,
+    "sha256": "6b7d5a8416a2db06e90ffae9e22b9aa799288f5ac3d3a09645f293be928b4640",
+    "elapsed_ns": 213806607,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:45 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "1375"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782665508"
+      ],
+      [
+        "resp-start-time",
+        "1796782665511"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "212",
+      "value": {
+        "api": "-",
+        "chat_round": 1,
+        "input_token": 12,
+        "input_token_details": {},
+        "llm_first_token_duration": 2,
+        "llm_service_duration": 211,
+        "model": "fixture",
+        "output_token": 8,
+        "output_token_details": {},
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-0",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{}{\"city\":\"Beijing\"}"
+            }
+          },
+          {
+            "index": 3,
+            "id": "tool-3",
+            "type": "tool_use",
+            "function": {
+              "name": "weather",
+              "arguments": "{}{\"city\":\"Beijing\"}"
+            }
+          }
+        ],
+        "total_token": 20
+      }
+    }
+  },
+  {
+    "id": "round-1-openai-standard-bypass-0",
+    "case": "openai-standard",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 329,
+    "sha256": "d3092364ba18a404d1be627278b9ae05571090cc6bebba8c3dadcd0862f1648d",
+    "elapsed_ns": 6246443,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:45 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "329"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782665726"
+      ],
+      [
+        "resp-start-time",
+        "1796782665728"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "1",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-openai-standard-bypass-1",
+    "case": "openai-standard",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 329,
+    "sha256": "d3092364ba18a404d1be627278b9ae05571090cc6bebba8c3dadcd0862f1648d",
+    "elapsed_ns": 4469767,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:45 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "329"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782665730"
+      ],
+      [
+        "resp-start-time",
+        "1796782665732"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "1",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-openai-standard-bypass-2",
+    "case": "openai-standard",
+    "route": "bypass",
+    "status": 200,
+    "bytes": 329,
+    "sha256": "d3092364ba18a404d1be627278b9ae05571090cc6bebba8c3dadcd0862f1648d",
+    "elapsed_ns": 3345260,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:45 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "329"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782665735"
+      ],
+      [
+        "resp-start-time",
+        "1796782665736"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "0"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "1",
+      "value": null
+    }
+  },
+  {
+    "id": "round-1-openai-standard-plugin-0",
+    "case": "openai-standard",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 329,
+    "sha256": "d3092364ba18a404d1be627278b9ae05571090cc6bebba8c3dadcd0862f1648d",
+    "elapsed_ns": 7747432,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:45 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "329"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782665740"
+      ],
+      [
+        "resp-start-time",
+        "1796782665742"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "3",
+      "value": {
+        "api": "-",
+        "chat_id": "chat-verify",
+        "chat_round": 1,
+        "llm_first_token_duration": 3,
+        "llm_service_duration": 3,
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-1",
+            "type": "function",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"city\":\"Beijing\"}"
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "round-1-openai-standard-plugin-1",
+    "case": "openai-standard",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 329,
+    "sha256": "d3092364ba18a404d1be627278b9ae05571090cc6bebba8c3dadcd0862f1648d",
+    "elapsed_ns": 4526263,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:45 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "329"
+      ],
+      [
+        "req-cost-time",
+        "1"
+      ],
+      [
+        "req-arrive-time",
+        "1796782665747"
+      ],
+      [
+        "resp-start-time",
+        "1796782665748"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "2",
+      "value": {
+        "api": "-",
+        "chat_id": "chat-verify",
+        "chat_round": 1,
+        "llm_first_token_duration": 1,
+        "llm_service_duration": 2,
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-1",
+            "type": "function",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"city\":\"Beijing\"}"
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "round-1-openai-standard-plugin-2",
+    "case": "openai-standard",
+    "route": "plugin",
+    "status": 200,
+    "bytes": 329,
+    "sha256": "d3092364ba18a404d1be627278b9ae05571090cc6bebba8c3dadcd0862f1648d",
+    "elapsed_ns": 4980998,
+    "headers": [
+      [
+        "server",
+        "envoy"
+      ],
+      [
+        "date",
+        "Wed, 09 Dec 2026 02:17:45 GMT"
+      ],
+      [
+        "content-type",
+        "text/event-stream"
+      ],
+      [
+        "content-length",
+        "329"
+      ],
+      [
+        "req-cost-time",
+        "2"
+      ],
+      [
+        "req-arrive-time",
+        "1796782665751"
+      ],
+      [
+        "resp-start-time",
+        "1796782665753"
+      ],
+      [
+        "x-envoy-upstream-service-time",
+        "1"
+      ]
+    ],
+    "log": {
+      "status": 200,
+      "duration": "3",
+      "value": {
+        "api": "-",
+        "chat_id": "chat-verify",
+        "chat_round": 1,
+        "llm_first_token_duration": 3,
+        "llm_service_duration": 3,
+        "response_type": "stream",
+        "tool_calls": [
+          {
+            "id": "tool-1",
+            "type": "function",
+            "function": {
+              "name": "weather",
+              "arguments": "{\"city\":\"Beijing\"}"
+            }
+          }
+        ]
+      }
+    }
+  }
+]

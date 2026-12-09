@@ -1,0 +1,194 @@
+diff --git a/plugins/wasm-go/extensions/ai-statistics/README.md b/plugins/wasm-go/extensions/ai-statistics/README.md
+index 5548266ae..76159131f 100644
+--- a/plugins/wasm-go/extensions/ai-statistics/README.md
++++ b/plugins/wasm-go/extensions/ai-statistics/README.md
+@@ -628,3 +628,5 @@ attributes:
+     value: x-mse-consumer
+     apply_to_log: true
+ ```
++
++Claude 流式工具参数按内容块 index 组装。完整且有效的 input_json_delta 对象优先，无有效分片时使用初始 input。分片不完整或不是对象时回退初始对象，初始对象缺失则省略 arguments。这项异常流取舍下，初始 input 为 {} 时，单看 arguments 无法区分无参数工具与分片不完整。
+diff --git a/plugins/wasm-go/extensions/ai-statistics/README_EN.md b/plugins/wasm-go/extensions/ai-statistics/README_EN.md
+index bd81dc0f1..f5979ff53 100644
+--- a/plugins/wasm-go/extensions/ai-statistics/README_EN.md
++++ b/plugins/wasm-go/extensions/ai-statistics/README_EN.md
+@@ -394,3 +394,5 @@ attributes:
+     value: x-mse-consumer
+     apply_to_log: true
+ ```
++
++Claude streaming tool arguments are assembled per content-block index. A complete valid input_json_delta object takes precedence. Otherwise, the initial input object is used, or arguments are omitted when no initial object exists. With an initial {}, the logged arguments alone cannot distinguish a no-argument tool from incomplete fragments.
+diff --git a/plugins/wasm-go/extensions/ai-statistics/claude_input_test.go b/plugins/wasm-go/extensions/ai-statistics/claude_input_test.go
+new file mode 100644
+index 000000000..69a201200
+--- /dev/null
++++ b/plugins/wasm-go/extensions/ai-statistics/claude_input_test.go
+@@ -0,0 +1,86 @@
++// Copyright (c) 2022 Alibaba Group Holding Ltd.
++//
++// Licensed under the Apache License, Version 2.0 (the "License");
++// you may not use this file except in compliance with the License.
++// You may obtain a copy of the License at
++//
++//      http://www.apache.org/licenses/LICENSE-2.0
++//
++// Unless required by applicable law or agreed to in writing, software
++// distributed under the License is distributed on an "AS IS" BASIS,
++// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++// See the License for the specific language governing permissions and
++// limitations under the License.
++
++package main
++
++import (
++	"encoding/json"
++	"fmt"
++	"github.com/higress-group/proxy-wasm-go-sdk/proxywasm/types"
++	"github.com/higress-group/wasm-go/pkg/test"
++	"github.com/higress-group/wasm-go/pkg/wrapper"
++	"github.com/stretchr/testify/require"
++	"github.com/tidwall/gjson"
++	"testing"
++)
++
++func TestClaudeStreamingToolArgumentsThroughPluginConfig(t *testing.T) {
++	cases := []struct {
++		name, input string
++		deltas      []string
++		want        string
++	}{
++		{"empty-with-delta", `{}`, []string{`{"city":`, `"Beijing"}`}, `{"city":"Beijing"}`},
++		{"nonempty-no-delta", `{"old":1}`, nil, `{"old":1}`},
++		{"nonempty-valid-delta", `{"old":1}`, []string{"", `{"new":2}`}, `{"new":2}`},
++		{"nonempty-invalid-delta", `{"old":1}`, []string{`{"new":`}, `{"old":1}`},
++		{"nonobject-delta", `{"old":1}`, []string{`[]`}, `{"old":1}`},
++		{"no-arguments", `{}`, nil, `{}`},
++		{"empty-invalid-delta", `{}`, []string{`{"new":`}, `{}`},
++		{"missing-invalid-delta", "", []string{`{"new":`}, ""},
++	}
++	test.RunTest(t, func(t *testing.T) {
++		for _, tc := range cases {
++			t.Run(tc.name, func(t *testing.T) {
++				config := json.RawMessage(`{"attributes":[{"key":"tool_calls","apply_to_log":true}]}`)
++				host, status := test.NewTestHost(config)
++				defer host.Reset()
++				require.Equal(t, types.OnPluginStartStatusOK, status)
++				host.CallOnHttpRequestHeaders([][2]string{{":method", "POST"}, {":path", "/v1/messages"}, {":authority", "example.com"}, {"content-type", "application/json"}})
++				host.CallOnHttpRequestBody([]byte(`{"model":"fixture","messages":[{"role":"user","content":"weather"}],"stream":true}`))
++				host.CallOnHttpResponseHeaders([][2]string{{":status", "200"}, {"content-type", "text/event-stream"}})
++				events := []string{`{"type":"message_start","message":{"id":"msg-1","model":"fixture","usage":{"input_tokens":12,"output_tokens":0}}}`}
++				for _, idx := range []int{0, 3} {
++					input := ""
++					if tc.input != "" {
++						input = `,"input":` + tc.input
++					}
++					events = append(events, fmt.Sprintf(`{"type":"content_block_start","index":%d,"content_block":{"type":"tool_use","id":"tool-%d","name":"weather"%s}}`, idx, idx, input))
++					for _, part := range tc.deltas {
++						blob, _ := json.Marshal(map[string]any{"type": "content_block_delta", "index": idx, "delta": map[string]any{"type": "input_json_delta", "partial_json": part}})
++						events = append(events, string(blob))
++					}
++					events = append(events, fmt.Sprintf(`{"type":"content_block_stop","index":%d}`, idx))
++				}
++				events = append(events, `{"type":"message_delta","delta":{"stop_reason":"tool_use"},"usage":{"output_tokens":8}}`, `{"type":"message_stop"}`)
++				for i, event := range events {
++					wire := []byte("data: " + event + "\n\n")
++					middle := len(wire) / 2
++					host.CallOnHttpStreamingResponseBody(wire[:middle], false)
++					host.CallOnHttpStreamingResponseBody(wire[middle:], i == len(events)-1)
++				}
++				raw, err := host.GetProperty([]string{wrapper.AILogKey})
++				require.NoError(t, err)
++				calls := gjson.Get(wrapper.UnmarshalStr(`"`+string(raw)+`"`), "tool_calls").Array()
++				require.Len(t, calls, 2, string(raw))
++				for i, idx := range []int{0, 3} {
++					require.Equal(t, int64(idx), calls[i].Get("index").Int())
++					require.Equal(t, fmt.Sprintf("tool-%d", idx), calls[i].Get("id").String())
++					require.Equal(t, tc.want, calls[i].Get("function.arguments").String())
++				}
++				host.CompleteHttp()
++			})
++		}
++	})
++}
+diff --git a/plugins/wasm-go/extensions/ai-statistics/main.go b/plugins/wasm-go/extensions/ai-statistics/main.go
+index 76b511517..45666403b 100644
+--- a/plugins/wasm-go/extensions/ai-statistics/main.go
++++ b/plugins/wasm-go/extensions/ai-statistics/main.go
+@@ -289,6 +289,7 @@ type StreamingToolCallsBuffer struct {
+ 	ToolCalls       map[int]*ToolCall // keyed by index (OpenAI format)
+ 	InToolBlock     map[int]bool      // tracks which indices are in tool_use blocks (Claude format)
+ 	ArgumentsBuffer map[int]string    // buffers partial JSON arguments (Claude format)
++	InitialInput    map[int]string    // serialized initial input, kept separate from deltas
+ }
+ 
+ // extractStreamingToolCalls extracts and assembles tool calls from streaming response chunks (OpenAI format)
+@@ -349,6 +350,10 @@ func extractClaudeStreamingToolCalls(data []byte, buffer *StreamingToolCallsBuff
+ 		}
+ 	}
+ 
++	if buffer.InitialInput == nil {
++		buffer.InitialInput = make(map[int]string)
++	}
++
+ 	chunks := bytes.Split(bytes.TrimSpace(wrapper.UnifySSEChunk(data)), []byte("\n\n"))
+ 	for _, chunk := range chunks {
+ 		// Get event type
+@@ -379,12 +384,13 @@ func extractClaudeStreamingToolCalls(data []byte, buffer *StreamingToolCallsBuff
+ 				buffer.ToolCalls[index] = tc
+ 				buffer.InToolBlock[index] = true
+ 				buffer.ArgumentsBuffer[index] = ""
++				delete(buffer.InitialInput, index)
+ 
+ 				// Try to extract initial input if present
+ 				if input := gjson.GetBytes(chunk, ClaudeContentBlockInput); input.Exists() {
+ 					if inputMap, ok := input.Value().(map[string]interface{}); ok {
+ 						if jsonBytes, err := json.Marshal(inputMap); err == nil {
+-							buffer.ArgumentsBuffer[index] = string(jsonBytes)
++							buffer.InitialInput[index] = string(jsonBytes)
+ 						}
+ 					}
+ 				}
+@@ -393,10 +399,10 @@ func extractClaudeStreamingToolCalls(data []byte, buffer *StreamingToolCallsBuff
+ 		case "content_block_delta":
+ 			// Check if we're in a tool block
+ 			index := int(gjson.GetBytes(chunk, ClaudeIndex).Int())
+-			if buffer.InToolBlock[index] {
++			if buffer.InToolBlock[index] && gjson.GetBytes(chunk, "delta.type").String() == "input_json_delta" {
+ 				// Accumulate partial JSON arguments
+ 				partialJSON := gjson.GetBytes(chunk, ClaudeDeltaPartialJSON)
+-				if partialJSON.Exists() {
++				if partialJSON.Type == gjson.String && partialJSON.String() != "" {
+ 					buffer.ArgumentsBuffer[index] += partialJSON.String()
+ 				}
+ 			}
+@@ -409,8 +415,14 @@ func extractClaudeStreamingToolCalls(data []byte, buffer *StreamingToolCallsBuff
+ 
+ 				// Parse accumulated arguments and set them
+ 				if tc, exists := buffer.ToolCalls[index]; exists {
+-					tc.Function.Arguments = buffer.ArgumentsBuffer[index]
++					tc.Function.Arguments = buffer.InitialInput[index]
++					fragment := buffer.ArgumentsBuffer[index]
++					if gjson.Valid(fragment) && gjson.Parse(fragment).IsObject() {
++						tc.Function.Arguments = fragment
++					}
+ 				}
++				delete(buffer.ArgumentsBuffer, index)
++				delete(buffer.InitialInput, index)
+ 			}
+ 		}
+ 	}
+@@ -1528,10 +1540,10 @@ func setSpanAttribute(key string, value interface{}) {
+ 
+ // isErrorResponse checks whether the LLM response indicates an error.
+ // Detects errors by:
+-// 1. Response body contains non-null "error" field at root level (OpenAI/Anthropic format).
+-//    Handles both raw JSON and SSE "data: " prefixed chunks, including multi-event
+-//    streaming buffers.
+-// 2. HTTP status code >= 400 as fallback when body is empty.
++//  1. Response body contains non-null "error" field at root level (OpenAI/Anthropic format).
++//     Handles both raw JSON and SSE "data: " prefixed chunks, including multi-event
++//     streaming buffers.
++//  2. HTTP status code >= 400 as fallback when body is empty.
+ //
+ // Note: some providers (e.g. Anthropic streaming responses) emit {"error":""}
+ // even on success; an empty-string error is treated as not-an-error to avoid

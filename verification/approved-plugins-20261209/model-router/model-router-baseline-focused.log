@@ -1,0 +1,552 @@
+=== RUN   TestAutoRoutingProviderThroughPluginConfig
+[WASM_PATH] Using environment variable WASM_FILE_PATH: /Users/yuanzhihao/Documents/ChatGPT/PR/work/approved-plugin-designs-20261208/dec9-results/model-router-baseline.wasm
+=== RUN   TestAutoRoutingProviderThroughPluginConfig/go
+    test.go:158: go mode test start
+=== RUN   TestAutoRoutingProviderThroughPluginConfig/go/rule
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [nil] loaded auto routing rule: pattern=code, model=acme/coder
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_info_log: [model-router] [nil] [nil] plugin start successfully
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] auto routing rule matched: pattern=code, model=acme/coder
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_info_log: [model-router] [nil] [test-request-id-default] auto routing: user message matched, routing to model: acme/coder
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] auto routing: updated body model field to: acme/coder
+    auto_provider_test.go:59: 
+        	Error Trace:	/Users/yuanzhihao/Documents/ChatGPT/PR/work/approved-plugin-designs-20261208/dec9-baseline/model-router/plugins/wasm-go/extensions/model-router/auto_provider_test.go:59
+        	Error:      	Not equal: 
+        	            	expected: "coder"
+        	            	actual  : "acme/coder"
+        	            	
+        	            	Diff:
+        	            	--- Expected
+        	            	+++ Actual
+        	            	@@ -1 +1 @@
+        	            	-coder
+        	            	+acme/coder
+        	Test:       	TestAutoRoutingProviderThroughPluginConfig/go/rule
+=== RUN   TestAutoRoutingProviderThroughPluginConfig/go/keep
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [nil] loaded auto routing rule: pattern=code, model=acme/coder
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_info_log: [model-router] [nil] [nil] plugin start successfully
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] auto routing rule matched: pattern=code, model=acme/coder
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_info_log: [model-router] [nil] [test-request-id-default] auto routing: user message matched, routing to model: acme/coder
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] auto routing: updated body model field to: acme/coder
+    auto_provider_test.go:70: 
+        	Error Trace:	/Users/yuanzhihao/Documents/ChatGPT/PR/work/approved-plugin-designs-20261208/dec9-baseline/model-router/plugins/wasm-go/extensions/model-router/auto_provider_test.go:70
+        	Error:      	Not equal: 
+        	            	expected: "acme"
+        	            	actual  : "original-provider"
+        	            	
+        	            	Diff:
+        	            	--- Expected
+        	            	+++ Actual
+        	            	@@ -1 +1 @@
+        	            	-acme
+        	            	+original-provider
+        	Test:       	TestAutoRoutingProviderThroughPluginConfig/go/keep
+=== RUN   TestAutoRoutingProviderThroughPluginConfig/go/default
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_info_log: [model-router] [nil] [nil] plugin start successfully
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_info_log: [model-router] [nil] [test-request-id-default] auto routing: no rule matched, using default model: acme/basic
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] auto routing: updated body model field to: acme/basic
+    auto_provider_test.go:59: 
+        	Error Trace:	/Users/yuanzhihao/Documents/ChatGPT/PR/work/approved-plugin-designs-20261208/dec9-baseline/model-router/plugins/wasm-go/extensions/model-router/auto_provider_test.go:59
+        	Error:      	Not equal: 
+        	            	expected: "basic"
+        	            	actual  : "acme/basic"
+        	            	
+        	            	Diff:
+        	            	--- Expected
+        	            	+++ Actual
+        	            	@@ -1 +1 @@
+        	            	-basic
+        	            	+acme/basic
+        	Test:       	TestAutoRoutingProviderThroughPluginConfig/go/default
+=== RUN   TestAutoRoutingProviderThroughPluginConfig/go/none
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_info_log: [model-router] [nil] [nil] plugin start successfully
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_warn_log: [model-router] [nil] [test-request-id-default] auto routing: no rule matched and no default model configured
+=== RUN   TestAutoRoutingProviderThroughPluginConfig/go/no-provider
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [nil] loaded auto routing rule: pattern=code, model=acme/coder
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_info_log: [model-router] [nil] [nil] plugin start successfully
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] auto routing rule matched: pattern=code, model=acme/coder
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_info_log: [model-router] [nil] [test-request-id-default] auto routing: user message matched, routing to model: acme/coder
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] auto routing: updated body model field to: acme/coder
+=== RUN   TestAutoRoutingProviderThroughPluginConfig/go/plain
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [nil] loaded auto routing rule: pattern=code, model=coder
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_info_log: [model-router] [nil] [nil] plugin start successfully
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] auto routing rule matched: pattern=code, model=coder
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_info_log: [model-router] [nil] [test-request-id-default] auto routing: user message matched, routing to model: coder
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] auto routing: updated body model field to: coder
+=== RUN   TestAutoRoutingProviderThroughPluginConfig/go/slashes
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [nil] loaded auto routing rule: pattern=code, model=acme/team/coder
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_info_log: [model-router] [nil] [nil] plugin start successfully
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] auto routing rule matched: pattern=code, model=acme/team/coder
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_info_log: [model-router] [nil] [test-request-id-default] auto routing: user message matched, routing to model: acme/team/coder
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] auto routing: updated body model field to: acme/team/coder
+    auto_provider_test.go:59: 
+        	Error Trace:	/Users/yuanzhihao/Documents/ChatGPT/PR/work/approved-plugin-designs-20261208/dec9-baseline/model-router/plugins/wasm-go/extensions/model-router/auto_provider_test.go:59
+        	Error:      	Not equal: 
+        	            	expected: "team/coder"
+        	            	actual  : "acme/team/coder"
+        	            	
+        	            	Diff:
+        	            	--- Expected
+        	            	+++ Actual
+        	            	@@ -1 +1 @@
+        	            	-team/coder
+        	            	+acme/team/coder
+        	Test:       	TestAutoRoutingProviderThroughPluginConfig/go/slashes
+=== RUN   TestAutoRoutingProviderThroughPluginConfig/go/same-header
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [nil] loaded auto routing rule: pattern=code, model=acme/coder
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_info_log: [model-router] [nil] [nil] plugin start successfully
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] auto routing rule matched: pattern=code, model=acme/coder
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_info_log: [model-router] [nil] [test-request-id-default] auto routing: user message matched, routing to model: acme/coder
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] auto routing: updated body model field to: acme/coder
+    auto_provider_test.go:59: 
+        	Error Trace:	/Users/yuanzhihao/Documents/ChatGPT/PR/work/approved-plugin-designs-20261208/dec9-baseline/model-router/plugins/wasm-go/extensions/model-router/auto_provider_test.go:59
+        	Error:      	Not equal: 
+        	            	expected: "coder"
+        	            	actual  : "acme/coder"
+        	            	
+        	            	Diff:
+        	            	--- Expected
+        	            	+++ Actual
+        	            	@@ -1 +1 @@
+        	            	-coder
+        	            	+acme/coder
+        	Test:       	TestAutoRoutingProviderThroughPluginConfig/go/same-header
+=== RUN   TestAutoRoutingProviderThroughPluginConfig/go/explicit
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [nil] loaded auto routing rule: pattern=code, model=acme/coder
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_info_log: [model-router] [nil] [nil] plugin start successfully
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] model route to provider: acme, model: coder
+=== RUN   TestAutoRoutingProviderThroughPluginConfig/go/disabled
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [nil] loaded auto routing rule: pattern=code, model=acme/coder
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_info_log: [model-router] [nil] [nil] plugin start successfully
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:16:39 [foreign call] funcname: get_log_level
+2026/12/09 10:16:39 [foreign call] param: 
+2026/12/09 10:16:39 proxy_debug_log: [model-router] [nil] [test-request-id-default] model route to provider: higress, model: auto
+=== NAME  TestAutoRoutingProviderThroughPluginConfig/go
+    test.go:162: go mode test end
+=== RUN   TestAutoRoutingProviderThroughPluginConfig/wasm
+    test.go:166: wasm mode test start
+=== RUN   TestAutoRoutingProviderThroughPluginConfig/wasm/rule
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [nil] loaded auto routing rule: pattern=code, model=acme/coder
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_info_log: [model-router] [nil] [nil] plugin start successfully
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] auto routing rule matched: pattern=code, model=acme/coder
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_info_log: [model-router] [nil] [test-request-id-default] auto routing: user message matched, routing to model: acme/coder
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] auto routing: updated body model field to: acme/coder
+    auto_provider_test.go:59: 
+        	Error Trace:	/Users/yuanzhihao/Documents/ChatGPT/PR/work/approved-plugin-designs-20261208/dec9-baseline/model-router/plugins/wasm-go/extensions/model-router/auto_provider_test.go:59
+        	Error:      	Not equal: 
+        	            	expected: "coder"
+        	            	actual  : "acme/coder"
+        	            	
+        	            	Diff:
+        	            	--- Expected
+        	            	+++ Actual
+        	            	@@ -1 +1 @@
+        	            	-coder
+        	            	+acme/coder
+        	Test:       	TestAutoRoutingProviderThroughPluginConfig/wasm/rule
+=== RUN   TestAutoRoutingProviderThroughPluginConfig/wasm/keep
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [nil] loaded auto routing rule: pattern=code, model=acme/coder
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_info_log: [model-router] [nil] [nil] plugin start successfully
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] auto routing rule matched: pattern=code, model=acme/coder
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_info_log: [model-router] [nil] [test-request-id-default] auto routing: user message matched, routing to model: acme/coder
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] auto routing: updated body model field to: acme/coder
+    auto_provider_test.go:70: 
+        	Error Trace:	/Users/yuanzhihao/Documents/ChatGPT/PR/work/approved-plugin-designs-20261208/dec9-baseline/model-router/plugins/wasm-go/extensions/model-router/auto_provider_test.go:70
+        	Error:      	Not equal: 
+        	            	expected: "acme"
+        	            	actual  : "original-provider"
+        	            	
+        	            	Diff:
+        	            	--- Expected
+        	            	+++ Actual
+        	            	@@ -1 +1 @@
+        	            	-acme
+        	            	+original-provider
+        	Test:       	TestAutoRoutingProviderThroughPluginConfig/wasm/keep
+=== RUN   TestAutoRoutingProviderThroughPluginConfig/wasm/default
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_info_log: [model-router] [nil] [nil] plugin start successfully
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_info_log: [model-router] [nil] [test-request-id-default] auto routing: no rule matched, using default model: acme/basic
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] auto routing: updated body model field to: acme/basic
+    auto_provider_test.go:59: 
+        	Error Trace:	/Users/yuanzhihao/Documents/ChatGPT/PR/work/approved-plugin-designs-20261208/dec9-baseline/model-router/plugins/wasm-go/extensions/model-router/auto_provider_test.go:59
+        	Error:      	Not equal: 
+        	            	expected: "basic"
+        	            	actual  : "acme/basic"
+        	            	
+        	            	Diff:
+        	            	--- Expected
+        	            	+++ Actual
+        	            	@@ -1 +1 @@
+        	            	-basic
+        	            	+acme/basic
+        	Test:       	TestAutoRoutingProviderThroughPluginConfig/wasm/default
+=== RUN   TestAutoRoutingProviderThroughPluginConfig/wasm/none
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_info_log: [model-router] [nil] [nil] plugin start successfully
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_warn_log: [model-router] [nil] [test-request-id-default] auto routing: no rule matched and no default model configured
+=== RUN   TestAutoRoutingProviderThroughPluginConfig/wasm/no-provider
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [nil] loaded auto routing rule: pattern=code, model=acme/coder
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_info_log: [model-router] [nil] [nil] plugin start successfully
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] auto routing rule matched: pattern=code, model=acme/coder
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_info_log: [model-router] [nil] [test-request-id-default] auto routing: user message matched, routing to model: acme/coder
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] auto routing: updated body model field to: acme/coder
+=== RUN   TestAutoRoutingProviderThroughPluginConfig/wasm/plain
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [nil] loaded auto routing rule: pattern=code, model=coder
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_info_log: [model-router] [nil] [nil] plugin start successfully
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] auto routing rule matched: pattern=code, model=coder
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_info_log: [model-router] [nil] [test-request-id-default] auto routing: user message matched, routing to model: coder
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] auto routing: updated body model field to: coder
+=== RUN   TestAutoRoutingProviderThroughPluginConfig/wasm/slashes
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [nil] loaded auto routing rule: pattern=code, model=acme/team/coder
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_info_log: [model-router] [nil] [nil] plugin start successfully
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] auto routing rule matched: pattern=code, model=acme/team/coder
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_info_log: [model-router] [nil] [test-request-id-default] auto routing: user message matched, routing to model: acme/team/coder
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] auto routing: updated body model field to: acme/team/coder
+    auto_provider_test.go:59: 
+        	Error Trace:	/Users/yuanzhihao/Documents/ChatGPT/PR/work/approved-plugin-designs-20261208/dec9-baseline/model-router/plugins/wasm-go/extensions/model-router/auto_provider_test.go:59
+        	Error:      	Not equal: 
+        	            	expected: "team/coder"
+        	            	actual  : "acme/team/coder"
+        	            	
+        	            	Diff:
+        	            	--- Expected
+        	            	+++ Actual
+        	            	@@ -1 +1 @@
+        	            	-team/coder
+        	            	+acme/team/coder
+        	Test:       	TestAutoRoutingProviderThroughPluginConfig/wasm/slashes
+=== RUN   TestAutoRoutingProviderThroughPluginConfig/wasm/same-header
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [nil] loaded auto routing rule: pattern=code, model=acme/coder
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_info_log: [model-router] [nil] [nil] plugin start successfully
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] auto routing rule matched: pattern=code, model=acme/coder
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_info_log: [model-router] [nil] [test-request-id-default] auto routing: user message matched, routing to model: acme/coder
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] auto routing: updated body model field to: acme/coder
+    auto_provider_test.go:59: 
+        	Error Trace:	/Users/yuanzhihao/Documents/ChatGPT/PR/work/approved-plugin-designs-20261208/dec9-baseline/model-router/plugins/wasm-go/extensions/model-router/auto_provider_test.go:59
+        	Error:      	Not equal: 
+        	            	expected: "coder"
+        	            	actual  : "acme/coder"
+        	            	
+        	            	Diff:
+        	            	--- Expected
+        	            	+++ Actual
+        	            	@@ -1 +1 @@
+        	            	-coder
+        	            	+acme/coder
+        	Test:       	TestAutoRoutingProviderThroughPluginConfig/wasm/same-header
+=== RUN   TestAutoRoutingProviderThroughPluginConfig/wasm/explicit
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [nil] loaded auto routing rule: pattern=code, model=acme/coder
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_info_log: [model-router] [nil] [nil] plugin start successfully
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] model route to provider: acme, model: coder
+=== RUN   TestAutoRoutingProviderThroughPluginConfig/wasm/disabled
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [nil] loaded auto routing rule: pattern=code, model=acme/coder
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_info_log: [model-router] [nil] [nil] plugin start successfully
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] Failed to get VM memory: error status returned by host: not found
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] SetRequestBodyBufferLimit: 104857600
+2026/12/09 10:16:49 [foreign call] funcname: get_log_level
+2026/12/09 10:16:49 [foreign call] param: 
+2026/12/09 10:16:49 proxy_debug_log: [model-router] [nil] [test-request-id-default] model route to provider: higress, model: auto
+=== NAME  TestAutoRoutingProviderThroughPluginConfig/wasm
+    test.go:177: wasm mode test end
+--- FAIL: TestAutoRoutingProviderThroughPluginConfig (10.15s)
+    --- FAIL: TestAutoRoutingProviderThroughPluginConfig/go (0.00s)
+        --- FAIL: TestAutoRoutingProviderThroughPluginConfig/go/rule (0.00s)
+        --- FAIL: TestAutoRoutingProviderThroughPluginConfig/go/keep (0.00s)
+        --- FAIL: TestAutoRoutingProviderThroughPluginConfig/go/default (0.00s)
+        --- PASS: TestAutoRoutingProviderThroughPluginConfig/go/none (0.00s)
+        --- PASS: TestAutoRoutingProviderThroughPluginConfig/go/no-provider (0.00s)
+        --- PASS: TestAutoRoutingProviderThroughPluginConfig/go/plain (0.00s)
+        --- FAIL: TestAutoRoutingProviderThroughPluginConfig/go/slashes (0.00s)
+        --- FAIL: TestAutoRoutingProviderThroughPluginConfig/go/same-header (0.00s)
+        --- PASS: TestAutoRoutingProviderThroughPluginConfig/go/explicit (0.00s)
+        --- PASS: TestAutoRoutingProviderThroughPluginConfig/go/disabled (0.00s)
+    --- FAIL: TestAutoRoutingProviderThroughPluginConfig/wasm (10.15s)
+        --- FAIL: TestAutoRoutingProviderThroughPluginConfig/wasm/rule (0.00s)
+        --- FAIL: TestAutoRoutingProviderThroughPluginConfig/wasm/keep (0.00s)
+        --- FAIL: TestAutoRoutingProviderThroughPluginConfig/wasm/default (0.00s)
+        --- PASS: TestAutoRoutingProviderThroughPluginConfig/wasm/none (0.00s)
+        --- PASS: TestAutoRoutingProviderThroughPluginConfig/wasm/no-provider (0.00s)
+        --- PASS: TestAutoRoutingProviderThroughPluginConfig/wasm/plain (0.00s)
+        --- FAIL: TestAutoRoutingProviderThroughPluginConfig/wasm/slashes (0.00s)
+        --- FAIL: TestAutoRoutingProviderThroughPluginConfig/wasm/same-header (0.00s)
+        --- PASS: TestAutoRoutingProviderThroughPluginConfig/wasm/explicit (0.00s)
+        --- PASS: TestAutoRoutingProviderThroughPluginConfig/wasm/disabled (0.00s)
+FAIL
+FAIL	model-router	10.377s
+FAIL
