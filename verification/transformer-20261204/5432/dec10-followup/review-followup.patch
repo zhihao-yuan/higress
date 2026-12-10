@@ -1,0 +1,277 @@
+diff --git a/plugins/wasm-go/extensions/transformer/README.md b/plugins/wasm-go/extensions/transformer/README.md
+index d32158a5b..317efbb87 100644
+--- a/plugins/wasm-go/extensions/transformer/README.md
++++ b/plugins/wasm-go/extensions/transformer/README.md
+@@ -69,7 +69,7 @@ description: 请求响应转换插件配置参考
+ | 操作类型      | key 字段含义 | value 字段含义     | 描述                                                                                                                                                                                                                                                                                    |
+ | :----: | :----: | :----: |---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+ | 删除 remove   | 目标 key     |无需设置| 若存在指定的 `key`，则删除；否则无操作                                                                                                                                                                                                                                                                |
+-| 重命名 rename | 目标 oldKey |新的 key 名称 newKey| 若存在指定的 `oldKey:value`，则将其键名重命名为 `newKey`，得到 `newKey:value`；否则无操作                                                                                                                                                                                                                      |
++| 重命名 rename | 目标 oldKey |新的 key 名称 newKey| 源键存在且源、目标不同时，将源值移到目标键并移除源键。头名不区分大小写，query 和 body 的键按配置字符串比较。同名或源键缺失时无操作。目标已存在时，headers、querys 和表单 body 将源值追加到目标已有值之后，JSON body 用源值覆盖目标。 |
+ | 更新 replace  | 目标 key |新的 value 值 newValue| 若存在指定的 `key:value`，则将其 value 更新为 `newValue`，得到 `key:newValue`；否则等效于 add 操作                                                                                                                                                                                                            |
+ | 添加 add      | 添加的 key | 添加的 value | 若不存在指定的 `key:value`，则添加；否则无操作                                                                                                                                                                                                                                                         |
+ | 追加 append   | 目标 key |追加的 value值 appendValue| 若存在指定的 `key:value`，则追加 appendValue 得到 `key:[value..., appendValue]`；否则相当于执行 add 操作，得到 `key:appendValue`                                                                                                                                                                               |
+@@ -79,6 +79,8 @@ description: 请求响应转换插件配置参考
+ 
+ 
+ 
++兼容性说明：旧版同名 `rename` 会删除源字段。这类规则现在保留原值。如果配置需要删除字段，请使用 `remove`。
++
+ JSON body 的 `RETAIN_UNIQUE` 按类型和值比较，数字 `1` 和字符串 `"1"` 各保留，`null` 和空字符串也各保留。数字按精确数值比较（如 `1`、`1.0` 等价，`-0`、`0` 等价）。对象比较忽略键序，数组比较保留元素顺序。任意层级含重复成员名的值按原片段比较。
+ 
+ JSON body 的 `RETAIN_UNIQUE` 保留每个值首次出现的原始片段，`RETAIN_FIRST` 和 `RETAIN_LAST` 也按原始片段写回选中值。例如选中 `1.0` 时输出 `1.0`，对象保留原来的键序，大整数保留精确数值。三个策略选中单个 `null` 时输出 JSON `null`。
+diff --git a/plugins/wasm-go/extensions/transformer/README_EN.md b/plugins/wasm-go/extensions/transformer/README_EN.md
+index 48a6fccc0..2ba09b197 100644
+--- a/plugins/wasm-go/extensions/transformer/README_EN.md
++++ b/plugins/wasm-go/extensions/transformer/README_EN.md
+@@ -61,13 +61,15 @@ Note:
+ | Operation Type | Key Field Meaning | Value Field Meaning | Description |
+ | :----: | :----: | :----: | ------------------------------------------------------------ |
+ | Remove remove | Target key | Not required | If the specified `key` exists, delete it; otherwise, no operation |
+-| Rename rename | Target oldKey | New key name newKey | If the specified `oldKey:value` exists, rename its key to `newKey`, resulting in `newKey:value`; otherwise, no operation |
++| Rename rename | Target oldKey | New key name newKey | If the source exists and the keys differ, move the source value to the destination and remove the source. Header names are case-insensitive. Query and body keys are compared as configured. A same-key rename or a missing source is a no-op. If the destination exists, headers, query parameters, and form bodies append the source values. JSON bodies overwrite the destination value. |
+ | Replace replace | Target key | New value newValue | If the specified `key:value` exists, update its value to `newValue`, resulting in `key:newValue`; otherwise, it is equivalent to performing add operation |
+ | Add add | Added key | Added value | If the specified `key:value` does not exist, add it; otherwise, no operation |
+ | Append append | Target key | Appending value appendValue | If the specified `key:value` exists, append appendValue to get `key:[value..., appendValue]`; otherwise, it is equivalent to performing add operation, resulting in `key:appendValue`. |
+ | Map map | Mapping source fromKey | Mapping target toKey | If the specified `fromKey:fromValue` exists, map its value fromValue to the value of toKey, resulting in `toKey:fromValue`, while retaining `fromKey:fromValue` (note: if toKey already exists, its value will be overwritten); otherwise, no operation. |
+ | Deduplicate dedupe | Target key | Specified deduplication strategy strategy | `strategy` optional values include: <br>`RETAIN_UNIQUE`: Retain all unique values in order, e.g., `k1:[v1,v2,v3,v3,v2,v1]`, deduplication results in `k1:[v1,v2,v3]`. <br>`RETAIN_LAST`: Retain the last value, e.g., `k1:[v1,v2,v3]`, deduplication results in `k1:v3`. <br>`RETAIN_FIRST` (default): Retain the first value, e.g., `k1:[v1,v2,v3]`, deduplication results in `k1:v1`. <br>`SPLIT_AND_RETAIN_FIRST`: Split the value by comma and retain the first value, e.g., `k1:"v1,v2,v3"`, deduplication results in `k1:v1`. <br>`SPLIT_AND_RETAIN_LAST`: Split the value by comma and retain the last value, e.g., `k1:"v1,v2,v3"`, deduplication results in `k1:v3`. <br>(Note: When deduplication results in only one element v1, the key-value pair becomes `k1:v1`, not `k1:[v1]`.) |
+ 
++Compatibility note: Older versions deleted the source key on a same-key rename. These rules now preserve the source value. Use `remove` if your configuration needs to delete the field.
++
+ For JSON bodies, `RETAIN_UNIQUE` compares values by type and value. The number `1` and string `"1"` remain separate, as do `null` and the empty string. Numbers compare by exact value, so `1` equals `1.0` and `-0` equals `0`. Object member order is ignored, while array order matters. Values containing duplicate member names at any depth are compared by their original JSON fragments.
+ 
+ For JSON bodies, `RETAIN_UNIQUE` preserves the original fragment of each first occurrence. `RETAIN_FIRST` and `RETAIN_LAST` also write back the original fragment of the selected value. For example, a selected `1.0` stays `1.0`, object member order is preserved, and large integers retain their exact values. All three strategies write a single selected `null` as JSON `null`.
+diff --git a/plugins/wasm-go/extensions/transformer/json_dedupe.go b/plugins/wasm-go/extensions/transformer/json_dedupe.go
+index 8a27f9fa4..4f1c46a93 100644
+--- a/plugins/wasm-go/extensions/transformer/json_dedupe.go
++++ b/plugins/wasm-go/extensions/transformer/json_dedupe.go
+@@ -25,13 +25,17 @@ import (
+ )
+ 
+ type jsonDedupeKey struct {
+-	kind       gjson.Type
++	kind gjson.Type
++	// Keep normalized keys separate from raw fallback text, which can match
++	// Go string escapes or the trailing commas used in composite keys.
+ 	normalized bool
+ 	text       string
+ }
+ 
+ func jsonDedupeComparisonKey(value gjson.Result) jsonDedupeKey {
+ 	var normalized strings.Builder
++	// The body is validated at entry. Check individual fragments defensively:
++	// malformed numbers must use raw keys to avoid matching valid numbers.
+ 	if json.Valid([]byte(value.Raw)) && writeJSONDedupeKey(&normalized, value) {
+ 		return jsonDedupeKey{kind: value.Type, normalized: true, text: normalized.String()}
+ 	}
+@@ -45,11 +49,11 @@ func writeJSONDedupeKey(out *strings.Builder, value gjson.Result) bool {
+ 	case gjson.JSON:
+ 		if value.IsArray() {
+ 			out.WriteByte('[')
+-			if !writeJSONDedupeArray(out, value) {
++			if !writeJSONDedupeKeyForArray(out, value) {
+ 				return false
+ 			}
+ 			out.WriteByte(']')
+-		} else if !writeJSONDedupeObject(out, value) {
++		} else if !writeJSONDedupeKeyForObject(out, value) {
+ 			return false
+ 		}
+ 	case gjson.String:
+@@ -63,7 +67,9 @@ func writeJSONDedupeKey(out *strings.Builder, value gjson.Result) bool {
+ 	return true
+ }
+ 
+-func writeJSONDedupeArray(out *strings.Builder, value gjson.Result) bool {
++// writeJSONDedupeKeyForArray returns false if a nested object has duplicate
++// member names, so the caller can fall back to comparing the original fragment.
++func writeJSONDedupeKeyForArray(out *strings.Builder, value gjson.Result) bool {
+ 	valid := true
+ 	value.ForEach(func(_, element gjson.Result) bool {
+ 		valid = writeJSONDedupeKey(out, element)
+@@ -73,7 +79,9 @@ func writeJSONDedupeArray(out *strings.Builder, value gjson.Result) bool {
+ 	return valid
+ }
+ 
+-func writeJSONDedupeObject(out *strings.Builder, value gjson.Result) bool {
++// writeJSONDedupeKeyForObject returns false for duplicate member names at any
++// depth, so the caller can fall back to comparing the original fragment.
++func writeJSONDedupeKeyForObject(out *strings.Builder, value gjson.Result) bool {
+ 	members := make(map[string]gjson.Result)
+ 	var names []string
+ 	duplicate := false
+@@ -91,6 +99,7 @@ func writeJSONDedupeObject(out *strings.Builder, value gjson.Result) bool {
+ 		return false
+ 	}
+ 
++	// Sort only the comparison key. Writeback preserves the source member order.
+ 	slices.Sort(names)
+ 	out.WriteByte('{')
+ 	for _, name := range names {
+@@ -108,6 +117,7 @@ func writeJSONDedupeObject(out *strings.Builder, value gjson.Result) bool {
+ // normalizeJSONDedupeNumber receives a validated JSON number. Nonzero values
+ // have a signed coefficient with no leading or trailing zeros and an exact
+ // decimal exponent. Two numbers share a key exactly when their values match.
++// The result is only a comparison key. Writeback uses the original fragment.
+ func normalizeJSONDedupeNumber(raw string) string {
+ 	sign := ""
+ 	if raw[0] == '-' {
+diff --git a/plugins/wasm-go/extensions/transformer/main.go b/plugins/wasm-go/extensions/transformer/main.go
+index 19c1e992f..b114a5246 100644
+--- a/plugins/wasm-go/extensions/transformer/main.go
++++ b/plugins/wasm-go/extensions/transformer/main.go
+@@ -925,6 +925,9 @@ func (h kvHandler) handle(host, path string, kvs map[string][]string, mapSourceD
+ 			// rename: 若指定 oldKey 不存在则无操作；否则将 oldKey 的值追加给 newKey，并删除 oldKey:value
+ 			for _, rename := range kvtOp.renameKvtGroup {
+ 				oldKey, newKey := rename.oldKey, rename.newKey
++				if oldKey == newKey {
++					continue
++				}
+ 				if ovs, ok := kvs[oldKey]; ok {
+ 					kvs[newKey] = append(kvs[newKey], ovs...)
+ 					delete(kvs, oldKey)
+@@ -1068,6 +1071,9 @@ func (h jsonHandler) handle(host, path string, oriData []byte, mapSourceData map
+ 			// rename: 若指定 oldKey 不存在则无操作；否则将 oldKey 的值追加给 newKey，并删除 oldKey:value
+ 			for _, rename := range kvtOp.renameKvtGroup {
+ 				oldKey, newKey := rename.oldKey, rename.newKey
++				if oldKey == newKey {
++					continue
++				}
+ 				value := gjson.GetBytes(data, oldKey)
+ 				if !value.Exists() {
+ 					continue
+diff --git a/plugins/wasm-go/extensions/transformer/rename_same_key_test.go b/plugins/wasm-go/extensions/transformer/rename_same_key_test.go
+new file mode 100644
+index 000000000..bdaa6475d
+--- /dev/null
++++ b/plugins/wasm-go/extensions/transformer/rename_same_key_test.go
+@@ -0,0 +1,129 @@
++// Copyright (c) 2022 Alibaba Group Holding Ltd.
++//
++// Licensed under the Apache License, Version 2.0 (the "License");
++// you may not use this file except in compliance with the License.
++// You may obtain a copy of the License at
++//
++//      http://www.apache.org/licenses/LICENSE-2.0
++//
++// Unless required by applicable law or agreed to in writing, software
++// distributed under the License is distributed on an "AS IS" BASIS,
++// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++// See the License for the specific language governing permissions and
++// limitations under the License.
++
++package main
++
++import (
++	"bytes"
++	"encoding/json"
++	"net/url"
++	"testing"
++
++	"github.com/higress-group/proxy-wasm-go-sdk/proxywasm/types"
++	"github.com/higress-group/wasm-go/pkg/test"
++	"github.com/stretchr/testify/require"
++)
++
++func TestRenameThroughPluginConfig(t *testing.T) {
++	config := json.RawMessage(`{
++		"reroute": false,
++		"reqRules": [{
++			"operate": "rename",
++			"headers": [
++				{"oldKey":"X-Client-Id","newKey":"x-client-id"},
++				{"oldKey":"X-Multi","newKey":"x-multi"},
++				{"oldKey":"X-Old","newKey":"X-Target"}
++			],
++			"querys": [
++				{"oldKey":"keep","newKey":"keep"},
++				{"oldKey":"Q","newKey":"q"},
++				{"oldKey":"old","newKey":"target"}
++			],
++			"body": [
++				{"oldKey":"label","newKey":"label"},
++				{"oldKey":"missing","newKey":"missing"},
++				{"oldKey":"old","newKey":"target"}
++			]
++		}],
++		"respRules": [{
++			"operate": "rename",
++			"headers": [{"oldKey":"X-Trace-Id","newKey":"x-trace-id"}],
++			"body": [
++				{"oldKey":"label","newKey":"label"},
++				{"oldKey":"missing","newKey":"missing"},
++				{"oldKey":"old","newKey":"target"}
++			]
++		}]
++	}`)
++
++	test.RunTest(t, func(t *testing.T) {
++		host, status := test.NewTestHost(config)
++		defer host.Reset()
++		require.Equal(t, types.OnPluginStartStatusOK, status)
++		defer host.CompleteHttp()
++
++		require.Equal(t, types.HeaderStopIteration, host.CallOnHttpRequestHeaders([][2]string{
++			{":method", "POST"}, {":authority", "example.com"},
++			{":path", "/p?keep=yes&Q=case&old=1&target=keep"},
++			{"content-type", "application/json"}, {"X-Client-Id", "client-123"},
++			{"X-Multi", "one"}, {"X-Multi", "two"},
++			{"X-Old", "1"}, {"X-Target", "keep"},
++		}))
++		reqHeaders := headersToMap(host.GetRequestHeaders())
++		require.Equal(t, []string{"one", "two"}, reqHeaders["x-multi"])
++		require.Equal(t, []string{"client-123"}, reqHeaders["x-client-id"])
++		require.Equal(t, []string{"keep", "1"}, reqHeaders["x-target"])
++		require.NotContains(t, reqHeaders, "x-old")
++		path, err := url.ParseRequestURI(reqHeaders[":path"][0])
++		require.NoError(t, err)
++		require.Equal(t, url.Values{"keep": {"yes"}, "q": {"case"}, "target": {"keep", "1"}}, path.Query())
++
++		input := []byte(`{"label":{"items":[9007199254740993]},"old":1,"target":2}`)
++		want := `{"label":{"items":[9007199254740993]},"target":1}`
++		require.Equal(t, types.ActionContinue, host.CallOnHttpRequestBody(input))
++		var body bytes.Buffer
++		require.NoError(t, json.Compact(&body, host.GetRequestBody()))
++		require.Equal(t, want, body.String())
++
++		require.Equal(t, types.ActionContinue, host.CallOnHttpResponseHeaders([][2]string{
++			{":status", "200"}, {"content-type", "application/json"}, {"X-Trace-Id", "trace-123"},
++		}))
++		require.Equal(t, []string{"trace-123"}, headersToMap(host.GetResponseHeaders())["x-trace-id"])
++		require.Equal(t, types.ActionContinue, host.CallOnHttpResponseBody(input))
++		body.Reset()
++		require.NoError(t, json.Compact(&body, host.GetResponseBody()))
++		require.Equal(t, want, body.String())
++	})
++
++	test.RunTest(t, func(t *testing.T) {
++		host, status := test.NewTestHost(config)
++		defer host.Reset()
++		require.Equal(t, types.OnPluginStartStatusOK, status)
++		defer host.CompleteHttp()
++
++		require.Equal(t, types.HeaderStopIteration, host.CallOnHttpRequestHeaders([][2]string{
++			{":method", "POST"}, {":authority", "example.com"}, {":path", "/p"},
++			{"content-type", "application/x-www-form-urlencoded"},
++		}))
++		require.Equal(t, types.ActionContinue, host.CallOnHttpRequestBody([]byte("label=stay&old=1&target=keep")))
++		got, err := url.ParseQuery(string(host.GetRequestBody()))
++		require.NoError(t, err)
++		require.Equal(t, url.Values{"label": {"stay"}, "target": {"keep", "1"}}, got)
++	})
++}
++
++func TestJSONRenameSamePathPreservesBytes(t *testing.T) {
++	handler := jsonHandler{kvtOps: []kvtOperation{{
++		kvtOpType:      RenameK,
++		renameKvtGroup: []renameKvt{{oldKey: "label", newKey: "label"}},
++	}}}
++	const input = `{
++  "label" : { "items": [9007199254740993], "text": "\u0061" },
++  "untouched" : 1
++}
++`
++	got, err := handler.handle("example.com", "/p", []byte(input), nil)
++	require.NoError(t, err)
++	require.Equal(t, input, string(got))
++}

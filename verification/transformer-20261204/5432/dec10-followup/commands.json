@@ -1,0 +1,121 @@
+[
+  {
+    "label": "diff-check",
+    "argv": [
+      "git",
+      "diff",
+      "--check",
+      "upstream/main",
+      "cd13257050383a1581249ce421ea74cabd8bf9ef"
+    ],
+    "cwd": "/Users/yuanzhihao/Documents/ChatGPT/PR/work/pr-batch-20261125/transformer-json-dedupe-types",
+    "env": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off"
+    },
+    "started": "2026-12-10T06:28:46.073939+00:00",
+    "finished": "2026-12-10T06:28:46.189040+00:00",
+    "exit": 0
+  },
+  {
+    "label": "export",
+    "argv": [
+      "git",
+      "archive",
+      "--output=/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec10-verify-dedupe/source.tar",
+      "cd13257050383a1581249ce421ea74cabd8bf9ef",
+      "plugins/wasm-go/extensions/transformer"
+    ],
+    "cwd": "/Users/yuanzhihao/Documents/ChatGPT/PR/work/pr-batch-20261125/transformer-json-dedupe-types",
+    "env": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off"
+    },
+    "started": "2026-12-10T06:28:46.189912+00:00",
+    "finished": "2026-12-10T06:28:46.407705+00:00",
+    "exit": 0
+  },
+  {
+    "label": "extract",
+    "argv": [
+      "tar",
+      "-xf",
+      "/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec10-verify-dedupe/source.tar"
+    ],
+    "cwd": "/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec10-verify-dedupe/source",
+    "env": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off"
+    },
+    "started": "2026-12-10T06:28:46.409355+00:00",
+    "finished": "2026-12-10T06:28:46.464378+00:00",
+    "exit": 0
+  },
+  {
+    "label": "build",
+    "argv": [
+      "/Users/yuanzhihao/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/bin/go",
+      "build",
+      "-mod=readonly",
+      "-buildvcs=false",
+      "-trimpath",
+      "-buildmode=c-shared",
+      "-o",
+      "/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec10-verify-dedupe/transformer-fixed.wasm",
+      "."
+    ],
+    "cwd": "/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec10-verify-dedupe/source/plugins/wasm-go/extensions/transformer",
+    "env": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off",
+      "GOOS": "wasip1",
+      "GOARCH": "wasm"
+    },
+    "started": "2026-12-10T06:28:46.465143+00:00",
+    "finished": "2026-12-10T06:28:49.745763+00:00",
+    "exit": 0
+  },
+  {
+    "label": "focused",
+    "argv": [
+      "/Users/yuanzhihao/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/bin/go",
+      "test",
+      "-mod=readonly",
+      "-run",
+      "^(TestJSONDedupeThroughPluginConfig|TestRenameThroughPluginConfig)$",
+      "-count=1",
+      "-v",
+      "-timeout=5m",
+      "./..."
+    ],
+    "cwd": "/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec10-verify-dedupe/source/plugins/wasm-go/extensions/transformer",
+    "env": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off",
+      "WASM_FILE_PATH": "/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec10-verify-dedupe/transformer-fixed.wasm"
+    },
+    "started": "2026-12-10T06:28:49.775321+00:00",
+    "finished": "2026-12-10T06:29:16.519980+00:00",
+    "exit": 0
+  },
+  {
+    "label": "full",
+    "argv": [
+      "/Users/yuanzhihao/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.4.darwin-amd64/bin/go",
+      "test",
+      "-mod=readonly",
+      "-count=1",
+      "-timeout=15m",
+      "./..."
+    ],
+    "cwd": "/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec10-verify-dedupe/source/plugins/wasm-go/extensions/transformer",
+    "env": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off",
+      "WASM_FILE_PATH": "/Users/yuanzhihao/Documents/ChatGPT/PR/work/transformer-review-20261203/dec10-verify-dedupe/transformer-fixed.wasm"
+    },
+    "started": "2026-12-10T06:29:16.521319+00:00",
+    "finished": "2026-12-10T06:34:11.059399+00:00",
+    "exit": 0
+  }
+]
