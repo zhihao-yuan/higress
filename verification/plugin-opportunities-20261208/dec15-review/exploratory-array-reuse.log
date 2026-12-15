@@ -1,0 +1,66 @@
+goos: darwin
+goarch: amd64
+pkg: ai-context-limit
+cpu: Intel(R) Core(TM) i5-1038NG7 CPU @ 2.00GHz
+BenchmarkReviewComparison/plain-2_1492_bytes/baseline-8         	    9327	     30045 ns/op	    7208 B/op	      10 allocs/op
+BenchmarkReviewComparison/plain-2_1492_bytes/baseline-8         	   10000	     30695 ns/op	    7208 B/op	      10 allocs/op
+BenchmarkReviewComparison/plain-2_1492_bytes/baseline-8         	   10000	     31840 ns/op	    7208 B/op	      10 allocs/op
+BenchmarkReviewComparison/plain-2_1492_bytes/baseline-8         	    5881	     62424 ns/op	    7208 B/op	      10 allocs/op
+BenchmarkReviewComparison/plain-2_1492_bytes/baseline-8         	   10000	     45565 ns/op	    7208 B/op	      10 allocs/op
+BenchmarkReviewComparison/plain-2_1492_bytes/field_reuse-8      	   10000	     57815 ns/op	    5432 B/op	       7 allocs/op
+BenchmarkReviewComparison/plain-2_1492_bytes/field_reuse-8      	   10000	     52869 ns/op	    5432 B/op	       7 allocs/op
+BenchmarkReviewComparison/plain-2_1492_bytes/field_reuse-8      	    7972	     38716 ns/op	    5432 B/op	       7 allocs/op
+BenchmarkReviewComparison/plain-2_1492_bytes/field_reuse-8      	   10000	     25645 ns/op	    5432 B/op	       7 allocs/op
+BenchmarkReviewComparison/plain-2_1492_bytes/field_reuse-8      	   10000	     25988 ns/op	    5432 B/op	       7 allocs/op
+BenchmarkReviewComparison/plain-2_1492_bytes/builder_grow-8     	   10000	     67713 ns/op	    5600 B/op	       7 allocs/op
+BenchmarkReviewComparison/plain-2_1492_bytes/builder_grow-8     	   10000	     43122 ns/op	    5600 B/op	       7 allocs/op
+BenchmarkReviewComparison/plain-2_1492_bytes/builder_grow-8     	   10000	     25653 ns/op	    5600 B/op	       7 allocs/op
+BenchmarkReviewComparison/plain-2_1492_bytes/builder_grow-8     	   10000	     25206 ns/op	    5600 B/op	       7 allocs/op
+BenchmarkReviewComparison/plain-2_1492_bytes/builder_grow-8     	   15104	     22148 ns/op	    5600 B/op	       7 allocs/op
+BenchmarkReviewComparison/plain-2_1492_bytes/combined-8         	   10000	     33610 ns/op	    3824 B/op	       4 allocs/op
+BenchmarkReviewComparison/plain-2_1492_bytes/combined-8         	   10000	     37030 ns/op	    3824 B/op	       4 allocs/op
+BenchmarkReviewComparison/plain-2_1492_bytes/combined-8         	   10000	     25717 ns/op	    3824 B/op	       4 allocs/op
+BenchmarkReviewComparison/plain-2_1492_bytes/combined-8         	   15300	     21477 ns/op	    3824 B/op	       4 allocs/op
+BenchmarkReviewComparison/plain-2_1492_bytes/combined-8         	   18565	     20211 ns/op	    3824 B/op	       4 allocs/op
+BenchmarkReviewComparison/plain-16_11677_bytes/baseline-8       	    2866	    155220 ns/op	   74408 B/op	      22 allocs/op
+BenchmarkReviewComparison/plain-16_11677_bytes/baseline-8       	    3165	    138170 ns/op	   74408 B/op	      22 allocs/op
+BenchmarkReviewComparison/plain-16_11677_bytes/baseline-8       	    1978	    148397 ns/op	   74408 B/op	      22 allocs/op
+BenchmarkReviewComparison/plain-16_11677_bytes/baseline-8       	    1964	    215501 ns/op	   74408 B/op	      22 allocs/op
+BenchmarkReviewComparison/plain-16_11677_bytes/baseline-8       	    2919	    147765 ns/op	   74408 B/op	      22 allocs/op
+BenchmarkReviewComparison/plain-16_11677_bytes/field_reuse-8    	    2485	    111101 ns/op	   59450 B/op	      16 allocs/op
+BenchmarkReviewComparison/plain-16_11677_bytes/field_reuse-8    	    3032	    110621 ns/op	   59448 B/op	      16 allocs/op
+BenchmarkReviewComparison/plain-16_11677_bytes/field_reuse-8    	    2967	    120173 ns/op	   59448 B/op	      16 allocs/op
+BenchmarkReviewComparison/plain-16_11677_bytes/field_reuse-8    	    3046	    111529 ns/op	   59448 B/op	      16 allocs/op
+BenchmarkReviewComparison/plain-16_11677_bytes/field_reuse-8    	    3393	    108874 ns/op	   59448 B/op	      16 allocs/op
+BenchmarkReviewComparison/plain-16_11677_bytes/builder_grow-8   	    3048	    119614 ns/op	   42208 B/op	      13 allocs/op
+BenchmarkReviewComparison/plain-16_11677_bytes/builder_grow-8   	    2912	    104522 ns/op	   42208 B/op	      13 allocs/op
+BenchmarkReviewComparison/plain-16_11677_bytes/builder_grow-8   	    2839	    105528 ns/op	   42208 B/op	      13 allocs/op
+BenchmarkReviewComparison/plain-16_11677_bytes/builder_grow-8   	    2808	    108880 ns/op	   42208 B/op	      13 allocs/op
+BenchmarkReviewComparison/plain-16_11677_bytes/builder_grow-8   	    3518	    105696 ns/op	   42208 B/op	      13 allocs/op
+BenchmarkReviewComparison/plain-16_11677_bytes/combined-8       	    2938	    132075 ns/op	   27248 B/op	       7 allocs/op
+BenchmarkReviewComparison/plain-16_11677_bytes/combined-8       	    3116	    105721 ns/op	   27248 B/op	       7 allocs/op
+BenchmarkReviewComparison/plain-16_11677_bytes/combined-8       	    2793	    110702 ns/op	   27248 B/op	       7 allocs/op
+BenchmarkReviewComparison/plain-16_11677_bytes/combined-8       	    2929	    114200 ns/op	   27248 B/op	       7 allocs/op
+BenchmarkReviewComparison/plain-16_11677_bytes/combined-8       	    3480	    112519 ns/op	   27248 B/op	       7 allocs/op
+BenchmarkReviewComparison/plain-48_34957_bytes/baseline-8       	     829	    402358 ns/op	  257960 B/op	      30 allocs/op
+BenchmarkReviewComparison/plain-48_34957_bytes/baseline-8       	     612	    444737 ns/op	  257960 B/op	      30 allocs/op
+BenchmarkReviewComparison/plain-48_34957_bytes/baseline-8       	     644	    503965 ns/op	  257960 B/op	      30 allocs/op
+BenchmarkReviewComparison/plain-48_34957_bytes/baseline-8       	     550	    523192 ns/op	  257960 B/op	      30 allocs/op
+BenchmarkReviewComparison/plain-48_34957_bytes/baseline-8       	     597	    505310 ns/op	  257960 B/op	      30 allocs/op
+BenchmarkReviewComparison/plain-48_34957_bytes/field_reuse-8    	     903	    340002 ns/op	  205112 B/op	      22 allocs/op
+BenchmarkReviewComparison/plain-48_34957_bytes/field_reuse-8    	     999	    386623 ns/op	  205112 B/op	      22 allocs/op
+BenchmarkReviewComparison/plain-48_34957_bytes/field_reuse-8    	     831	    455846 ns/op	  205112 B/op	      22 allocs/op
+BenchmarkReviewComparison/plain-48_34957_bytes/field_reuse-8    	     992	    339009 ns/op	  205112 B/op	      22 allocs/op
+BenchmarkReviewComparison/plain-48_34957_bytes/field_reuse-8    	     998	    313225 ns/op	  205112 B/op	      22 allocs/op
+BenchmarkReviewComparison/plain-48_34957_bytes/builder_grow-8   	     729	    372577 ns/op	  146656 B/op	      17 allocs/op
+BenchmarkReviewComparison/plain-48_34957_bytes/builder_grow-8   	     746	    349722 ns/op	  146656 B/op	      17 allocs/op
+BenchmarkReviewComparison/plain-48_34957_bytes/builder_grow-8   	     742	    454677 ns/op	  146656 B/op	      17 allocs/op
+BenchmarkReviewComparison/plain-48_34957_bytes/builder_grow-8   	     882	    373231 ns/op	  146656 B/op	      17 allocs/op
+BenchmarkReviewComparison/plain-48_34957_bytes/builder_grow-8   	    1116	    340843 ns/op	  146656 B/op	      17 allocs/op
+BenchmarkReviewComparison/plain-48_34957_bytes/combined-8       	    1300	    252057 ns/op	   93808 B/op	       9 allocs/op
+BenchmarkReviewComparison/plain-48_34957_bytes/combined-8       	    1320	    251554 ns/op	   93808 B/op	       9 allocs/op
+BenchmarkReviewComparison/plain-48_34957_bytes/combined-8       	    1336	    423828 ns/op	   93808 B/op	       9 allocs/op
+BenchmarkReviewComparison/plain-48_34957_bytes/combined-8       	     913	    290316 ns/op	   93808 B/op	       9 allocs/op
+BenchmarkReviewComparison/plain-48_34957_bytes/combined-8       	    1414	    282760 ns/op	   93808 B/op	       9 allocs/op
+PASS
+ok  	ai-context-limit	29.492s

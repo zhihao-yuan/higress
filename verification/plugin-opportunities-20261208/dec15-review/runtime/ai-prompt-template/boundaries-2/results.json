@@ -1,0 +1,596 @@
+[
+  {
+    "case": "known",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"summary\"}",
+    "upstream": "{\"model\": \"fixture-chat\", \"messages\": [{\"role\": \"user\", \"content\": \"Summarize the plan.\"}]}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 24.83868272975087
+  },
+  {
+    "case": "known",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"summary\"}",
+    "upstream": "{\"model\": \"fixture-chat\", \"messages\": [{\"role\": \"user\", \"content\": \"Summarize the plan.\"}]}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 10.327974800020456
+  },
+  {
+    "case": "known",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"summary\"}",
+    "upstream": "{\"model\": \"fixture-chat\", \"messages\": [{\"role\": \"user\", \"content\": \"Summarize the plan.\"}]}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 12.493293266743422
+  },
+  {
+    "case": "known",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"summary\"}",
+    "upstream": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"summary\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 13.839983381330967
+  },
+  {
+    "case": "known",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"summary\"}",
+    "upstream": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"summary\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 16.420878004282713
+  },
+  {
+    "case": "known",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"summary\"}",
+    "upstream": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"summary\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 13.393012806773186
+  },
+  {
+    "case": "missing",
+    "route": "plugin",
+    "status": 422,
+    "sent": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"retired-summary\"}",
+    "upstream": "",
+    "reply": "{\"upstream\":\"body-required\"}",
+    "elapsed_ms": 13.145732693374157
+  },
+  {
+    "case": "missing",
+    "route": "plugin",
+    "status": 422,
+    "sent": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"retired-summary\"}",
+    "upstream": "",
+    "reply": "{\"upstream\":\"body-required\"}",
+    "elapsed_ms": 10.300223715603352
+  },
+  {
+    "case": "missing",
+    "route": "plugin",
+    "status": 422,
+    "sent": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"retired-summary\"}",
+    "upstream": "",
+    "reply": "{\"upstream\":\"body-required\"}",
+    "elapsed_ms": 13.801196124404669
+  },
+  {
+    "case": "missing",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"retired-summary\"}",
+    "upstream": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"retired-summary\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 10.798469185829163
+  },
+  {
+    "case": "missing",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"retired-summary\"}",
+    "upstream": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"retired-summary\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 16.176949720829725
+  },
+  {
+    "case": "missing",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"retired-summary\"}",
+    "upstream": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"retired-summary\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 10.361021850258112
+  },
+  {
+    "case": "disabled",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"retired-summary\"}",
+    "upstream": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"retired-summary\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 11.656302027404308
+  },
+  {
+    "case": "disabled",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"retired-summary\"}",
+    "upstream": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"retired-summary\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 16.775861848145723
+  },
+  {
+    "case": "disabled",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"retired-summary\"}",
+    "upstream": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"retired-summary\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 12.902962975203991
+  },
+  {
+    "case": "disabled",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"retired-summary\"}",
+    "upstream": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"retired-summary\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 9.927299339324236
+  },
+  {
+    "case": "disabled",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"retired-summary\"}",
+    "upstream": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"retired-summary\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 8.135567884892225
+  },
+  {
+    "case": "disabled",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"retired-summary\"}",
+    "upstream": "{\"properties\":{\"topic\":\"the plan\"},\"template\":\"retired-summary\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 11.849140748381615
+  },
+  {
+    "case": "direct",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"messages\":[{\"content\":\"Summarize status.\",\"role\":\"user\"}],\"model\":\"fixture-chat\"}",
+    "upstream": "{\"messages\":[{\"content\":\"Summarize status.\",\"role\":\"user\"}],\"model\":\"fixture-chat\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 15.998070128262043
+  },
+  {
+    "case": "direct",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"messages\":[{\"content\":\"Summarize status.\",\"role\":\"user\"}],\"model\":\"fixture-chat\"}",
+    "upstream": "{\"messages\":[{\"content\":\"Summarize status.\",\"role\":\"user\"}],\"model\":\"fixture-chat\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 12.128165923058987
+  },
+  {
+    "case": "direct",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"messages\":[{\"content\":\"Summarize status.\",\"role\":\"user\"}],\"model\":\"fixture-chat\"}",
+    "upstream": "{\"messages\":[{\"content\":\"Summarize status.\",\"role\":\"user\"}],\"model\":\"fixture-chat\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 11.253710836172104
+  },
+  {
+    "case": "direct",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"messages\":[{\"content\":\"Summarize status.\",\"role\":\"user\"}],\"model\":\"fixture-chat\"}",
+    "upstream": "{\"messages\":[{\"content\":\"Summarize status.\",\"role\":\"user\"}],\"model\":\"fixture-chat\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 13.77930399030447
+  },
+  {
+    "case": "direct",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"messages\":[{\"content\":\"Summarize status.\",\"role\":\"user\"}],\"model\":\"fixture-chat\"}",
+    "upstream": "{\"messages\":[{\"content\":\"Summarize status.\",\"role\":\"user\"}],\"model\":\"fixture-chat\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 11.939371936023235
+  },
+  {
+    "case": "direct",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"messages\":[{\"content\":\"Summarize status.\",\"role\":\"user\"}],\"model\":\"fixture-chat\"}",
+    "upstream": "{\"messages\":[{\"content\":\"Summarize status.\",\"role\":\"user\"}],\"model\":\"fixture-chat\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 19.759398885071278
+  },
+  {
+    "case": "missing-no-properties",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"template\":\"retired-summary\"}",
+    "upstream": "{\"template\":\"retired-summary\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 13.458638917654753
+  },
+  {
+    "case": "missing-no-properties",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"template\":\"retired-summary\"}",
+    "upstream": "{\"template\":\"retired-summary\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 14.30197712033987
+  },
+  {
+    "case": "missing-no-properties",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"template\":\"retired-summary\"}",
+    "upstream": "{\"template\":\"retired-summary\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 12.519110925495625
+  },
+  {
+    "case": "missing-no-properties",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"template\":\"retired-summary\"}",
+    "upstream": "{\"template\":\"retired-summary\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 12.96801632270217
+  },
+  {
+    "case": "missing-no-properties",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"template\":\"retired-summary\"}",
+    "upstream": "{\"template\":\"retired-summary\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 13.173120096325874
+  },
+  {
+    "case": "missing-no-properties",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"template\":\"retired-summary\"}",
+    "upstream": "{\"template\":\"retired-summary\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 10.25015814229846
+  },
+  {
+    "case": "empty-no-properties",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"template\":\"\"}",
+    "upstream": "{\"template\":\"\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 10.926962830126286
+  },
+  {
+    "case": "empty-no-properties",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"template\":\"\"}",
+    "upstream": "{\"template\":\"\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 12.86844490095973
+  },
+  {
+    "case": "empty-no-properties",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"template\":\"\"}",
+    "upstream": "{\"template\":\"\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 11.254676152020693
+  },
+  {
+    "case": "empty-no-properties",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"template\":\"\"}",
+    "upstream": "{\"template\":\"\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 12.539464980363846
+  },
+  {
+    "case": "empty-no-properties",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"template\":\"\"}",
+    "upstream": "{\"template\":\"\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 14.808485750108957
+  },
+  {
+    "case": "empty-no-properties",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"template\":\"\"}",
+    "upstream": "{\"template\":\"\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 11.796483770012856
+  },
+  {
+    "case": "null-no-properties",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"template\":null}",
+    "upstream": "{\"template\":null}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 12.014896143227816
+  },
+  {
+    "case": "null-no-properties",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"template\":null}",
+    "upstream": "{\"template\":null}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 11.542282067239285
+  },
+  {
+    "case": "null-no-properties",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"template\":null}",
+    "upstream": "{\"template\":null}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 13.54927709326148
+  },
+  {
+    "case": "null-no-properties",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"template\":null}",
+    "upstream": "{\"template\":null}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 12.097154278308153
+  },
+  {
+    "case": "null-no-properties",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"template\":null}",
+    "upstream": "{\"template\":null}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 17.84494798630476
+  },
+  {
+    "case": "null-no-properties",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"template\":null}",
+    "upstream": "{\"template\":null}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 9.323983918875456
+  },
+  {
+    "case": "empty-with-properties",
+    "route": "plugin",
+    "status": 422,
+    "sent": "{\"properties\":{},\"template\":\"\"}",
+    "upstream": "",
+    "reply": "{\"upstream\":\"body-required\"}",
+    "elapsed_ms": 14.007920864969492
+  },
+  {
+    "case": "empty-with-properties",
+    "route": "plugin",
+    "status": 422,
+    "sent": "{\"properties\":{},\"template\":\"\"}",
+    "upstream": "",
+    "reply": "{\"upstream\":\"body-required\"}",
+    "elapsed_ms": 12.46876921504736
+  },
+  {
+    "case": "empty-with-properties",
+    "route": "plugin",
+    "status": 422,
+    "sent": "{\"properties\":{},\"template\":\"\"}",
+    "upstream": "",
+    "reply": "{\"upstream\":\"body-required\"}",
+    "elapsed_ms": 12.298746965825558
+  },
+  {
+    "case": "empty-with-properties",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"properties\":{},\"template\":\"\"}",
+    "upstream": "{\"properties\":{},\"template\":\"\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 14.16715094819665
+  },
+  {
+    "case": "empty-with-properties",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"properties\":{},\"template\":\"\"}",
+    "upstream": "{\"properties\":{},\"template\":\"\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 10.790039785206318
+  },
+  {
+    "case": "empty-with-properties",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"properties\":{},\"template\":\"\"}",
+    "upstream": "{\"properties\":{},\"template\":\"\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 15.222800895571709
+  },
+  {
+    "case": "null-with-properties",
+    "route": "plugin",
+    "status": 422,
+    "sent": "{\"properties\":{},\"template\":null}",
+    "upstream": "",
+    "reply": "{\"upstream\":\"body-required\"}",
+    "elapsed_ms": 13.409315142780542
+  },
+  {
+    "case": "null-with-properties",
+    "route": "plugin",
+    "status": 422,
+    "sent": "{\"properties\":{},\"template\":null}",
+    "upstream": "",
+    "reply": "{\"upstream\":\"body-required\"}",
+    "elapsed_ms": 26.611684821546078
+  },
+  {
+    "case": "null-with-properties",
+    "route": "plugin",
+    "status": 422,
+    "sent": "{\"properties\":{},\"template\":null}",
+    "upstream": "",
+    "reply": "{\"upstream\":\"body-required\"}",
+    "elapsed_ms": 11.45182317122817
+  },
+  {
+    "case": "null-with-properties",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"properties\":{},\"template\":null}",
+    "upstream": "{\"properties\":{},\"template\":null}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 11.554315220564604
+  },
+  {
+    "case": "null-with-properties",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"properties\":{},\"template\":null}",
+    "upstream": "{\"properties\":{},\"template\":null}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 12.078553903847933
+  },
+  {
+    "case": "null-with-properties",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"properties\":{},\"template\":null}",
+    "upstream": "{\"properties\":{},\"template\":null}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 12.968047056347132
+  },
+  {
+    "case": "missing-null-properties",
+    "route": "plugin",
+    "status": 422,
+    "sent": "{\"properties\":null,\"template\":\"retired-summary\"}",
+    "upstream": "",
+    "reply": "{\"upstream\":\"body-required\"}",
+    "elapsed_ms": 8.66225128993392
+  },
+  {
+    "case": "missing-null-properties",
+    "route": "plugin",
+    "status": 422,
+    "sent": "{\"properties\":null,\"template\":\"retired-summary\"}",
+    "upstream": "",
+    "reply": "{\"upstream\":\"body-required\"}",
+    "elapsed_ms": 10.30362630262971
+  },
+  {
+    "case": "missing-null-properties",
+    "route": "plugin",
+    "status": 422,
+    "sent": "{\"properties\":null,\"template\":\"retired-summary\"}",
+    "upstream": "",
+    "reply": "{\"upstream\":\"body-required\"}",
+    "elapsed_ms": 12.261846102774143
+  },
+  {
+    "case": "missing-null-properties",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"properties\":null,\"template\":\"retired-summary\"}",
+    "upstream": "{\"properties\":null,\"template\":\"retired-summary\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 11.841969098895788
+  },
+  {
+    "case": "missing-null-properties",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"properties\":null,\"template\":\"retired-summary\"}",
+    "upstream": "{\"properties\":null,\"template\":\"retired-summary\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 13.687619008123875
+  },
+  {
+    "case": "missing-null-properties",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"properties\":null,\"template\":\"retired-summary\"}",
+    "upstream": "{\"properties\":null,\"template\":\"retired-summary\"}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 11.969065759330988
+  },
+  {
+    "case": "properties-without-template",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"properties\":{}}",
+    "upstream": "{\"properties\":{}}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 11.197030078619719
+  },
+  {
+    "case": "properties-without-template",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"properties\":{}}",
+    "upstream": "{\"properties\":{}}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 19.297434948384762
+  },
+  {
+    "case": "properties-without-template",
+    "route": "plugin",
+    "status": 200,
+    "sent": "{\"properties\":{}}",
+    "upstream": "{\"properties\":{}}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 23.554174229502678
+  },
+  {
+    "case": "properties-without-template",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"properties\":{}}",
+    "upstream": "{\"properties\":{}}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 13.702492229640484
+  },
+  {
+    "case": "properties-without-template",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"properties\":{}}",
+    "upstream": "{\"properties\":{}}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 11.342816986143589
+  },
+  {
+    "case": "properties-without-template",
+    "route": "bypass",
+    "status": 200,
+    "sent": "{\"properties\":{}}",
+    "upstream": "{\"properties\":{}}",
+    "reply": "{\"upstream\":\"received\"}",
+    "elapsed_ms": 14.438523910939693
+  }
+]
