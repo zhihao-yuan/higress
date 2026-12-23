@@ -1,0 +1,100 @@
+=== RUN   TestExtractionEquivalence
+=== RUN   TestExtractionEquivalence/empty
+    extraction_comparison_test.go:55: body=2 text=0 tokens=0 multimodal=false anthropic=false
+=== RUN   TestExtractionEquivalence/plain-2
+    extraction_comparison_test.go:55: body=1492 text=1409 tokens=246 multimodal=false anthropic=false
+=== RUN   TestExtractionEquivalence/plain-16
+    extraction_comparison_test.go:55: body=11677 text=11272 tokens=1968 multimodal=false anthropic=false
+=== RUN   TestExtractionEquivalence/plain-48
+    extraction_comparison_test.go:55: body=34957 text=33816 tokens=5904 multimodal=false anthropic=false
+=== RUN   TestExtractionEquivalence/openai-system-last
+    extraction_comparison_test.go:55: body=62 text=14 tokens=6 multimodal=false anthropic=false
+=== RUN   TestExtractionEquivalence/anthropic-system-first
+    extraction_comparison_test.go:55: body=101 text=16 tokens=7 multimodal=false anthropic=true
+=== RUN   TestExtractionEquivalence/openai-tools-schema
+    extraction_comparison_test.go:55: body=431 text=115 tokens=41 multimodal=false anthropic=false
+=== RUN   TestExtractionEquivalence/anthropic-all-blocks
+    extraction_comparison_test.go:55: body=589 text=124 tokens=44 multimodal=false anthropic=true
+=== RUN   TestExtractionEquivalence/anthropic-tool-result-string
+    extraction_comparison_test.go:55: body=84 text=12 tokens=4 multimodal=false anthropic=true
+=== RUN   TestExtractionEquivalence/openai-image
+    extraction_comparison_test.go:55: body=296 text=0 tokens=0 multimodal=true anthropic=false
+=== RUN   TestExtractionEquivalence/anthropic-document-binary
+    extraction_comparison_test.go:55: body=260 text=0 tokens=0 multimodal=true anthropic=true
+=== RUN   TestExtractionEquivalence/anthropic-nested-image
+    extraction_comparison_test.go:55: body=292 text=0 tokens=0 multimodal=true anthropic=true
+=== RUN   TestExtractionEquivalence/image-then-later-anthropic-tool
+    extraction_comparison_test.go:55: body=204 text=0 tokens=0 multimodal=true anthropic=true
+=== RUN   TestExtractionEquivalence/anthropic-server-tool
+    extraction_comparison_test.go:55: body=95 text=28 tokens=9 multimodal=false anthropic=true
+=== RUN   TestExtractionEquivalence/large-text-35840
+    extraction_comparison_test.go:55: body=35840 text=35803 tokens=5731 multimodal=false anthropic=false
+=== RUN   TestExtractionEquivalence/early-image-35840
+    extraction_comparison_test.go:55: body=35840 text=0 tokens=0 multimodal=true anthropic=false
+=== RUN   TestExtractionEquivalence/large-text-131072
+    extraction_comparison_test.go:55: body=131072 text=131035 tokens=20968 multimodal=false anthropic=false
+=== RUN   TestExtractionEquivalence/early-image-131072
+    extraction_comparison_test.go:55: body=131072 text=0 tokens=0 multimodal=true anthropic=false
+=== RUN   TestExtractionEquivalence/large-text-524288
+    extraction_comparison_test.go:55: body=524288 text=524251 tokens=83882 multimodal=false anthropic=false
+=== RUN   TestExtractionEquivalence/early-image-524288
+    extraction_comparison_test.go:55: body=524288 text=0 tokens=0 multimodal=true anthropic=false
+=== RUN   TestExtractionEquivalence/large-text-1048576
+    extraction_comparison_test.go:55: body=1048576 text=1048539 tokens=167769 multimodal=false anthropic=false
+=== RUN   TestExtractionEquivalence/early-image-1048576
+    extraction_comparison_test.go:55: body=1048576 text=0 tokens=0 multimodal=true anthropic=false
+=== RUN   TestExtractionEquivalence/large-text-8388480
+    extraction_comparison_test.go:55: body=8388480 text=8388443 tokens=1342153 multimodal=false anthropic=false
+=== RUN   TestExtractionEquivalence/early-image-8388480
+    extraction_comparison_test.go:55: body=8388480 text=0 tokens=0 multimodal=true anthropic=false
+=== RUN   TestExtractionEquivalence/late-image
+    extraction_comparison_test.go:55: body=16532 text=0 tokens=0 multimodal=true anthropic=false
+=== RUN   TestExtractionEquivalence/openai-large-schema
+    extraction_comparison_test.go:55: body=524288 text=524215 tokens=87372 multimodal=false anthropic=false
+=== RUN   TestExtractionEquivalence/anthropic-tool-first
+    extraction_comparison_test.go:55: body=124 text=40 tokens=13 multimodal=false anthropic=true
+=== RUN   TestExtractionEquivalence/anthropic-ignores-large-schema
+    extraction_comparison_test.go:55: body=524288 text=40 tokens=13 multimodal=false anthropic=true
+=== RUN   TestExtractionEquivalence/missing-both
+    extraction_comparison_test.go:55: body=2 text=0 tokens=0 multimodal=false anthropic=false
+=== RUN   TestExtractionEquivalence/null-fields
+    extraction_comparison_test.go:55: body=30 text=0 tokens=0 multimodal=false anthropic=false
+=== RUN   TestExtractionEquivalence/short-allowed
+    extraction_comparison_test.go:55: body=48 text=11 tokens=4 multimodal=false anthropic=false
+=== RUN   TestExtractionEquivalence/over-limit
+    extraction_comparison_test.go:55: body=2643 text=2606 tokens=393 multimodal=false anthropic=false
+--- PASS: TestExtractionEquivalence (6.28s)
+    --- PASS: TestExtractionEquivalence/empty (0.00s)
+    --- PASS: TestExtractionEquivalence/plain-2 (0.00s)
+    --- PASS: TestExtractionEquivalence/plain-16 (0.01s)
+    --- PASS: TestExtractionEquivalence/plain-48 (0.02s)
+    --- PASS: TestExtractionEquivalence/openai-system-last (0.00s)
+    --- PASS: TestExtractionEquivalence/anthropic-system-first (0.00s)
+    --- PASS: TestExtractionEquivalence/openai-tools-schema (0.00s)
+    --- PASS: TestExtractionEquivalence/anthropic-all-blocks (0.00s)
+    --- PASS: TestExtractionEquivalence/anthropic-tool-result-string (0.00s)
+    --- PASS: TestExtractionEquivalence/openai-image (0.00s)
+    --- PASS: TestExtractionEquivalence/anthropic-document-binary (0.00s)
+    --- PASS: TestExtractionEquivalence/anthropic-nested-image (0.00s)
+    --- PASS: TestExtractionEquivalence/image-then-later-anthropic-tool (0.00s)
+    --- PASS: TestExtractionEquivalence/anthropic-server-tool (0.00s)
+    --- PASS: TestExtractionEquivalence/large-text-35840 (0.02s)
+    --- PASS: TestExtractionEquivalence/early-image-35840 (0.00s)
+    --- PASS: TestExtractionEquivalence/large-text-131072 (0.05s)
+    --- PASS: TestExtractionEquivalence/early-image-131072 (0.00s)
+    --- PASS: TestExtractionEquivalence/large-text-524288 (0.23s)
+    --- PASS: TestExtractionEquivalence/early-image-524288 (0.01s)
+    --- PASS: TestExtractionEquivalence/large-text-1048576 (0.63s)
+    --- PASS: TestExtractionEquivalence/early-image-1048576 (0.01s)
+    --- PASS: TestExtractionEquivalence/large-text-8388480 (4.78s)
+    --- PASS: TestExtractionEquivalence/early-image-8388480 (0.11s)
+    --- PASS: TestExtractionEquivalence/late-image (0.00s)
+    --- PASS: TestExtractionEquivalence/openai-large-schema (0.26s)
+    --- PASS: TestExtractionEquivalence/anthropic-tool-first (0.00s)
+    --- PASS: TestExtractionEquivalence/anthropic-ignores-large-schema (0.00s)
+    --- PASS: TestExtractionEquivalence/missing-both (0.00s)
+    --- PASS: TestExtractionEquivalence/null-fields (0.00s)
+    --- PASS: TestExtractionEquivalence/short-allowed (0.00s)
+    --- PASS: TestExtractionEquivalence/over-limit (0.00s)
+PASS
+ok  	ai-context-limit	6.592s

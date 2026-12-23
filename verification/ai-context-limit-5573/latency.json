@@ -1,0 +1,1986 @@
+[
+  {
+    "run": "baseline-1",
+    "case": "empty",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 6.528583995532244,
+    "p95_ms": 6.906981987413019
+  },
+  {
+    "run": "baseline-1",
+    "case": "empty",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 5.629106977721676,
+    "p95_ms": 5.765244975918904
+  },
+  {
+    "run": "baseline-1",
+    "case": "plain-2",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 5.63382200198248,
+    "p95_ms": 6.375607015797868
+  },
+  {
+    "run": "baseline-1",
+    "case": "plain-2",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 5.168253992451355,
+    "p95_ms": 5.883021018235013
+  },
+  {
+    "run": "baseline-1",
+    "case": "plain-16",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 20.423748006578535,
+    "p95_ms": 20.668090000981465
+  },
+  {
+    "run": "baseline-1",
+    "case": "plain-16",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 4.712852009106427,
+    "p95_ms": 5.501014995388687
+  },
+  {
+    "run": "baseline-1",
+    "case": "plain-48",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 73.51160500547849,
+    "p95_ms": 112.6720090105664
+  },
+  {
+    "run": "baseline-1",
+    "case": "plain-48",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 7.725150004262105,
+    "p95_ms": 8.026124007301405
+  },
+  {
+    "run": "baseline-1",
+    "case": "openai-system-last",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 7.01666998793371,
+    "p95_ms": 11.05763198575005
+  },
+  {
+    "run": "baseline-1",
+    "case": "openai-system-last",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 5.903474986553192,
+    "p95_ms": 5.941695999354124
+  },
+  {
+    "run": "baseline-1",
+    "case": "anthropic-system-first",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 8.788609004113823,
+    "p95_ms": 11.275688011664897
+  },
+  {
+    "run": "baseline-1",
+    "case": "anthropic-system-first",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 7.752849982352927,
+    "p95_ms": 8.959482016507536
+  },
+  {
+    "run": "baseline-1",
+    "case": "openai-tools-schema",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 8.853156992699951,
+    "p95_ms": 11.038031021598727
+  },
+  {
+    "run": "baseline-1",
+    "case": "openai-tools-schema",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 6.116729025961831,
+    "p95_ms": 6.143487000372261
+  },
+  {
+    "run": "baseline-1",
+    "case": "anthropic-all-blocks",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 8.861714013619348,
+    "p95_ms": 8.938082988606766
+  },
+  {
+    "run": "baseline-1",
+    "case": "anthropic-all-blocks",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 5.668707977747545,
+    "p95_ms": 7.242321997182444
+  },
+  {
+    "run": "baseline-1",
+    "case": "anthropic-tool-result-string",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 8.002034010132775,
+    "p95_ms": 8.577442989917472
+  },
+  {
+    "run": "baseline-1",
+    "case": "anthropic-tool-result-string",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 5.221049999818206,
+    "p95_ms": 6.221869989531115
+  },
+  {
+    "run": "baseline-1",
+    "case": "openai-image",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 8.787503000348806,
+    "p95_ms": 9.655324014602229
+  },
+  {
+    "run": "baseline-1",
+    "case": "openai-image",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 8.765212987782434,
+    "p95_ms": 10.505358019145206
+  },
+  {
+    "run": "baseline-1",
+    "case": "anthropic-document-binary",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 6.697764009004459,
+    "p95_ms": 7.734251004876569
+  },
+  {
+    "run": "baseline-1",
+    "case": "anthropic-document-binary",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 4.124561004573479,
+    "p95_ms": 4.876388004049659
+  },
+  {
+    "run": "baseline-1",
+    "case": "anthropic-nested-image",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 7.27853798889555,
+    "p95_ms": 10.70664101280272
+  },
+  {
+    "run": "baseline-1",
+    "case": "anthropic-nested-image",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 4.183843004284427,
+    "p95_ms": 5.117079999763519
+  },
+  {
+    "run": "baseline-1",
+    "case": "image-then-later-anthropic-tool",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 5.68544800626114,
+    "p95_ms": 6.247209006687626
+  },
+  {
+    "run": "baseline-1",
+    "case": "image-then-later-anthropic-tool",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 4.892404016572982,
+    "p95_ms": 5.719154985854402
+  },
+  {
+    "run": "baseline-1",
+    "case": "anthropic-server-tool",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 5.271288013318554,
+    "p95_ms": 8.23387800483033
+  },
+  {
+    "run": "baseline-1",
+    "case": "anthropic-server-tool",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 5.545013002119958,
+    "p95_ms": 6.312030018307269
+  },
+  {
+    "run": "baseline-1",
+    "case": "large-text-35840",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 62.24579398985952,
+    "p95_ms": 63.88870897353627
+  },
+  {
+    "run": "baseline-1",
+    "case": "large-text-35840",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 6.4597939781378955,
+    "p95_ms": 8.132032002322376
+  },
+  {
+    "run": "baseline-1",
+    "case": "early-image-35840",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 7.4012949771713465,
+    "p95_ms": 8.324773021740839
+  },
+  {
+    "run": "baseline-1",
+    "case": "early-image-35840",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 6.7017379915341735,
+    "p95_ms": 6.961031001992524
+  },
+  {
+    "run": "baseline-1",
+    "case": "large-text-131072",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 166.788740985794,
+    "p95_ms": 208.20728701073676
+  },
+  {
+    "run": "baseline-1",
+    "case": "large-text-131072",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 7.719440996879712,
+    "p95_ms": 8.574982988648117
+  },
+  {
+    "run": "baseline-1",
+    "case": "early-image-131072",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 16.183491999981925,
+    "p95_ms": 16.4785280067008
+  },
+  {
+    "run": "baseline-1",
+    "case": "early-image-131072",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 4.824122996069491,
+    "p95_ms": 6.523342017317191
+  },
+  {
+    "run": "baseline-1",
+    "case": "large-text-524288",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 677.3573179962113,
+    "p95_ms": 692.3637549916748
+  },
+  {
+    "run": "baseline-1",
+    "case": "large-text-524288",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 10.867304023122415,
+    "p95_ms": 11.064746999181807
+  },
+  {
+    "run": "baseline-1",
+    "case": "early-image-524288",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 46.047541982261464,
+    "p95_ms": 276.60745597677305
+  },
+  {
+    "run": "baseline-1",
+    "case": "early-image-524288",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 15.760748996399343,
+    "p95_ms": 17.69255902036093
+  },
+  {
+    "run": "baseline-1",
+    "case": "large-text-1048576",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 2362.539427005686,
+    "p95_ms": 2362.769716011826
+  },
+  {
+    "run": "baseline-1",
+    "case": "large-text-1048576",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 17.69731499371119,
+    "p95_ms": 25.333703990327194
+  },
+  {
+    "run": "baseline-1",
+    "case": "early-image-1048576",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 47.193035017699,
+    "p95_ms": 52.71345499204472
+  },
+  {
+    "run": "baseline-1",
+    "case": "early-image-1048576",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 24.116796004818752,
+    "p95_ms": 41.45909001817927
+  },
+  {
+    "run": "baseline-1",
+    "case": "early-image-8388480",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 277.6224930130411,
+    "p95_ms": 650.150498986477
+  },
+  {
+    "run": "baseline-1",
+    "case": "early-image-8388480",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 143.82244099397212,
+    "p95_ms": 184.31268600397743
+  },
+  {
+    "run": "baseline-1",
+    "case": "late-image",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 4.912397998850793,
+    "p95_ms": 6.753989000571892
+  },
+  {
+    "run": "baseline-1",
+    "case": "late-image",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 4.461175005417317,
+    "p95_ms": 5.590396001935005
+  },
+  {
+    "run": "baseline-1",
+    "case": "openai-large-schema",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 625.3106530057266,
+    "p95_ms": 673.6757409817073
+  },
+  {
+    "run": "baseline-1",
+    "case": "openai-large-schema",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 9.648558014305308,
+    "p95_ms": 21.299579995684326
+  },
+  {
+    "run": "baseline-1",
+    "case": "anthropic-tool-first",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 5.255509982816875,
+    "p95_ms": 5.38378200144507
+  },
+  {
+    "run": "baseline-1",
+    "case": "anthropic-tool-first",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 3.4582120133563876,
+    "p95_ms": 4.514519008807838
+  },
+  {
+    "run": "baseline-1",
+    "case": "anthropic-ignores-large-schema",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 9.364714002003893,
+    "p95_ms": 11.14282599883154
+  },
+  {
+    "run": "baseline-1",
+    "case": "anthropic-ignores-large-schema",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 8.908628980861977,
+    "p95_ms": 10.782564000692219
+  },
+  {
+    "run": "baseline-1",
+    "case": "missing-both",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 4.513321007834747,
+    "p95_ms": 5.424408009275794
+  },
+  {
+    "run": "baseline-1",
+    "case": "missing-both",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 4.868241987423971,
+    "p95_ms": 5.853484995895997
+  },
+  {
+    "run": "baseline-1",
+    "case": "null-fields",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 4.5475870138034225,
+    "p95_ms": 4.683467006543651
+  },
+  {
+    "run": "baseline-1",
+    "case": "null-fields",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 4.203341988613829,
+    "p95_ms": 5.061150004621595
+  },
+  {
+    "run": "baseline-1",
+    "case": "short-allowed",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 3.9893320063129067,
+    "p95_ms": 5.247922003036365
+  },
+  {
+    "run": "baseline-1",
+    "case": "short-allowed",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 3.8846379902679473,
+    "p95_ms": 5.261679005343467
+  },
+  {
+    "run": "baseline-1",
+    "case": "over-limit",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 7.37697200383991,
+    "p95_ms": 8.578216977184638
+  },
+  {
+    "run": "baseline-1",
+    "case": "over-limit",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 8.005618990864605,
+    "p95_ms": 9.677733993157744
+  },
+  {
+    "run": "fixed-1",
+    "case": "empty",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 7.943597011035308,
+    "p95_ms": 8.025924005778506
+  },
+  {
+    "run": "fixed-1",
+    "case": "empty",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 5.966923985397443,
+    "p95_ms": 9.889876004308462
+  },
+  {
+    "run": "fixed-1",
+    "case": "plain-2",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 5.744157999288291,
+    "p95_ms": 6.642792985076085
+  },
+  {
+    "run": "fixed-1",
+    "case": "plain-2",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 4.045820009196177,
+    "p95_ms": 6.398789002560079
+  },
+  {
+    "run": "fixed-1",
+    "case": "plain-16",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 25.25622001849115,
+    "p95_ms": 32.717016991227865
+  },
+  {
+    "run": "fixed-1",
+    "case": "plain-16",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 6.310380005743355,
+    "p95_ms": 8.337367995409295
+  },
+  {
+    "run": "fixed-1",
+    "case": "plain-48",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 94.58867998910137,
+    "p95_ms": 182.96953901881352
+  },
+  {
+    "run": "fixed-1",
+    "case": "plain-48",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 6.535750988405198,
+    "p95_ms": 8.358304010471329
+  },
+  {
+    "run": "fixed-1",
+    "case": "openai-system-last",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 8.10082198586315,
+    "p95_ms": 9.258189995307475
+  },
+  {
+    "run": "fixed-1",
+    "case": "openai-system-last",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 7.56287801777944,
+    "p95_ms": 28.26845200615935
+  },
+  {
+    "run": "fixed-1",
+    "case": "anthropic-system-first",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 7.918895018519834,
+    "p95_ms": 9.660406009061262
+  },
+  {
+    "run": "fixed-1",
+    "case": "anthropic-system-first",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 5.106147000333294,
+    "p95_ms": 6.036113976733759
+  },
+  {
+    "run": "fixed-1",
+    "case": "openai-tools-schema",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 5.7670079986564815,
+    "p95_ms": 8.319960004882887
+  },
+  {
+    "run": "fixed-1",
+    "case": "openai-tools-schema",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 4.7087860002648085,
+    "p95_ms": 5.69630999234505
+  },
+  {
+    "run": "fixed-1",
+    "case": "anthropic-all-blocks",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 7.709025987423956,
+    "p95_ms": 8.507236983859912
+  },
+  {
+    "run": "fixed-1",
+    "case": "anthropic-all-blocks",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 6.379069993272424,
+    "p95_ms": 9.0863470104523
+  },
+  {
+    "run": "fixed-1",
+    "case": "anthropic-tool-result-string",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 8.682757004862651,
+    "p95_ms": 11.456848995294422
+  },
+  {
+    "run": "fixed-1",
+    "case": "anthropic-tool-result-string",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 6.005841016303748,
+    "p95_ms": 6.904490001033992
+  },
+  {
+    "run": "fixed-1",
+    "case": "openai-image",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 6.777435017284006,
+    "p95_ms": 7.284288003575057
+  },
+  {
+    "run": "fixed-1",
+    "case": "openai-image",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 5.312096996931359,
+    "p95_ms": 9.403442993061617
+  },
+  {
+    "run": "fixed-1",
+    "case": "anthropic-document-binary",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 8.022751018870622,
+    "p95_ms": 10.977294004987925
+  },
+  {
+    "run": "fixed-1",
+    "case": "anthropic-document-binary",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 5.993679020320997,
+    "p95_ms": 6.488495011581108
+  },
+  {
+    "run": "fixed-1",
+    "case": "anthropic-nested-image",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 6.55218301108107,
+    "p95_ms": 6.755462993169203
+  },
+  {
+    "run": "fixed-1",
+    "case": "anthropic-nested-image",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 5.147190997377038,
+    "p95_ms": 8.42244501109235
+  },
+  {
+    "run": "fixed-1",
+    "case": "image-then-later-anthropic-tool",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 7.217584003228694,
+    "p95_ms": 7.822205021511763
+  },
+  {
+    "run": "fixed-1",
+    "case": "image-then-later-anthropic-tool",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 4.837598011363298,
+    "p95_ms": 5.767744005424902
+  },
+  {
+    "run": "fixed-1",
+    "case": "anthropic-server-tool",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 7.031524000922218,
+    "p95_ms": 7.051839987980202
+  },
+  {
+    "run": "fixed-1",
+    "case": "anthropic-server-tool",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 5.060359981143847,
+    "p95_ms": 5.273530987324193
+  },
+  {
+    "run": "fixed-1",
+    "case": "large-text-35840",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 107.05678799422458,
+    "p95_ms": 137.28427700698376
+  },
+  {
+    "run": "fixed-1",
+    "case": "large-text-35840",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 8.711429021786898,
+    "p95_ms": 9.078494011191651
+  },
+  {
+    "run": "fixed-1",
+    "case": "early-image-35840",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 16.13115699728951,
+    "p95_ms": 52.19428401323967
+  },
+  {
+    "run": "fixed-1",
+    "case": "early-image-35840",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 18.757202982669696,
+    "p95_ms": 45.663740020245314
+  },
+  {
+    "run": "fixed-1",
+    "case": "large-text-131072",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 311.27915999968536,
+    "p95_ms": 363.1764210003894
+  },
+  {
+    "run": "fixed-1",
+    "case": "large-text-131072",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 6.658649013843387,
+    "p95_ms": 6.661699997493997
+  },
+  {
+    "run": "fixed-1",
+    "case": "early-image-131072",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 9.013643022626638,
+    "p95_ms": 9.677599009592086
+  },
+  {
+    "run": "fixed-1",
+    "case": "early-image-131072",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 10.61324798502028,
+    "p95_ms": 14.294382999651134
+  },
+  {
+    "run": "fixed-1",
+    "case": "large-text-524288",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 1507.5853189919144,
+    "p95_ms": 4822.756052017212
+  },
+  {
+    "run": "fixed-1",
+    "case": "large-text-524288",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 37.79893199680373,
+    "p95_ms": 41.94532800465822
+  },
+  {
+    "run": "fixed-1",
+    "case": "early-image-524288",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 16.72772000893019,
+    "p95_ms": 18.749573006061837
+  },
+  {
+    "run": "fixed-1",
+    "case": "early-image-524288",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 15.812063007615507,
+    "p95_ms": 16.457138990517706
+  },
+  {
+    "run": "fixed-1",
+    "case": "large-text-1048576",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 1679.265115992166,
+    "p95_ms": 2362.3612459923606
+  },
+  {
+    "run": "fixed-1",
+    "case": "large-text-1048576",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 39.899442985188216,
+    "p95_ms": 76.05688899639063
+  },
+  {
+    "run": "fixed-1",
+    "case": "early-image-1048576",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 49.15036298916675,
+    "p95_ms": 50.69099701358937
+  },
+  {
+    "run": "fixed-1",
+    "case": "early-image-1048576",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 17.9956560023129,
+    "p95_ms": 33.57733300072141
+  },
+  {
+    "run": "fixed-1",
+    "case": "early-image-8388480",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 437.1782689995598,
+    "p95_ms": 649.7592219966464
+  },
+  {
+    "run": "fixed-1",
+    "case": "early-image-8388480",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 258.43185401754454,
+    "p95_ms": 273.41747598256916
+  },
+  {
+    "run": "fixed-1",
+    "case": "late-image",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 7.087297010002658,
+    "p95_ms": 11.10398699529469
+  },
+  {
+    "run": "fixed-1",
+    "case": "late-image",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 14.27240899647586,
+    "p95_ms": 38.02991600241512
+  },
+  {
+    "run": "fixed-1",
+    "case": "openai-large-schema",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 1362.8929179976694,
+    "p95_ms": 1482.8698830096982
+  },
+  {
+    "run": "fixed-1",
+    "case": "openai-large-schema",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 13.22133801295422,
+    "p95_ms": 28.572064999025315
+  },
+  {
+    "run": "fixed-1",
+    "case": "anthropic-tool-first",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 14.90073199965991,
+    "p95_ms": 30.799090018263087
+  },
+  {
+    "run": "fixed-1",
+    "case": "anthropic-tool-first",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 9.311940986663103,
+    "p95_ms": 9.569221001584083
+  },
+  {
+    "run": "fixed-1",
+    "case": "anthropic-ignores-large-schema",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 22.997373016551137,
+    "p95_ms": 25.711817987030372
+  },
+  {
+    "run": "fixed-1",
+    "case": "anthropic-ignores-large-schema",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 12.64373998856172,
+    "p95_ms": 13.623325008666143
+  },
+  {
+    "run": "fixed-1",
+    "case": "missing-both",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 7.121977978385985,
+    "p95_ms": 7.439127017278224
+  },
+  {
+    "run": "fixed-1",
+    "case": "missing-both",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 6.169182015582919,
+    "p95_ms": 6.905365007696673
+  },
+  {
+    "run": "fixed-1",
+    "case": "null-fields",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 6.063533015549183,
+    "p95_ms": 7.096593006281182
+  },
+  {
+    "run": "fixed-1",
+    "case": "null-fields",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 8.723203005502,
+    "p95_ms": 14.122052991297096
+  },
+  {
+    "run": "fixed-1",
+    "case": "short-allowed",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 7.517865014960989,
+    "p95_ms": 10.25438797660172
+  },
+  {
+    "run": "fixed-1",
+    "case": "short-allowed",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 4.853556980378926,
+    "p95_ms": 6.108845002017915
+  },
+  {
+    "run": "fixed-1",
+    "case": "over-limit",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 8.757336996495724,
+    "p95_ms": 9.85225400654599
+  },
+  {
+    "run": "fixed-1",
+    "case": "over-limit",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 6.828617013525218,
+    "p95_ms": 7.603767007822171
+  },
+  {
+    "run": "baseline-2",
+    "case": "empty",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 12.205170001834631,
+    "p95_ms": 12.400601000990719
+  },
+  {
+    "run": "baseline-2",
+    "case": "empty",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 7.193744007963687,
+    "p95_ms": 17.089917993871495
+  },
+  {
+    "run": "baseline-2",
+    "case": "plain-2",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 11.20128299226053,
+    "p95_ms": 13.866380992112681
+  },
+  {
+    "run": "baseline-2",
+    "case": "plain-2",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 20.391886006109416,
+    "p95_ms": 23.651268013054505
+  },
+  {
+    "run": "baseline-2",
+    "case": "plain-16",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 40.122406993759796,
+    "p95_ms": 54.68896898673847
+  },
+  {
+    "run": "baseline-2",
+    "case": "plain-16",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 28.103352000471205,
+    "p95_ms": 30.52424601628445
+  },
+  {
+    "run": "baseline-2",
+    "case": "plain-48",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 106.70455600484274,
+    "p95_ms": 125.4507820121944
+  },
+  {
+    "run": "baseline-2",
+    "case": "plain-48",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 7.690072990953922,
+    "p95_ms": 7.97795201651752
+  },
+  {
+    "run": "baseline-2",
+    "case": "openai-system-last",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 18.857875023968518,
+    "p95_ms": 39.46730701136403
+  },
+  {
+    "run": "baseline-2",
+    "case": "openai-system-last",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 7.605136022903025,
+    "p95_ms": 7.910626998636872
+  },
+  {
+    "run": "baseline-2",
+    "case": "anthropic-system-first",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 9.067614999366924,
+    "p95_ms": 9.684259013738483
+  },
+  {
+    "run": "baseline-2",
+    "case": "anthropic-system-first",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 6.18079598643817,
+    "p95_ms": 7.070302002830431
+  },
+  {
+    "run": "baseline-2",
+    "case": "openai-tools-schema",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 9.986340999603271,
+    "p95_ms": 11.20771502610296
+  },
+  {
+    "run": "baseline-2",
+    "case": "openai-tools-schema",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 6.356855999911204,
+    "p95_ms": 9.674506989540532
+  },
+  {
+    "run": "baseline-2",
+    "case": "anthropic-all-blocks",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 10.825423989444971,
+    "p95_ms": 12.973450007848442
+  },
+  {
+    "run": "baseline-2",
+    "case": "anthropic-all-blocks",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 7.481906999601051,
+    "p95_ms": 7.5123130227439106
+  },
+  {
+    "run": "baseline-2",
+    "case": "anthropic-tool-result-string",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 8.59046500409022,
+    "p95_ms": 8.908595016691834
+  },
+  {
+    "run": "baseline-2",
+    "case": "anthropic-tool-result-string",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 7.6035210222471505,
+    "p95_ms": 16.994470002828166
+  },
+  {
+    "run": "baseline-2",
+    "case": "openai-image",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 9.73633598187007,
+    "p95_ms": 34.33652801322751
+  },
+  {
+    "run": "baseline-2",
+    "case": "openai-image",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 9.703486983198673,
+    "p95_ms": 17.59243299602531
+  },
+  {
+    "run": "baseline-2",
+    "case": "anthropic-document-binary",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 41.826853004749864,
+    "p95_ms": 125.28183998074383
+  },
+  {
+    "run": "baseline-2",
+    "case": "anthropic-document-binary",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 6.284691015025601,
+    "p95_ms": 11.68047299142927
+  },
+  {
+    "run": "baseline-2",
+    "case": "anthropic-nested-image",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 9.302146994741634,
+    "p95_ms": 9.475720988120884
+  },
+  {
+    "run": "baseline-2",
+    "case": "anthropic-nested-image",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 4.597915016347542,
+    "p95_ms": 6.313427991699427
+  },
+  {
+    "run": "baseline-2",
+    "case": "image-then-later-anthropic-tool",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 5.858996999450028,
+    "p95_ms": 6.234936008695513
+  },
+  {
+    "run": "baseline-2",
+    "case": "image-then-later-anthropic-tool",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 5.735237005865201,
+    "p95_ms": 6.575828010682017
+  },
+  {
+    "run": "baseline-2",
+    "case": "anthropic-server-tool",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 11.92209601867944,
+    "p95_ms": 13.7787259882316
+  },
+  {
+    "run": "baseline-2",
+    "case": "anthropic-server-tool",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 3.9246129745151848,
+    "p95_ms": 6.011415011016652
+  },
+  {
+    "run": "baseline-2",
+    "case": "large-text-35840",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 65.90346500161104,
+    "p95_ms": 83.41727100196294
+  },
+  {
+    "run": "baseline-2",
+    "case": "large-text-35840",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 9.727130003739148,
+    "p95_ms": 10.67411998519674
+  },
+  {
+    "run": "baseline-2",
+    "case": "early-image-35840",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 13.428942998871207,
+    "p95_ms": 19.550463010091335
+  },
+  {
+    "run": "baseline-2",
+    "case": "early-image-35840",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 14.153413998428732,
+    "p95_ms": 29.897467989940196
+  },
+  {
+    "run": "baseline-2",
+    "case": "large-text-131072",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 436.49297501542605,
+    "p95_ms": 680.86327999481
+  },
+  {
+    "run": "baseline-2",
+    "case": "large-text-131072",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 12.872952007455751,
+    "p95_ms": 23.512520012445748
+  },
+  {
+    "run": "baseline-2",
+    "case": "early-image-131072",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 12.717021978460252,
+    "p95_ms": 251.86650099931285
+  },
+  {
+    "run": "baseline-2",
+    "case": "early-image-131072",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 9.286889020586386,
+    "p95_ms": 18.207746994448826
+  },
+  {
+    "run": "baseline-2",
+    "case": "large-text-524288",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 1099.3412480165716,
+    "p95_ms": 1315.8335839980282
+  },
+  {
+    "run": "baseline-2",
+    "case": "large-text-524288",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 22.190510004293174,
+    "p95_ms": 25.306163006462157
+  },
+  {
+    "run": "baseline-2",
+    "case": "early-image-524288",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 20.012594002764672,
+    "p95_ms": 20.736462000058964
+  },
+  {
+    "run": "baseline-2",
+    "case": "early-image-524288",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 16.023978998418897,
+    "p95_ms": 22.153249999973923
+  },
+  {
+    "run": "baseline-2",
+    "case": "large-text-1048576",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 1586.1504669883288,
+    "p95_ms": 1791.3714890019037
+  },
+  {
+    "run": "baseline-2",
+    "case": "large-text-1048576",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 24.34373999130912,
+    "p95_ms": 24.9724050227087
+  },
+  {
+    "run": "baseline-2",
+    "case": "early-image-1048576",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 42.46611599228345,
+    "p95_ms": 60.12637499952689
+  },
+  {
+    "run": "baseline-2",
+    "case": "early-image-1048576",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 18.207879998954013,
+    "p95_ms": 24.352794978767633
+  },
+  {
+    "run": "baseline-2",
+    "case": "early-image-8388480",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 367.6232759898994,
+    "p95_ms": 409.62996799498796
+  },
+  {
+    "run": "baseline-2",
+    "case": "early-image-8388480",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 191.04792398866266,
+    "p95_ms": 214.99633899657056
+  },
+  {
+    "run": "baseline-2",
+    "case": "late-image",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 9.195129008730873,
+    "p95_ms": 9.279026999138296
+  },
+  {
+    "run": "baseline-2",
+    "case": "late-image",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 5.952423991402611,
+    "p95_ms": 7.100260991137475
+  },
+  {
+    "run": "baseline-2",
+    "case": "openai-large-schema",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 800.0142809760291,
+    "p95_ms": 1124.2035040049814
+  },
+  {
+    "run": "baseline-2",
+    "case": "openai-large-schema",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 11.540089006302878,
+    "p95_ms": 14.699546998599544
+  },
+  {
+    "run": "baseline-2",
+    "case": "anthropic-tool-first",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 5.726399016566575,
+    "p95_ms": 6.153285008622333
+  },
+  {
+    "run": "baseline-2",
+    "case": "anthropic-tool-first",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 7.594757014885545,
+    "p95_ms": 12.817503011319786
+  },
+  {
+    "run": "baseline-2",
+    "case": "anthropic-ignores-large-schema",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 15.801472996827215,
+    "p95_ms": 28.03919999860227
+  },
+  {
+    "run": "baseline-2",
+    "case": "anthropic-ignores-large-schema",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 12.279220012715086,
+    "p95_ms": 13.852664997102693
+  },
+  {
+    "run": "baseline-2",
+    "case": "missing-both",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 4.891400982160121,
+    "p95_ms": 5.499102990143001
+  },
+  {
+    "run": "baseline-2",
+    "case": "missing-both",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 6.162744975881651,
+    "p95_ms": 6.558056978974491
+  },
+  {
+    "run": "baseline-2",
+    "case": "null-fields",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 4.789555008755997,
+    "p95_ms": 6.645646004471928
+  },
+  {
+    "run": "baseline-2",
+    "case": "null-fields",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 5.739857006119564,
+    "p95_ms": 7.260634010890499
+  },
+  {
+    "run": "baseline-2",
+    "case": "short-allowed",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 8.335652993991971,
+    "p95_ms": 9.211290016537532
+  },
+  {
+    "run": "baseline-2",
+    "case": "short-allowed",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 6.083582004066557,
+    "p95_ms": 6.318664003629237
+  },
+  {
+    "run": "baseline-2",
+    "case": "over-limit",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 10.726594016887248,
+    "p95_ms": 11.26128900796175
+  },
+  {
+    "run": "baseline-2",
+    "case": "over-limit",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 4.936204000841826,
+    "p95_ms": 7.0629479887429625
+  },
+  {
+    "run": "fixed-2",
+    "case": "empty",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 9.033447015099227,
+    "p95_ms": 9.06930401106365
+  },
+  {
+    "run": "fixed-2",
+    "case": "empty",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 6.8786669871769845,
+    "p95_ms": 7.842735009035096
+  },
+  {
+    "run": "fixed-2",
+    "case": "plain-2",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 11.495413986267522,
+    "p95_ms": 12.330728000961244
+  },
+  {
+    "run": "fixed-2",
+    "case": "plain-2",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 4.928952985210344,
+    "p95_ms": 7.220319006592035
+  },
+  {
+    "run": "fixed-2",
+    "case": "plain-16",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 22.745055000996217,
+    "p95_ms": 24.099761008983478
+  },
+  {
+    "run": "fixed-2",
+    "case": "plain-16",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 5.339889001334086,
+    "p95_ms": 7.087958016199991
+  },
+  {
+    "run": "fixed-2",
+    "case": "plain-48",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 105.39423799491487,
+    "p95_ms": 108.35035101627
+  },
+  {
+    "run": "fixed-2",
+    "case": "plain-48",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 5.469499999890104,
+    "p95_ms": 6.189615000039339
+  },
+  {
+    "run": "fixed-2",
+    "case": "openai-system-last",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 9.730958990985528,
+    "p95_ms": 9.8959669994656
+  },
+  {
+    "run": "fixed-2",
+    "case": "openai-system-last",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 5.609996005659923,
+    "p95_ms": 9.135371976299211
+  },
+  {
+    "run": "fixed-2",
+    "case": "anthropic-system-first",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 7.633000990608707,
+    "p95_ms": 8.354538003914058
+  },
+  {
+    "run": "fixed-2",
+    "case": "anthropic-system-first",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 6.430317007470876,
+    "p95_ms": 7.266468019224703
+  },
+  {
+    "run": "fixed-2",
+    "case": "openai-tools-schema",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 6.2346069898922,
+    "p95_ms": 8.406517998082563
+  },
+  {
+    "run": "fixed-2",
+    "case": "openai-tools-schema",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 4.281848989194259,
+    "p95_ms": 6.361021019984037
+  },
+  {
+    "run": "fixed-2",
+    "case": "anthropic-all-blocks",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 5.5175210000015795,
+    "p95_ms": 7.274033996509388
+  },
+  {
+    "run": "fixed-2",
+    "case": "anthropic-all-blocks",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 5.505139997694641,
+    "p95_ms": 5.883295001694933
+  },
+  {
+    "run": "fixed-2",
+    "case": "anthropic-tool-result-string",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 5.0955130136571825,
+    "p95_ms": 6.988812994677573
+  },
+  {
+    "run": "fixed-2",
+    "case": "anthropic-tool-result-string",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 4.684579005697742,
+    "p95_ms": 5.257846001768485
+  },
+  {
+    "run": "fixed-2",
+    "case": "openai-image",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 5.219110025791451,
+    "p95_ms": 5.578024021815509
+  },
+  {
+    "run": "fixed-2",
+    "case": "openai-image",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 5.042060016421601,
+    "p95_ms": 5.156024999450892
+  },
+  {
+    "run": "fixed-2",
+    "case": "anthropic-document-binary",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 5.4639329900965095,
+    "p95_ms": 6.019257998559624
+  },
+  {
+    "run": "fixed-2",
+    "case": "anthropic-document-binary",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 5.984932009596378,
+    "p95_ms": 9.50740699772723
+  },
+  {
+    "run": "fixed-2",
+    "case": "anthropic-nested-image",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 8.45996499992907,
+    "p95_ms": 8.85705099790357
+  },
+  {
+    "run": "fixed-2",
+    "case": "anthropic-nested-image",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 5.882178986212239,
+    "p95_ms": 7.2084880084730685
+  },
+  {
+    "run": "fixed-2",
+    "case": "image-then-later-anthropic-tool",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 7.084276992827654,
+    "p95_ms": 8.228955994127318
+  },
+  {
+    "run": "fixed-2",
+    "case": "image-then-later-anthropic-tool",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 6.966170010855421,
+    "p95_ms": 6.999464996624738
+  },
+  {
+    "run": "fixed-2",
+    "case": "anthropic-server-tool",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 10.644647001754493,
+    "p95_ms": 11.162013979628682
+  },
+  {
+    "run": "fixed-2",
+    "case": "anthropic-server-tool",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 5.5632200092077255,
+    "p95_ms": 7.174935017246753
+  },
+  {
+    "run": "fixed-2",
+    "case": "large-text-35840",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 68.97592500899918,
+    "p95_ms": 512.1789620025083
+  },
+  {
+    "run": "fixed-2",
+    "case": "large-text-35840",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 5.051357991760597,
+    "p95_ms": 10.043160000350326
+  },
+  {
+    "run": "fixed-2",
+    "case": "early-image-35840",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 5.683183000655845,
+    "p95_ms": 7.182525005191565
+  },
+  {
+    "run": "fixed-2",
+    "case": "early-image-35840",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 4.935208009555936,
+    "p95_ms": 5.50831900909543
+  },
+  {
+    "run": "fixed-2",
+    "case": "large-text-131072",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 168.74800898949616,
+    "p95_ms": 186.31770700449124
+  },
+  {
+    "run": "fixed-2",
+    "case": "large-text-131072",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 8.114369993563741,
+    "p95_ms": 8.379131992114708
+  },
+  {
+    "run": "fixed-2",
+    "case": "early-image-131072",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 10.352685989346355,
+    "p95_ms": 18.609919992741197
+  },
+  {
+    "run": "fixed-2",
+    "case": "early-image-131072",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 5.831434013089165,
+    "p95_ms": 6.569338991539553
+  },
+  {
+    "run": "fixed-2",
+    "case": "large-text-524288",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 659.2024730052799,
+    "p95_ms": 742.7829710068181
+  },
+  {
+    "run": "fixed-2",
+    "case": "large-text-524288",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 9.49487101752311,
+    "p95_ms": 9.654825989855453
+  },
+  {
+    "run": "fixed-2",
+    "case": "early-image-524288",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 16.354235995095223,
+    "p95_ms": 31.97489498415962
+  },
+  {
+    "run": "fixed-2",
+    "case": "early-image-524288",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 10.96032201894559,
+    "p95_ms": 15.99734098999761
+  },
+  {
+    "run": "fixed-2",
+    "case": "large-text-1048576",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 1427.5706129847094,
+    "p95_ms": 3857.731903990498
+  },
+  {
+    "run": "fixed-2",
+    "case": "large-text-1048576",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 20.487606001552194,
+    "p95_ms": 23.491505009587854
+  },
+  {
+    "run": "fixed-2",
+    "case": "early-image-1048576",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 40.33030799473636,
+    "p95_ms": 75.5178139952477
+  },
+  {
+    "run": "fixed-2",
+    "case": "early-image-1048576",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 23.462076991563663,
+    "p95_ms": 31.30778099875897
+  },
+  {
+    "run": "fixed-2",
+    "case": "early-image-8388480",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 300.0000090105459,
+    "p95_ms": 404.59854700020514
+  },
+  {
+    "run": "fixed-2",
+    "case": "early-image-8388480",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 174.38175698043779,
+    "p95_ms": 193.94026501686312
+  },
+  {
+    "run": "fixed-2",
+    "case": "late-image",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 6.812484993133694,
+    "p95_ms": 7.680774986511096
+  },
+  {
+    "run": "fixed-2",
+    "case": "late-image",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 4.696295014582574,
+    "p95_ms": 6.2851569964550436
+  },
+  {
+    "run": "fixed-2",
+    "case": "openai-large-schema",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 702.8279550140724,
+    "p95_ms": 1022.5839790073223
+  },
+  {
+    "run": "fixed-2",
+    "case": "openai-large-schema",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 13.790762983262539,
+    "p95_ms": 15.199677989585325
+  },
+  {
+    "run": "fixed-2",
+    "case": "anthropic-tool-first",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 6.694345996947959,
+    "p95_ms": 9.423699986655265
+  },
+  {
+    "run": "fixed-2",
+    "case": "anthropic-tool-first",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 5.119637004099786,
+    "p95_ms": 5.877423012861982
+  },
+  {
+    "run": "fixed-2",
+    "case": "anthropic-ignores-large-schema",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 13.097324001137167,
+    "p95_ms": 22.949955018702894
+  },
+  {
+    "run": "fixed-2",
+    "case": "anthropic-ignores-large-schema",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 11.506113020004705,
+    "p95_ms": 11.864025000249967
+  },
+  {
+    "run": "fixed-2",
+    "case": "missing-both",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 6.062861997634172,
+    "p95_ms": 6.891021010233089
+  },
+  {
+    "run": "fixed-2",
+    "case": "missing-both",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 5.0236620008945465,
+    "p95_ms": 7.124728988856077
+  },
+  {
+    "run": "fixed-2",
+    "case": "null-fields",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 5.82126498920843,
+    "p95_ms": 7.431773003190756
+  },
+  {
+    "run": "fixed-2",
+    "case": "null-fields",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 4.877522005699575,
+    "p95_ms": 6.011593999573961
+  },
+  {
+    "run": "fixed-2",
+    "case": "short-allowed",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 5.670537997502834,
+    "p95_ms": 7.590747001813725
+  },
+  {
+    "run": "fixed-2",
+    "case": "short-allowed",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 3.6845779977738857,
+    "p95_ms": 4.519423993770033
+  },
+  {
+    "run": "fixed-2",
+    "case": "over-limit",
+    "route": "plugin",
+    "samples": 3,
+    "p50_ms": 8.495046000462025,
+    "p95_ms": 10.559796006418765
+  },
+  {
+    "run": "fixed-2",
+    "case": "over-limit",
+    "route": "bypass",
+    "samples": 3,
+    "p50_ms": 4.011516983155161,
+    "p95_ms": 4.0380849968642
+  }
+]

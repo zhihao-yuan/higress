@@ -1,0 +1,951 @@
+[
+  {
+    "argv": [
+      "docker",
+      "run",
+      "-d",
+      "--name",
+      "higress-5573-c102b27079",
+      "--cpus",
+      "1",
+      "--memory",
+      "768m",
+      "-p",
+      "127.0.0.1::10000",
+      "-p",
+      "127.0.0.1::10001",
+      "-p",
+      "127.0.0.1::15000",
+      "-v",
+      "/Users/yuanzhihao/Documents/ChatGPT/PR/work/5573-extraction/evidence/runtime/baseline-2:/lab:ro",
+      "-v",
+      "/Users/yuanzhihao/Documents/ChatGPT/PR/work/5573-extraction/baseline.wasm:/plugin.wasm:ro",
+      "--entrypoint",
+      "/usr/local/bin/envoy",
+      "higress-registry.cn-hangzhou.cr.aliyuncs.com/higress/gateway@sha256:a82de493902012ce6b555ecb2244156f3c73824474d67549144a7efa334d0299",
+      "-c",
+      "/lab/envoy.json",
+      "--concurrency",
+      "1",
+      "--log-level",
+      "info",
+      "--file-flush-interval-msec",
+      "100"
+    ],
+    "code": 0,
+    "stdout": "6432c39d42f9b1351607873376a9b295b56ea90f5acda7965095623e4d838a1c\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "port",
+      "higress-5573-c102b27079",
+      "10000/tcp"
+    ],
+    "code": 0,
+    "stdout": "127.0.0.1:50074\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "port",
+      "higress-5573-c102b27079",
+      "10001/tcp"
+    ],
+    "code": 0,
+    "stdout": "127.0.0.1:50072\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "port",
+      "higress-5573-c102b27079",
+      "15000/tcp"
+    ],
+    "code": 0,
+    "stdout": "127.0.0.1:50073\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "457314304\n458760192\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "457273344\n458956800\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "457109504\n458956800\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "457158656\n458956800\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "457211904\n458956800\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "457199616\n458956800\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "457531392\n458964992\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "457289728\n458964992\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "463532032\n464732160\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "463802368\n464994304\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "464089088\n464998400\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "463564800\n464998400\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "463855616\n465014784\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "464019456\n465014784\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "464072704\n465260544\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "463851520\n465260544\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "463564800\n465268736\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "464515072\n466542592\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "465031168\n466542592\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "464732160\n466542592\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "464822272\n466542592\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "464801792\n466542592\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "464588800\n466542592\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "464789504\n466542592\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "464265216\n466542592\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "465195008\n466542592\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "464498688\n466542592\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "464830464\n466542592\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "464576512\n466542592\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "464551936\n466542592\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "475070464\n475983872\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "475181056\n476352512\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "475074560\n476753920\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "474775552\n476753920\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "513388544\n514600960\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "512651264\n514600960\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "515330048\n516513792\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "515526656\n516812800\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "672874496\n674025472\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "672829440\n674025472\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "676802560\n678502400\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "676802560\n678502400\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "803606528\n805359616\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "804356096\n805359616\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "804376576\n805359616\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "804061184\n805359616\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "802918400\n805642240\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "802226176\n805642240\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "802897920\n805642240\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "802906112\n805642240\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "804384768\n805642240\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "803913728\n805642240\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "804179968\n805642240\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "804171776\n805642240\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "803909632\n805642240\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "803917824\n805642240\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "804085760\n805642240\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "804188160\n805642240\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "803926016\n805642240\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "803934208\n805642240\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "804233216\n805642240\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "804003840\n805642240\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "803655680\n805642240\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "exec",
+      "higress-5573-c102b27079",
+      "cat",
+      "/sys/fs/cgroup/memory.current",
+      "/sys/fs/cgroup/memory.peak"
+    ],
+    "code": 0,
+    "stdout": "803913728\n805642240\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "ps",
+      "-a",
+      "--filter",
+      "name=^/higress-5573-c102b27079$",
+      "--format",
+      "{{.Names}}"
+    ],
+    "code": 0,
+    "stdout": "higress-5573-c102b27079\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "logs",
+      "higress-5573-c102b27079"
+    ],
+    "code": 0
+  },
+  {
+    "argv": [
+      "docker",
+      "rm",
+      "-f",
+      "higress-5573-c102b27079"
+    ],
+    "code": 0,
+    "stdout": "higress-5573-c102b27079\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "ps",
+      "-a",
+      "--filter",
+      "name=^/higress-5573-c102b27079$",
+      "--format",
+      "{{.Names}}"
+    ],
+    "code": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+]
