@@ -1,0 +1,796 @@
++ variant=fixed
++ sha=2eaabbc236a978caaaec21fd0e788f57f0ad5694
++ plugin=ai-prompt-template
++ mkdir /Users/yuanzhihao/Documents/ChatGPT/PR/work/5564-prompt-template/modules/fixed
++ git -C /Users/yuanzhihao/.codex/worktrees/higress-5564/higress archive 2eaabbc236a978caaaec21fd0e788f57f0ad5694 plugins/wasm-go/extensions/ai-prompt-template
++ tar -xf /Users/yuanzhihao/Documents/ChatGPT/PR/work/5564-prompt-template/modules/fixed.tar --strip-components=4 -C /Users/yuanzhihao/Documents/ChatGPT/PR/work/5564-prompt-template/modules/fixed
++ cd /Users/yuanzhihao/Documents/ChatGPT/PR/work/5564-prompt-template/modules/fixed
++ go version
+go version go1.24.4 darwin/amd64
++ GOOS=wasip1
++ GOARCH=wasm
++ go build -mod=readonly -buildvcs=false -trimpath -buildmode=c-shared -o /Users/yuanzhihao/Documents/ChatGPT/PR/work/5564-prompt-template/modules/fixed.wasm .
++ shasum -a 256 /Users/yuanzhihao/Documents/ChatGPT/PR/work/5564-prompt-template/modules/fixed.wasm
+822c85235476ba024d602ade546bcca19ee367d7ceb6f452ec136ac1b41dc8a2  /Users/yuanzhihao/Documents/ChatGPT/PR/work/5564-prompt-template/modules/fixed.wasm
++ '[' fixed '!=' formatter ']'
++ WASM_FILE_PATH=/Users/yuanzhihao/Documents/ChatGPT/PR/work/5564-prompt-template/modules/fixed.wasm
++ go test -mod=readonly -count=1 -v ./...
+=== RUN   TestParseConfig
+=== RUN   TestParseConfig/go
+=== RUN   TestParseConfig/go/basic_templates_config
+2026/12/24 20:37:50 [foreign call] funcname: get_log_level
+2026/12/24 20:37:50 [foreign call] param: 
+2026/12/24 20:37:50 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:37:50 [foreign call] funcname: get_log_level
+2026/12/24 20:37:50 [foreign call] param: 
+2026/12/24 20:37:50 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:37:50 [foreign call] funcname: get_log_level
+2026/12/24 20:37:50 [foreign call] param: 
+2026/12/24 20:37:50 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestParseConfig/go/single_template_config
+2026/12/24 20:37:50 [foreign call] funcname: get_log_level
+2026/12/24 20:37:50 [foreign call] param: 
+2026/12/24 20:37:50 proxy_info_log: [ai-prompt-template] [nil] [nil] "This is a {{adjective}} {{noun}}."
+2026/12/24 20:37:50 [foreign call] funcname: get_log_level
+2026/12/24 20:37:50 [foreign call] param: 
+2026/12/24 20:37:50 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestParseConfig/go/empty_templates_config
+2026/12/24 20:37:50 [foreign call] funcname: get_log_level
+2026/12/24 20:37:50 [foreign call] param: 
+2026/12/24 20:37:50 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestParseConfig/go/complex_templates_config
+2026/12/24 20:37:50 [foreign call] funcname: get_log_level
+2026/12/24 20:37:50 [foreign call] param: 
+2026/12/24 20:37:50 proxy_info_log: [ai-prompt-template] [nil] [nil] "Dear {{recipient}},\n\n{{greeting}}\n\n{{body}}\n\nBest regards,\n{{sender}}"
+2026/12/24 20:37:50 [foreign call] funcname: get_log_level
+2026/12/24 20:37:50 [foreign call] param: 
+2026/12/24 20:37:50 proxy_info_log: [ai-prompt-template] [nil] [nil] "Report: {{title}}\nDate: {{date}}\nAuthor: {{author}}\n\n{{content}}\n\nConclusion: {{conclusion}}"
+2026/12/24 20:37:50 [foreign call] funcname: get_log_level
+2026/12/24 20:37:50 [foreign call] param: 
+2026/12/24 20:37:50 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+--- PASS: TestParseConfig (0.00s)
+    --- PASS: TestParseConfig/go (0.00s)
+        --- PASS: TestParseConfig/go/basic_templates_config (0.00s)
+        --- PASS: TestParseConfig/go/single_template_config (0.00s)
+        --- PASS: TestParseConfig/go/empty_templates_config (0.00s)
+        --- PASS: TestParseConfig/go/complex_templates_config (0.00s)
+=== RUN   TestOnHttpRequestHeaders
+[WASM_PATH] Using environment variable WASM_FILE_PATH: /Users/yuanzhihao/Documents/ChatGPT/PR/work/5564-prompt-template/modules/fixed.wasm
+=== RUN   TestOnHttpRequestHeaders/go
+    test.go:158: go mode test start
+=== RUN   TestOnHttpRequestHeaders/go/template_enabled
+2026/12/24 20:37:50 [foreign call] funcname: get_log_level
+2026/12/24 20:37:50 [foreign call] param: 
+2026/12/24 20:37:50 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:37:50 [foreign call] funcname: get_log_level
+2026/12/24 20:37:50 [foreign call] param: 
+2026/12/24 20:37:50 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:37:50 [foreign call] funcname: get_log_level
+2026/12/24 20:37:50 [foreign call] param: 
+2026/12/24 20:37:50 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestOnHttpRequestHeaders/go/template_disabled
+2026/12/24 20:37:50 [foreign call] funcname: get_log_level
+2026/12/24 20:37:50 [foreign call] param: 
+2026/12/24 20:37:50 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:37:50 [foreign call] funcname: get_log_level
+2026/12/24 20:37:50 [foreign call] param: 
+2026/12/24 20:37:50 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:37:50 [foreign call] funcname: get_log_level
+2026/12/24 20:37:50 [foreign call] param: 
+2026/12/24 20:37:50 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestOnHttpRequestHeaders/go/no_template-enable_header
+2026/12/24 20:37:50 [foreign call] funcname: get_log_level
+2026/12/24 20:37:50 [foreign call] param: 
+2026/12/24 20:37:50 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:37:50 [foreign call] funcname: get_log_level
+2026/12/24 20:37:50 [foreign call] param: 
+2026/12/24 20:37:50 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:37:50 [foreign call] funcname: get_log_level
+2026/12/24 20:37:50 [foreign call] param: 
+2026/12/24 20:37:50 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== NAME  TestOnHttpRequestHeaders/go
+    test.go:162: go mode test end
+=== RUN   TestOnHttpRequestHeaders/wasm
+    test.go:166: wasm mode test start
+=== RUN   TestOnHttpRequestHeaders/wasm/template_enabled
+2026/12/24 20:37:54 [foreign call] funcname: get_log_level
+2026/12/24 20:37:54 [foreign call] param: 
+2026/12/24 20:37:54 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:37:54 [foreign call] funcname: get_log_level
+2026/12/24 20:37:54 [foreign call] param: 
+2026/12/24 20:37:54 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:37:54 [foreign call] funcname: get_log_level
+2026/12/24 20:37:54 [foreign call] param: 
+2026/12/24 20:37:54 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestOnHttpRequestHeaders/wasm/template_disabled
+2026/12/24 20:37:54 [foreign call] funcname: get_log_level
+2026/12/24 20:37:54 [foreign call] param: 
+2026/12/24 20:37:54 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:37:54 [foreign call] funcname: get_log_level
+2026/12/24 20:37:54 [foreign call] param: 
+2026/12/24 20:37:54 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:37:54 [foreign call] funcname: get_log_level
+2026/12/24 20:37:54 [foreign call] param: 
+2026/12/24 20:37:54 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestOnHttpRequestHeaders/wasm/no_template-enable_header
+2026/12/24 20:37:54 [foreign call] funcname: get_log_level
+2026/12/24 20:37:54 [foreign call] param: 
+2026/12/24 20:37:54 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:37:54 [foreign call] funcname: get_log_level
+2026/12/24 20:37:54 [foreign call] param: 
+2026/12/24 20:37:54 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:37:54 [foreign call] funcname: get_log_level
+2026/12/24 20:37:54 [foreign call] param: 
+2026/12/24 20:37:54 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== NAME  TestOnHttpRequestHeaders/wasm
+    test.go:177: wasm mode test end
+--- PASS: TestOnHttpRequestHeaders (4.25s)
+    --- PASS: TestOnHttpRequestHeaders/go (0.00s)
+        --- PASS: TestOnHttpRequestHeaders/go/template_enabled (0.00s)
+        --- PASS: TestOnHttpRequestHeaders/go/template_disabled (0.00s)
+        --- PASS: TestOnHttpRequestHeaders/go/no_template-enable_header (0.00s)
+    --- PASS: TestOnHttpRequestHeaders/wasm (4.25s)
+        --- PASS: TestOnHttpRequestHeaders/wasm/template_enabled (0.00s)
+        --- PASS: TestOnHttpRequestHeaders/wasm/template_disabled (0.00s)
+        --- PASS: TestOnHttpRequestHeaders/wasm/no_template-enable_header (0.00s)
+=== RUN   TestOnHttpRequestBody
+[WASM_PATH] Using environment variable WASM_FILE_PATH: /Users/yuanzhihao/Documents/ChatGPT/PR/work/5564-prompt-template/modules/fixed.wasm
+=== RUN   TestOnHttpRequestBody/go
+    test.go:158: go mode test start
+=== RUN   TestOnHttpRequestBody/go/basic_template_replacement
+2026/12/24 20:37:54 [foreign call] funcname: get_log_level
+2026/12/24 20:37:54 [foreign call] param: 
+2026/12/24 20:37:54 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:37:54 [foreign call] funcname: get_log_level
+2026/12/24 20:37:54 [foreign call] param: 
+2026/12/24 20:37:54 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:37:54 [foreign call] funcname: get_log_level
+2026/12/24 20:37:54 [foreign call] param: 
+2026/12/24 20:37:54 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestOnHttpRequestBody/go/complex_template_replacement
+2026/12/24 20:37:54 [foreign call] funcname: get_log_level
+2026/12/24 20:37:54 [foreign call] param: 
+2026/12/24 20:37:54 proxy_info_log: [ai-prompt-template] [nil] [nil] "Dear {{recipient}},\n\n{{greeting}}\n\n{{body}}\n\nBest regards,\n{{sender}}"
+2026/12/24 20:37:54 [foreign call] funcname: get_log_level
+2026/12/24 20:37:54 [foreign call] param: 
+2026/12/24 20:37:54 proxy_info_log: [ai-prompt-template] [nil] [nil] "Report: {{title}}\nDate: {{date}}\nAuthor: {{author}}\n\n{{content}}\n\nConclusion: {{conclusion}}"
+2026/12/24 20:37:54 [foreign call] funcname: get_log_level
+2026/12/24 20:37:54 [foreign call] param: 
+2026/12/24 20:37:54 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestOnHttpRequestBody/go/no_template_in_body
+2026/12/24 20:37:54 [foreign call] funcname: get_log_level
+2026/12/24 20:37:54 [foreign call] param: 
+2026/12/24 20:37:54 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:37:54 [foreign call] funcname: get_log_level
+2026/12/24 20:37:54 [foreign call] param: 
+2026/12/24 20:37:54 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:37:54 [foreign call] funcname: get_log_level
+2026/12/24 20:37:54 [foreign call] param: 
+2026/12/24 20:37:54 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestOnHttpRequestBody/go/no_properties_in_body
+2026/12/24 20:37:54 [foreign call] funcname: get_log_level
+2026/12/24 20:37:54 [foreign call] param: 
+2026/12/24 20:37:54 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:37:54 [foreign call] funcname: get_log_level
+2026/12/24 20:37:54 [foreign call] param: 
+2026/12/24 20:37:54 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:37:54 [foreign call] funcname: get_log_level
+2026/12/24 20:37:54 [foreign call] param: 
+2026/12/24 20:37:54 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestOnHttpRequestBody/go/partial_properties_replacement
+2026/12/24 20:37:54 [foreign call] funcname: get_log_level
+2026/12/24 20:37:54 [foreign call] param: 
+2026/12/24 20:37:54 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:37:54 [foreign call] funcname: get_log_level
+2026/12/24 20:37:54 [foreign call] param: 
+2026/12/24 20:37:54 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:37:54 [foreign call] funcname: get_log_level
+2026/12/24 20:37:54 [foreign call] param: 
+2026/12/24 20:37:54 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== NAME  TestOnHttpRequestBody/go
+    test.go:162: go mode test end
+=== RUN   TestOnHttpRequestBody/wasm
+    test.go:166: wasm mode test start
+=== RUN   TestOnHttpRequestBody/wasm/basic_template_replacement
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestOnHttpRequestBody/wasm/complex_template_replacement
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] "Dear {{recipient}},\n\n{{greeting}}\n\n{{body}}\n\nBest regards,\n{{sender}}"
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] "Report: {{title}}\nDate: {{date}}\nAuthor: {{author}}\n\n{{content}}\n\nConclusion: {{conclusion}}"
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestOnHttpRequestBody/wasm/no_template_in_body
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestOnHttpRequestBody/wasm/no_properties_in_body
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestOnHttpRequestBody/wasm/partial_properties_replacement
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== NAME  TestOnHttpRequestBody/wasm
+    test.go:177: wasm mode test end
+--- PASS: TestOnHttpRequestBody (4.32s)
+    --- PASS: TestOnHttpRequestBody/go (0.00s)
+        --- PASS: TestOnHttpRequestBody/go/basic_template_replacement (0.00s)
+        --- PASS: TestOnHttpRequestBody/go/complex_template_replacement (0.00s)
+        --- PASS: TestOnHttpRequestBody/go/no_template_in_body (0.00s)
+        --- PASS: TestOnHttpRequestBody/go/no_properties_in_body (0.00s)
+        --- PASS: TestOnHttpRequestBody/go/partial_properties_replacement (0.00s)
+    --- PASS: TestOnHttpRequestBody/wasm (4.32s)
+        --- PASS: TestOnHttpRequestBody/wasm/basic_template_replacement (0.00s)
+        --- PASS: TestOnHttpRequestBody/wasm/complex_template_replacement (0.00s)
+        --- PASS: TestOnHttpRequestBody/wasm/no_template_in_body (0.00s)
+        --- PASS: TestOnHttpRequestBody/wasm/no_properties_in_body (0.00s)
+        --- PASS: TestOnHttpRequestBody/wasm/partial_properties_replacement (0.00s)
+=== RUN   TestStructs
+=== RUN   TestStructs/AIPromptTemplateConfig_struct
+--- PASS: TestStructs (0.00s)
+    --- PASS: TestStructs/AIPromptTemplateConfig_struct (0.00s)
+=== RUN   TestTemplateReplacementLogic
+=== RUN   TestTemplateReplacementLogic/template_variable_replacement
+=== RUN   TestTemplateReplacementLogic/nested_variable_replacement
+--- PASS: TestTemplateReplacementLogic (0.00s)
+    --- PASS: TestTemplateReplacementLogic/template_variable_replacement (0.00s)
+    --- PASS: TestTemplateReplacementLogic/nested_variable_replacement (0.00s)
+=== RUN   TestTemplateLookup
+[WASM_PATH] Using environment variable WASM_FILE_PATH: /Users/yuanzhihao/Documents/ChatGPT/PR/work/5564-prompt-template/modules/fixed.wasm
+=== RUN   TestTemplateLookup/go
+    test.go:158: go mode test start
+=== RUN   TestTemplateLookup/go/known
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestTemplateLookup/go/known-null-properties
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestTemplateLookup/go/unknown
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_warn_log: [ai-prompt-template] [nil] [test-request-id-default] unknown prompt template "retired"
+=== RUN   TestTemplateLookup/go/unknown-null-properties
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_warn_log: [ai-prompt-template] [nil] [test-request-id-default] unknown prompt template "retired"
+=== RUN   TestTemplateLookup/go/empty-unconfigured
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_warn_log: [ai-prompt-template] [nil] [test-request-id-default] unknown prompt template ""
+=== RUN   TestTemplateLookup/go/null-unconfigured
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_warn_log: [ai-prompt-template] [nil] [test-request-id-default] unknown prompt template ""
+=== RUN   TestTemplateLookup/go/unknown-no-properties
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestTemplateLookup/go/empty-no-properties
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestTemplateLookup/go/null-no-properties
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestTemplateLookup/go/missing-template
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestTemplateLookup/go/ordinary-request
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestTemplateLookup/go/disabled
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestTemplateLookup/go/other-header-value
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_warn_log: [ai-prompt-template] [nil] [test-request-id-default] unknown prompt template "retired"
+=== RUN   TestTemplateLookup/go/explicitly-enabled
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_warn_log: [ai-prompt-template] [nil] [test-request-id-default] unknown prompt template "retired"
+=== RUN   TestTemplateLookup/go/object-unconfigured
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_warn_log: [ai-prompt-template] [nil] [test-request-id-default] unknown prompt template "{\"key\":\"retired\"}"
+=== RUN   TestTemplateLookup/go/array-unconfigured
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_warn_log: [ai-prompt-template] [nil] [test-request-id-default] unknown prompt template "[\"retired\"]"
+=== RUN   TestTemplateLookup/go/object-configured
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"empty key"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"object key"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"array key"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] 
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestTemplateLookup/go/array-configured
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"empty key"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"object key"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"array key"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] 
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestTemplateLookup/go/special-characters
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_warn_log: [ai-prompt-template] [nil] [test-request-id-default] unknown prompt template "quote\" slash\\ line\n雪"
+=== RUN   TestTemplateLookup/go/empty-key-configured
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"empty key"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"object key"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"array key"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] 
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestTemplateLookup/go/null-uses-empty-key
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"empty key"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"object key"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"array key"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] 
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestTemplateLookup/go/configured-empty-expansion
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"empty key"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"object key"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"array key"}
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] 
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestTemplateLookup/go/empty-template-table
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+2026/12/24 20:37:59 [foreign call] funcname: get_log_level
+2026/12/24 20:37:59 [foreign call] param: 
+2026/12/24 20:37:59 proxy_warn_log: [ai-prompt-template] [nil] [test-request-id-default] unknown prompt template "summary"
+=== NAME  TestTemplateLookup/go
+    test.go:162: go mode test end
+=== RUN   TestTemplateLookup/wasm
+    test.go:166: wasm mode test start
+=== RUN   TestTemplateLookup/wasm/known
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestTemplateLookup/wasm/known-null-properties
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestTemplateLookup/wasm/unknown
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_warn_log: [ai-prompt-template] [nil] [test-request-id-default] unknown prompt template "retired"
+=== RUN   TestTemplateLookup/wasm/unknown-null-properties
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_warn_log: [ai-prompt-template] [nil] [test-request-id-default] unknown prompt template "retired"
+=== RUN   TestTemplateLookup/wasm/empty-unconfigured
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_warn_log: [ai-prompt-template] [nil] [test-request-id-default] unknown prompt template ""
+=== RUN   TestTemplateLookup/wasm/null-unconfigured
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_warn_log: [ai-prompt-template] [nil] [test-request-id-default] unknown prompt template ""
+=== RUN   TestTemplateLookup/wasm/unknown-no-properties
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestTemplateLookup/wasm/empty-no-properties
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestTemplateLookup/wasm/null-no-properties
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestTemplateLookup/wasm/missing-template
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestTemplateLookup/wasm/ordinary-request
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestTemplateLookup/wasm/disabled
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestTemplateLookup/wasm/other-header-value
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_warn_log: [ai-prompt-template] [nil] [test-request-id-default] unknown prompt template "retired"
+=== RUN   TestTemplateLookup/wasm/explicitly-enabled
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_warn_log: [ai-prompt-template] [nil] [test-request-id-default] unknown prompt template "retired"
+=== RUN   TestTemplateLookup/wasm/object-unconfigured
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_warn_log: [ai-prompt-template] [nil] [test-request-id-default] unknown prompt template "{\"key\":\"retired\"}"
+=== RUN   TestTemplateLookup/wasm/array-unconfigured
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_warn_log: [ai-prompt-template] [nil] [test-request-id-default] unknown prompt template "[\"retired\"]"
+=== RUN   TestTemplateLookup/wasm/object-configured
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"empty key"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"object key"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"array key"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] 
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestTemplateLookup/wasm/array-configured
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"empty key"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"object key"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"array key"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] 
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestTemplateLookup/wasm/special-characters
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"Summary: {{topic}}"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_warn_log: [ai-prompt-template] [nil] [test-request-id-default] unknown prompt template "quote\" slash\\ line\n雪"
+=== RUN   TestTemplateLookup/wasm/empty-key-configured
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"empty key"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"object key"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"array key"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] 
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestTemplateLookup/wasm/null-uses-empty-key
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"empty key"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"object key"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"array key"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] 
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestTemplateLookup/wasm/configured-empty-expansion
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"empty key"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"object key"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] {"model":"fixture-chat","text":"array key"}
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] 
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestTemplateLookup/wasm/empty-template-table
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+2026/12/24 20:38:04 [foreign call] funcname: get_log_level
+2026/12/24 20:38:04 [foreign call] param: 
+2026/12/24 20:38:04 proxy_warn_log: [ai-prompt-template] [nil] [test-request-id-default] unknown prompt template "summary"
+=== NAME  TestTemplateLookup/wasm
+    test.go:177: wasm mode test end
+--- PASS: TestTemplateLookup (5.08s)
+    --- PASS: TestTemplateLookup/go (0.00s)
+        --- PASS: TestTemplateLookup/go/known (0.00s)
+        --- PASS: TestTemplateLookup/go/known-null-properties (0.00s)
+        --- PASS: TestTemplateLookup/go/unknown (0.00s)
+        --- PASS: TestTemplateLookup/go/unknown-null-properties (0.00s)
+        --- PASS: TestTemplateLookup/go/empty-unconfigured (0.00s)
+        --- PASS: TestTemplateLookup/go/null-unconfigured (0.00s)
+        --- PASS: TestTemplateLookup/go/unknown-no-properties (0.00s)
+        --- PASS: TestTemplateLookup/go/empty-no-properties (0.00s)
+        --- PASS: TestTemplateLookup/go/null-no-properties (0.00s)
+        --- PASS: TestTemplateLookup/go/missing-template (0.00s)
+        --- PASS: TestTemplateLookup/go/ordinary-request (0.00s)
+        --- PASS: TestTemplateLookup/go/disabled (0.00s)
+        --- PASS: TestTemplateLookup/go/other-header-value (0.00s)
+        --- PASS: TestTemplateLookup/go/explicitly-enabled (0.00s)
+        --- PASS: TestTemplateLookup/go/object-unconfigured (0.00s)
+        --- PASS: TestTemplateLookup/go/array-unconfigured (0.00s)
+        --- PASS: TestTemplateLookup/go/object-configured (0.00s)
+        --- PASS: TestTemplateLookup/go/array-configured (0.00s)
+        --- PASS: TestTemplateLookup/go/special-characters (0.00s)
+        --- PASS: TestTemplateLookup/go/empty-key-configured (0.00s)
+        --- PASS: TestTemplateLookup/go/null-uses-empty-key (0.00s)
+        --- PASS: TestTemplateLookup/go/configured-empty-expansion (0.00s)
+        --- PASS: TestTemplateLookup/go/empty-template-table (0.00s)
+    --- PASS: TestTemplateLookup/wasm (5.08s)
+        --- PASS: TestTemplateLookup/wasm/known (0.00s)
+        --- PASS: TestTemplateLookup/wasm/known-null-properties (0.00s)
+        --- PASS: TestTemplateLookup/wasm/unknown (0.00s)
+        --- PASS: TestTemplateLookup/wasm/unknown-null-properties (0.00s)
+        --- PASS: TestTemplateLookup/wasm/empty-unconfigured (0.00s)
+        --- PASS: TestTemplateLookup/wasm/null-unconfigured (0.00s)
+        --- PASS: TestTemplateLookup/wasm/unknown-no-properties (0.00s)
+        --- PASS: TestTemplateLookup/wasm/empty-no-properties (0.00s)
+        --- PASS: TestTemplateLookup/wasm/null-no-properties (0.00s)
+        --- PASS: TestTemplateLookup/wasm/missing-template (0.00s)
+        --- PASS: TestTemplateLookup/wasm/ordinary-request (0.00s)
+        --- PASS: TestTemplateLookup/wasm/disabled (0.00s)
+        --- PASS: TestTemplateLookup/wasm/other-header-value (0.00s)
+        --- PASS: TestTemplateLookup/wasm/explicitly-enabled (0.00s)
+        --- PASS: TestTemplateLookup/wasm/object-unconfigured (0.00s)
+        --- PASS: TestTemplateLookup/wasm/array-unconfigured (0.00s)
+        --- PASS: TestTemplateLookup/wasm/object-configured (0.00s)
+        --- PASS: TestTemplateLookup/wasm/array-configured (0.00s)
+        --- PASS: TestTemplateLookup/wasm/special-characters (0.00s)
+        --- PASS: TestTemplateLookup/wasm/empty-key-configured (0.00s)
+        --- PASS: TestTemplateLookup/wasm/null-uses-empty-key (0.00s)
+        --- PASS: TestTemplateLookup/wasm/configured-empty-expansion (0.00s)
+        --- PASS: TestTemplateLookup/wasm/empty-template-table (0.00s)
+PASS
+ok  	ai-prompt-template	13.693s
++ go vet -mod=readonly ./...

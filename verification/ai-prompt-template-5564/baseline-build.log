@@ -1,0 +1,271 @@
++ variant=baseline
++ sha=6bfed3cca17398308f2ffda19337a876aa5520af
++ plugin=ai-prompt-template
++ mkdir /Users/yuanzhihao/Documents/ChatGPT/PR/work/5564-prompt-template/modules/baseline
++ git -C /Users/yuanzhihao/.codex/worktrees/higress-5564/higress archive 6bfed3cca17398308f2ffda19337a876aa5520af plugins/wasm-go/extensions/ai-prompt-template
++ tar -xf /Users/yuanzhihao/Documents/ChatGPT/PR/work/5564-prompt-template/modules/baseline.tar --strip-components=4 -C /Users/yuanzhihao/Documents/ChatGPT/PR/work/5564-prompt-template/modules/baseline
++ cd /Users/yuanzhihao/Documents/ChatGPT/PR/work/5564-prompt-template/modules/baseline
++ go version
+go version go1.24.4 darwin/amd64
++ GOOS=wasip1
++ GOARCH=wasm
++ go build -mod=readonly -buildvcs=false -trimpath -buildmode=c-shared -o /Users/yuanzhihao/Documents/ChatGPT/PR/work/5564-prompt-template/modules/baseline.wasm .
++ shasum -a 256 /Users/yuanzhihao/Documents/ChatGPT/PR/work/5564-prompt-template/modules/baseline.wasm
+a0f468f82e9ca7acdad4c585a2cd6af3cdc503766c6c85d229ff167bae6c4a60  /Users/yuanzhihao/Documents/ChatGPT/PR/work/5564-prompt-template/modules/baseline.wasm
++ '[' baseline '!=' formatter ']'
++ WASM_FILE_PATH=/Users/yuanzhihao/Documents/ChatGPT/PR/work/5564-prompt-template/modules/baseline.wasm
++ go test -mod=readonly -count=1 -v ./...
+=== RUN   TestParseConfig
+=== RUN   TestParseConfig/go
+=== RUN   TestParseConfig/go/basic_templates_config
+2026/12/24 20:35:48 [foreign call] funcname: get_log_level
+2026/12/24 20:35:48 [foreign call] param: 
+2026/12/24 20:35:48 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:35:48 [foreign call] funcname: get_log_level
+2026/12/24 20:35:48 [foreign call] param: 
+2026/12/24 20:35:48 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:35:48 [foreign call] funcname: get_log_level
+2026/12/24 20:35:48 [foreign call] param: 
+2026/12/24 20:35:48 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestParseConfig/go/single_template_config
+2026/12/24 20:35:48 [foreign call] funcname: get_log_level
+2026/12/24 20:35:48 [foreign call] param: 
+2026/12/24 20:35:48 proxy_info_log: [ai-prompt-template] [nil] [nil] "This is a {{adjective}} {{noun}}."
+2026/12/24 20:35:48 [foreign call] funcname: get_log_level
+2026/12/24 20:35:48 [foreign call] param: 
+2026/12/24 20:35:48 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestParseConfig/go/empty_templates_config
+2026/12/24 20:35:48 [foreign call] funcname: get_log_level
+2026/12/24 20:35:48 [foreign call] param: 
+2026/12/24 20:35:48 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestParseConfig/go/complex_templates_config
+2026/12/24 20:35:48 [foreign call] funcname: get_log_level
+2026/12/24 20:35:48 [foreign call] param: 
+2026/12/24 20:35:48 proxy_info_log: [ai-prompt-template] [nil] [nil] "Dear {{recipient}},\n\n{{greeting}}\n\n{{body}}\n\nBest regards,\n{{sender}}"
+2026/12/24 20:35:48 [foreign call] funcname: get_log_level
+2026/12/24 20:35:48 [foreign call] param: 
+2026/12/24 20:35:48 proxy_info_log: [ai-prompt-template] [nil] [nil] "Report: {{title}}\nDate: {{date}}\nAuthor: {{author}}\n\n{{content}}\n\nConclusion: {{conclusion}}"
+2026/12/24 20:35:48 [foreign call] funcname: get_log_level
+2026/12/24 20:35:48 [foreign call] param: 
+2026/12/24 20:35:48 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+--- PASS: TestParseConfig (0.00s)
+    --- PASS: TestParseConfig/go (0.00s)
+        --- PASS: TestParseConfig/go/basic_templates_config (0.00s)
+        --- PASS: TestParseConfig/go/single_template_config (0.00s)
+        --- PASS: TestParseConfig/go/empty_templates_config (0.00s)
+        --- PASS: TestParseConfig/go/complex_templates_config (0.00s)
+=== RUN   TestOnHttpRequestHeaders
+[WASM_PATH] Using environment variable WASM_FILE_PATH: /Users/yuanzhihao/Documents/ChatGPT/PR/work/5564-prompt-template/modules/baseline.wasm
+=== RUN   TestOnHttpRequestHeaders/go
+    test.go:158: go mode test start
+=== RUN   TestOnHttpRequestHeaders/go/template_enabled
+2026/12/24 20:35:48 [foreign call] funcname: get_log_level
+2026/12/24 20:35:48 [foreign call] param: 
+2026/12/24 20:35:48 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:35:48 [foreign call] funcname: get_log_level
+2026/12/24 20:35:48 [foreign call] param: 
+2026/12/24 20:35:48 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:35:48 [foreign call] funcname: get_log_level
+2026/12/24 20:35:48 [foreign call] param: 
+2026/12/24 20:35:48 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestOnHttpRequestHeaders/go/template_disabled
+2026/12/24 20:35:48 [foreign call] funcname: get_log_level
+2026/12/24 20:35:48 [foreign call] param: 
+2026/12/24 20:35:48 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:35:48 [foreign call] funcname: get_log_level
+2026/12/24 20:35:48 [foreign call] param: 
+2026/12/24 20:35:48 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:35:48 [foreign call] funcname: get_log_level
+2026/12/24 20:35:48 [foreign call] param: 
+2026/12/24 20:35:48 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestOnHttpRequestHeaders/go/no_template-enable_header
+2026/12/24 20:35:48 [foreign call] funcname: get_log_level
+2026/12/24 20:35:48 [foreign call] param: 
+2026/12/24 20:35:48 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:35:48 [foreign call] funcname: get_log_level
+2026/12/24 20:35:48 [foreign call] param: 
+2026/12/24 20:35:48 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:35:48 [foreign call] funcname: get_log_level
+2026/12/24 20:35:48 [foreign call] param: 
+2026/12/24 20:35:48 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== NAME  TestOnHttpRequestHeaders/go
+    test.go:162: go mode test end
+=== RUN   TestOnHttpRequestHeaders/wasm
+    test.go:166: wasm mode test start
+=== RUN   TestOnHttpRequestHeaders/wasm/template_enabled
+2026/12/24 20:35:59 [foreign call] funcname: get_log_level
+2026/12/24 20:35:59 [foreign call] param: 
+2026/12/24 20:35:59 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:35:59 [foreign call] funcname: get_log_level
+2026/12/24 20:35:59 [foreign call] param: 
+2026/12/24 20:35:59 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:35:59 [foreign call] funcname: get_log_level
+2026/12/24 20:35:59 [foreign call] param: 
+2026/12/24 20:35:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestOnHttpRequestHeaders/wasm/template_disabled
+2026/12/24 20:35:59 [foreign call] funcname: get_log_level
+2026/12/24 20:35:59 [foreign call] param: 
+2026/12/24 20:35:59 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:35:59 [foreign call] funcname: get_log_level
+2026/12/24 20:35:59 [foreign call] param: 
+2026/12/24 20:35:59 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:35:59 [foreign call] funcname: get_log_level
+2026/12/24 20:35:59 [foreign call] param: 
+2026/12/24 20:35:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestOnHttpRequestHeaders/wasm/no_template-enable_header
+2026/12/24 20:35:59 [foreign call] funcname: get_log_level
+2026/12/24 20:35:59 [foreign call] param: 
+2026/12/24 20:35:59 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:35:59 [foreign call] funcname: get_log_level
+2026/12/24 20:35:59 [foreign call] param: 
+2026/12/24 20:35:59 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:35:59 [foreign call] funcname: get_log_level
+2026/12/24 20:35:59 [foreign call] param: 
+2026/12/24 20:35:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== NAME  TestOnHttpRequestHeaders/wasm
+    test.go:177: wasm mode test end
+--- PASS: TestOnHttpRequestHeaders (11.00s)
+    --- PASS: TestOnHttpRequestHeaders/go (0.00s)
+        --- PASS: TestOnHttpRequestHeaders/go/template_enabled (0.00s)
+        --- PASS: TestOnHttpRequestHeaders/go/template_disabled (0.00s)
+        --- PASS: TestOnHttpRequestHeaders/go/no_template-enable_header (0.00s)
+    --- PASS: TestOnHttpRequestHeaders/wasm (11.00s)
+        --- PASS: TestOnHttpRequestHeaders/wasm/template_enabled (0.00s)
+        --- PASS: TestOnHttpRequestHeaders/wasm/template_disabled (0.00s)
+        --- PASS: TestOnHttpRequestHeaders/wasm/no_template-enable_header (0.00s)
+=== RUN   TestOnHttpRequestBody
+[WASM_PATH] Using environment variable WASM_FILE_PATH: /Users/yuanzhihao/Documents/ChatGPT/PR/work/5564-prompt-template/modules/baseline.wasm
+=== RUN   TestOnHttpRequestBody/go
+    test.go:158: go mode test start
+=== RUN   TestOnHttpRequestBody/go/basic_template_replacement
+2026/12/24 20:35:59 [foreign call] funcname: get_log_level
+2026/12/24 20:35:59 [foreign call] param: 
+2026/12/24 20:35:59 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:35:59 [foreign call] funcname: get_log_level
+2026/12/24 20:35:59 [foreign call] param: 
+2026/12/24 20:35:59 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:35:59 [foreign call] funcname: get_log_level
+2026/12/24 20:35:59 [foreign call] param: 
+2026/12/24 20:35:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestOnHttpRequestBody/go/complex_template_replacement
+2026/12/24 20:35:59 [foreign call] funcname: get_log_level
+2026/12/24 20:35:59 [foreign call] param: 
+2026/12/24 20:35:59 proxy_info_log: [ai-prompt-template] [nil] [nil] "Dear {{recipient}},\n\n{{greeting}}\n\n{{body}}\n\nBest regards,\n{{sender}}"
+2026/12/24 20:35:59 [foreign call] funcname: get_log_level
+2026/12/24 20:35:59 [foreign call] param: 
+2026/12/24 20:35:59 proxy_info_log: [ai-prompt-template] [nil] [nil] "Report: {{title}}\nDate: {{date}}\nAuthor: {{author}}\n\n{{content}}\n\nConclusion: {{conclusion}}"
+2026/12/24 20:35:59 [foreign call] funcname: get_log_level
+2026/12/24 20:35:59 [foreign call] param: 
+2026/12/24 20:35:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestOnHttpRequestBody/go/no_template_in_body
+2026/12/24 20:35:59 [foreign call] funcname: get_log_level
+2026/12/24 20:35:59 [foreign call] param: 
+2026/12/24 20:35:59 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:35:59 [foreign call] funcname: get_log_level
+2026/12/24 20:35:59 [foreign call] param: 
+2026/12/24 20:35:59 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:35:59 [foreign call] funcname: get_log_level
+2026/12/24 20:35:59 [foreign call] param: 
+2026/12/24 20:35:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestOnHttpRequestBody/go/no_properties_in_body
+2026/12/24 20:35:59 [foreign call] funcname: get_log_level
+2026/12/24 20:35:59 [foreign call] param: 
+2026/12/24 20:35:59 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:35:59 [foreign call] funcname: get_log_level
+2026/12/24 20:35:59 [foreign call] param: 
+2026/12/24 20:35:59 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:35:59 [foreign call] funcname: get_log_level
+2026/12/24 20:35:59 [foreign call] param: 
+2026/12/24 20:35:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestOnHttpRequestBody/go/partial_properties_replacement
+2026/12/24 20:35:59 [foreign call] funcname: get_log_level
+2026/12/24 20:35:59 [foreign call] param: 
+2026/12/24 20:35:59 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:35:59 [foreign call] funcname: get_log_level
+2026/12/24 20:35:59 [foreign call] param: 
+2026/12/24 20:35:59 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:35:59 [foreign call] funcname: get_log_level
+2026/12/24 20:35:59 [foreign call] param: 
+2026/12/24 20:35:59 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== NAME  TestOnHttpRequestBody/go
+    test.go:162: go mode test end
+=== RUN   TestOnHttpRequestBody/wasm
+    test.go:166: wasm mode test start
+=== RUN   TestOnHttpRequestBody/wasm/basic_template_replacement
+2026/12/24 20:36:05 [foreign call] funcname: get_log_level
+2026/12/24 20:36:05 [foreign call] param: 
+2026/12/24 20:36:05 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:36:05 [foreign call] funcname: get_log_level
+2026/12/24 20:36:05 [foreign call] param: 
+2026/12/24 20:36:05 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:36:05 [foreign call] funcname: get_log_level
+2026/12/24 20:36:05 [foreign call] param: 
+2026/12/24 20:36:05 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestOnHttpRequestBody/wasm/complex_template_replacement
+2026/12/24 20:36:05 [foreign call] funcname: get_log_level
+2026/12/24 20:36:05 [foreign call] param: 
+2026/12/24 20:36:05 proxy_info_log: [ai-prompt-template] [nil] [nil] "Dear {{recipient}},\n\n{{greeting}}\n\n{{body}}\n\nBest regards,\n{{sender}}"
+2026/12/24 20:36:05 [foreign call] funcname: get_log_level
+2026/12/24 20:36:05 [foreign call] param: 
+2026/12/24 20:36:05 proxy_info_log: [ai-prompt-template] [nil] [nil] "Report: {{title}}\nDate: {{date}}\nAuthor: {{author}}\n\n{{content}}\n\nConclusion: {{conclusion}}"
+2026/12/24 20:36:05 [foreign call] funcname: get_log_level
+2026/12/24 20:36:05 [foreign call] param: 
+2026/12/24 20:36:05 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestOnHttpRequestBody/wasm/no_template_in_body
+2026/12/24 20:36:05 [foreign call] funcname: get_log_level
+2026/12/24 20:36:05 [foreign call] param: 
+2026/12/24 20:36:05 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:36:05 [foreign call] funcname: get_log_level
+2026/12/24 20:36:05 [foreign call] param: 
+2026/12/24 20:36:05 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:36:05 [foreign call] funcname: get_log_level
+2026/12/24 20:36:05 [foreign call] param: 
+2026/12/24 20:36:05 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestOnHttpRequestBody/wasm/no_properties_in_body
+2026/12/24 20:36:05 [foreign call] funcname: get_log_level
+2026/12/24 20:36:05 [foreign call] param: 
+2026/12/24 20:36:05 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:36:05 [foreign call] funcname: get_log_level
+2026/12/24 20:36:05 [foreign call] param: 
+2026/12/24 20:36:05 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:36:05 [foreign call] funcname: get_log_level
+2026/12/24 20:36:05 [foreign call] param: 
+2026/12/24 20:36:05 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== RUN   TestOnHttpRequestBody/wasm/partial_properties_replacement
+2026/12/24 20:36:05 [foreign call] funcname: get_log_level
+2026/12/24 20:36:05 [foreign call] param: 
+2026/12/24 20:36:05 proxy_info_log: [ai-prompt-template] [nil] [nil] "Hello {{name}}, welcome to {{company}}!"
+2026/12/24 20:36:05 [foreign call] funcname: get_log_level
+2026/12/24 20:36:05 [foreign call] param: 
+2026/12/24 20:36:05 proxy_info_log: [ai-prompt-template] [nil] [nil] "Here is a summary of {{topic}}: {{content}}"
+2026/12/24 20:36:05 [foreign call] funcname: get_log_level
+2026/12/24 20:36:05 [foreign call] param: 
+2026/12/24 20:36:05 proxy_info_log: [ai-prompt-template] [nil] [nil] plugin start successfully
+=== NAME  TestOnHttpRequestBody/wasm
+    test.go:177: wasm mode test end
+--- PASS: TestOnHttpRequestBody (6.48s)
+    --- PASS: TestOnHttpRequestBody/go (0.00s)
+        --- PASS: TestOnHttpRequestBody/go/basic_template_replacement (0.00s)
+        --- PASS: TestOnHttpRequestBody/go/complex_template_replacement (0.00s)
+        --- PASS: TestOnHttpRequestBody/go/no_template_in_body (0.00s)
+        --- PASS: TestOnHttpRequestBody/go/no_properties_in_body (0.00s)
+        --- PASS: TestOnHttpRequestBody/go/partial_properties_replacement (0.00s)
+    --- PASS: TestOnHttpRequestBody/wasm (6.48s)
+        --- PASS: TestOnHttpRequestBody/wasm/basic_template_replacement (0.00s)
+        --- PASS: TestOnHttpRequestBody/wasm/complex_template_replacement (0.00s)
+        --- PASS: TestOnHttpRequestBody/wasm/no_template_in_body (0.00s)
+        --- PASS: TestOnHttpRequestBody/wasm/no_properties_in_body (0.00s)
+        --- PASS: TestOnHttpRequestBody/wasm/partial_properties_replacement (0.00s)
+=== RUN   TestStructs
+=== RUN   TestStructs/AIPromptTemplateConfig_struct
+--- PASS: TestStructs (0.00s)
+    --- PASS: TestStructs/AIPromptTemplateConfig_struct (0.00s)
+=== RUN   TestTemplateReplacementLogic
+=== RUN   TestTemplateReplacementLogic/template_variable_replacement
+=== RUN   TestTemplateReplacementLogic/nested_variable_replacement
+--- PASS: TestTemplateReplacementLogic (0.00s)
+    --- PASS: TestTemplateReplacementLogic/template_variable_replacement (0.00s)
+    --- PASS: TestTemplateReplacementLogic/nested_variable_replacement (0.00s)
+PASS
+ok  	ai-prompt-template	17.586s
++ go vet -mod=readonly ./...

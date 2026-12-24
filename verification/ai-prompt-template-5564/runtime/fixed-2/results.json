@@ -1,0 +1,2071 @@
+[
+  {
+    "id": "default-known",
+    "request_id": "284983dc-9fa9-5784-bfd0-aba8e949bba9",
+    "case": "known",
+    "route": "default",
+    "status": 200,
+    "request": "{\"template\":\"summary\",\"properties\":{\"topic\":\"status\"}}",
+    "request_sha256": "8cfc1f205a0a3c196493e82dfabfd1bc5d8118e5ad449873fc1db2b106c8f66f",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "default-known",
+      "x-request-id": "284983dc-9fa9-5784-bfd0-aba8e949bba9"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"model\":\"fixture-chat\",\"text\":\"Summary: status\"}",
+    "upstream_count": 1,
+    "upstream_sha256": "04f7fb10b3e1ccc8c938cffb43000232c99c2d65ce17d0d11af85e704bec3976",
+    "metric_before": {
+      "value": 0,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 0"
+      ]
+    },
+    "metric_after": {
+      "value": 0,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 0"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "bypass-known",
+    "request_id": "24aabff4-f1b3-5bb2-887a-e213bbdf5e0b",
+    "case": "known",
+    "route": "bypass",
+    "status": 200,
+    "request": "{\"template\":\"summary\",\"properties\":{\"topic\":\"status\"}}",
+    "request_sha256": "8cfc1f205a0a3c196493e82dfabfd1bc5d8118e5ad449873fc1db2b106c8f66f",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "bypass-known",
+      "x-request-id": "24aabff4-f1b3-5bb2-887a-e213bbdf5e0b"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"template\":\"summary\",\"properties\":{\"topic\":\"status\"}}",
+    "upstream_count": 1,
+    "upstream_sha256": "8cfc1f205a0a3c196493e82dfabfd1bc5d8118e5ad449873fc1db2b106c8f66f",
+    "metric_before": {
+      "value": 0,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 0"
+      ]
+    },
+    "metric_after": {
+      "value": 0,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 0"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "default-known-null-properties",
+    "request_id": "60e4fd01-d81f-5101-bc73-d31bf3e3dd61",
+    "case": "known-null-properties",
+    "route": "default",
+    "status": 200,
+    "request": "{\"template\":\"summary\",\"properties\":null}",
+    "request_sha256": "cc0e79fe0e7a1c3c27178a24fb1e47dae753ac83ae057dfe043682edee7ac853",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "default-known-null-properties",
+      "x-request-id": "60e4fd01-d81f-5101-bc73-d31bf3e3dd61"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"model\":\"fixture-chat\",\"text\":\"Summary: {{topic}}\"}",
+    "upstream_count": 1,
+    "upstream_sha256": "89a894b9ceddda2f75a596ad5dc131f68381b349d0579bac561bc740d2af8764",
+    "metric_before": {
+      "value": 0,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 0"
+      ]
+    },
+    "metric_after": {
+      "value": 0,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 0"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "bypass-known-null-properties",
+    "request_id": "53681647-6d83-5aef-86b2-c180197c8543",
+    "case": "known-null-properties",
+    "route": "bypass",
+    "status": 200,
+    "request": "{\"template\":\"summary\",\"properties\":null}",
+    "request_sha256": "cc0e79fe0e7a1c3c27178a24fb1e47dae753ac83ae057dfe043682edee7ac853",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "bypass-known-null-properties",
+      "x-request-id": "53681647-6d83-5aef-86b2-c180197c8543"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"template\":\"summary\",\"properties\":null}",
+    "upstream_count": 1,
+    "upstream_sha256": "cc0e79fe0e7a1c3c27178a24fb1e47dae753ac83ae057dfe043682edee7ac853",
+    "metric_before": {
+      "value": 0,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 0"
+      ]
+    },
+    "metric_after": {
+      "value": 0,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 0"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "default-unknown",
+    "request_id": "b94e6e8a-a4b8-554c-8337-1fef3fbf7673",
+    "case": "unknown",
+    "route": "default",
+    "status": 400,
+    "request": "{\"template\":\"retired\",\"properties\":{}}",
+    "request_sha256": "c7a8acb7c04c4c9278d1c616ca16c9d5c6cc49ef32266d1bfd68411bc865ea3d",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "default-unknown",
+      "x-request-id": "b94e6e8a-a4b8-554c-8337-1fef3fbf7673"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "138"
+    },
+    "reply": "{\"error\":{\"message\":\"The gateway could not find the requested prompt template.\",\"type\":\"invalid_request_error\",\"code\":\"unknown_template\"}}",
+    "reply_sha256": "7246169ab4f15504f6630f6443e108bc3ef91648a700d3e6a843886595b80891",
+    "upstream": null,
+    "upstream_count": 0,
+    "upstream_sha256": null,
+    "metric_before": {
+      "value": 0,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 0"
+      ]
+    },
+    "metric_after": {
+      "value": 1,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 1"
+      ]
+    },
+    "rejected_by_template": true,
+    "control": false,
+    "response_code_detail": "via_wasm::template-default::ai-prompt-template.unknown_template",
+    "originating_detail": "ai-prompt-template.unknown_template"
+  },
+  {
+    "id": "bypass-unknown",
+    "request_id": "53bb4a9e-694d-5282-9c5e-ba6af5bc24a3",
+    "case": "unknown",
+    "route": "bypass",
+    "status": 200,
+    "request": "{\"template\":\"retired\",\"properties\":{}}",
+    "request_sha256": "c7a8acb7c04c4c9278d1c616ca16c9d5c6cc49ef32266d1bfd68411bc865ea3d",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "bypass-unknown",
+      "x-request-id": "53bb4a9e-694d-5282-9c5e-ba6af5bc24a3"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"template\":\"retired\",\"properties\":{}}",
+    "upstream_count": 1,
+    "upstream_sha256": "c7a8acb7c04c4c9278d1c616ca16c9d5c6cc49ef32266d1bfd68411bc865ea3d",
+    "metric_before": {
+      "value": 1,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 1"
+      ]
+    },
+    "metric_after": {
+      "value": 1,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 1"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "default-unknown-null-properties",
+    "request_id": "828822d5-0833-5323-b8cf-1d0ec1571051",
+    "case": "unknown-null-properties",
+    "route": "default",
+    "status": 400,
+    "request": "{\"template\":\"retired\",\"properties\":null}",
+    "request_sha256": "d051afeee16f692e391b119f4836a3963590df085a1a966d1221dead2486e4a4",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "default-unknown-null-properties",
+      "x-request-id": "828822d5-0833-5323-b8cf-1d0ec1571051"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "138"
+    },
+    "reply": "{\"error\":{\"message\":\"The gateway could not find the requested prompt template.\",\"type\":\"invalid_request_error\",\"code\":\"unknown_template\"}}",
+    "reply_sha256": "7246169ab4f15504f6630f6443e108bc3ef91648a700d3e6a843886595b80891",
+    "upstream": null,
+    "upstream_count": 0,
+    "upstream_sha256": null,
+    "metric_before": {
+      "value": 1,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 1"
+      ]
+    },
+    "metric_after": {
+      "value": 2,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 2"
+      ]
+    },
+    "rejected_by_template": true,
+    "control": false,
+    "response_code_detail": "via_wasm::template-default::ai-prompt-template.unknown_template",
+    "originating_detail": "ai-prompt-template.unknown_template"
+  },
+  {
+    "id": "bypass-unknown-null-properties",
+    "request_id": "b512ce1b-1ede-5383-b588-cc5b6b4af832",
+    "case": "unknown-null-properties",
+    "route": "bypass",
+    "status": 200,
+    "request": "{\"template\":\"retired\",\"properties\":null}",
+    "request_sha256": "d051afeee16f692e391b119f4836a3963590df085a1a966d1221dead2486e4a4",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "bypass-unknown-null-properties",
+      "x-request-id": "b512ce1b-1ede-5383-b588-cc5b6b4af832"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"template\":\"retired\",\"properties\":null}",
+    "upstream_count": 1,
+    "upstream_sha256": "d051afeee16f692e391b119f4836a3963590df085a1a966d1221dead2486e4a4",
+    "metric_before": {
+      "value": 2,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 2"
+      ]
+    },
+    "metric_after": {
+      "value": 2,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 2"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "default-empty-unconfigured",
+    "request_id": "56a4acf6-8b89-5e1e-8c86-081061f9f483",
+    "case": "empty-unconfigured",
+    "route": "default",
+    "status": 400,
+    "request": "{\"template\":\"\",\"properties\":{}}",
+    "request_sha256": "3cc5cd8630fd0de94db19fd0af8a1da86be3e65c50ca4a442e8f9bad9330564f",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "default-empty-unconfigured",
+      "x-request-id": "56a4acf6-8b89-5e1e-8c86-081061f9f483"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "138"
+    },
+    "reply": "{\"error\":{\"message\":\"The gateway could not find the requested prompt template.\",\"type\":\"invalid_request_error\",\"code\":\"unknown_template\"}}",
+    "reply_sha256": "7246169ab4f15504f6630f6443e108bc3ef91648a700d3e6a843886595b80891",
+    "upstream": null,
+    "upstream_count": 0,
+    "upstream_sha256": null,
+    "metric_before": {
+      "value": 2,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 2"
+      ]
+    },
+    "metric_after": {
+      "value": 3,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 3"
+      ]
+    },
+    "rejected_by_template": true,
+    "control": false,
+    "response_code_detail": "via_wasm::template-default::ai-prompt-template.unknown_template",
+    "originating_detail": "ai-prompt-template.unknown_template"
+  },
+  {
+    "id": "bypass-empty-unconfigured",
+    "request_id": "4ea9d8bc-844b-5c56-b202-81dc7f3c239f",
+    "case": "empty-unconfigured",
+    "route": "bypass",
+    "status": 200,
+    "request": "{\"template\":\"\",\"properties\":{}}",
+    "request_sha256": "3cc5cd8630fd0de94db19fd0af8a1da86be3e65c50ca4a442e8f9bad9330564f",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "bypass-empty-unconfigured",
+      "x-request-id": "4ea9d8bc-844b-5c56-b202-81dc7f3c239f"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"template\":\"\",\"properties\":{}}",
+    "upstream_count": 1,
+    "upstream_sha256": "3cc5cd8630fd0de94db19fd0af8a1da86be3e65c50ca4a442e8f9bad9330564f",
+    "metric_before": {
+      "value": 3,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 3"
+      ]
+    },
+    "metric_after": {
+      "value": 3,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 3"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "default-null-unconfigured",
+    "request_id": "dd07371d-01fd-58e8-a8be-70341af5177f",
+    "case": "null-unconfigured",
+    "route": "default",
+    "status": 400,
+    "request": "{\"template\":null,\"properties\":{}}",
+    "request_sha256": "3e6839389df67eafb5392bb70ab221deae17d64a692ebcb03845356758da5818",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "default-null-unconfigured",
+      "x-request-id": "dd07371d-01fd-58e8-a8be-70341af5177f"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "138"
+    },
+    "reply": "{\"error\":{\"message\":\"The gateway could not find the requested prompt template.\",\"type\":\"invalid_request_error\",\"code\":\"unknown_template\"}}",
+    "reply_sha256": "7246169ab4f15504f6630f6443e108bc3ef91648a700d3e6a843886595b80891",
+    "upstream": null,
+    "upstream_count": 0,
+    "upstream_sha256": null,
+    "metric_before": {
+      "value": 3,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 3"
+      ]
+    },
+    "metric_after": {
+      "value": 4,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 4"
+      ]
+    },
+    "rejected_by_template": true,
+    "control": false,
+    "response_code_detail": "via_wasm::template-default::ai-prompt-template.unknown_template",
+    "originating_detail": "ai-prompt-template.unknown_template"
+  },
+  {
+    "id": "bypass-null-unconfigured",
+    "request_id": "ea57e10d-23d0-5676-bdd4-9cff15500564",
+    "case": "null-unconfigured",
+    "route": "bypass",
+    "status": 200,
+    "request": "{\"template\":null,\"properties\":{}}",
+    "request_sha256": "3e6839389df67eafb5392bb70ab221deae17d64a692ebcb03845356758da5818",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "bypass-null-unconfigured",
+      "x-request-id": "ea57e10d-23d0-5676-bdd4-9cff15500564"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"template\":null,\"properties\":{}}",
+    "upstream_count": 1,
+    "upstream_sha256": "3e6839389df67eafb5392bb70ab221deae17d64a692ebcb03845356758da5818",
+    "metric_before": {
+      "value": 4,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 4"
+      ]
+    },
+    "metric_after": {
+      "value": 4,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 4"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "default-unknown-no-properties",
+    "request_id": "cfb0157b-f79e-54d4-af94-c6fe44ab376d",
+    "case": "unknown-no-properties",
+    "route": "default",
+    "status": 200,
+    "request": "{\"template\":\"retired\"}",
+    "request_sha256": "e644f974cd52b4d62089f430f87b9c23a63f97569cbe762e242a72397f346dd1",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "default-unknown-no-properties",
+      "x-request-id": "cfb0157b-f79e-54d4-af94-c6fe44ab376d"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"template\":\"retired\"}",
+    "upstream_count": 1,
+    "upstream_sha256": "e644f974cd52b4d62089f430f87b9c23a63f97569cbe762e242a72397f346dd1",
+    "metric_before": {
+      "value": 4,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 4"
+      ]
+    },
+    "metric_after": {
+      "value": 4,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 4"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "bypass-unknown-no-properties",
+    "request_id": "578bdb9f-7adb-5a5b-b61e-c044663df03e",
+    "case": "unknown-no-properties",
+    "route": "bypass",
+    "status": 200,
+    "request": "{\"template\":\"retired\"}",
+    "request_sha256": "e644f974cd52b4d62089f430f87b9c23a63f97569cbe762e242a72397f346dd1",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "bypass-unknown-no-properties",
+      "x-request-id": "578bdb9f-7adb-5a5b-b61e-c044663df03e"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"template\":\"retired\"}",
+    "upstream_count": 1,
+    "upstream_sha256": "e644f974cd52b4d62089f430f87b9c23a63f97569cbe762e242a72397f346dd1",
+    "metric_before": {
+      "value": 4,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 4"
+      ]
+    },
+    "metric_after": {
+      "value": 4,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 4"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "default-empty-no-properties",
+    "request_id": "e579a4fa-b536-5d9f-81b8-5bceb8cb2070",
+    "case": "empty-no-properties",
+    "route": "default",
+    "status": 200,
+    "request": "{\"template\":\"\"}",
+    "request_sha256": "92a3ca1fda869a2f3269906be55fb53bb8e97820c46a3f496fb3cdce6f7d5477",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "default-empty-no-properties",
+      "x-request-id": "e579a4fa-b536-5d9f-81b8-5bceb8cb2070"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"template\":\"\"}",
+    "upstream_count": 1,
+    "upstream_sha256": "92a3ca1fda869a2f3269906be55fb53bb8e97820c46a3f496fb3cdce6f7d5477",
+    "metric_before": {
+      "value": 4,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 4"
+      ]
+    },
+    "metric_after": {
+      "value": 4,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 4"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "bypass-empty-no-properties",
+    "request_id": "748d4397-ba7d-54da-92ed-0b5fb8162b08",
+    "case": "empty-no-properties",
+    "route": "bypass",
+    "status": 200,
+    "request": "{\"template\":\"\"}",
+    "request_sha256": "92a3ca1fda869a2f3269906be55fb53bb8e97820c46a3f496fb3cdce6f7d5477",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "bypass-empty-no-properties",
+      "x-request-id": "748d4397-ba7d-54da-92ed-0b5fb8162b08"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"template\":\"\"}",
+    "upstream_count": 1,
+    "upstream_sha256": "92a3ca1fda869a2f3269906be55fb53bb8e97820c46a3f496fb3cdce6f7d5477",
+    "metric_before": {
+      "value": 4,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 4"
+      ]
+    },
+    "metric_after": {
+      "value": 4,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 4"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "default-null-no-properties",
+    "request_id": "e85cb929-4e07-5019-9cad-d1ef4b3256c6",
+    "case": "null-no-properties",
+    "route": "default",
+    "status": 200,
+    "request": "{\"template\":null}",
+    "request_sha256": "3314e076a6f3cb5a17412702bca74c19de96acce7caa5b991627e493de009147",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "default-null-no-properties",
+      "x-request-id": "e85cb929-4e07-5019-9cad-d1ef4b3256c6"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"template\":null}",
+    "upstream_count": 1,
+    "upstream_sha256": "3314e076a6f3cb5a17412702bca74c19de96acce7caa5b991627e493de009147",
+    "metric_before": {
+      "value": 4,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 4"
+      ]
+    },
+    "metric_after": {
+      "value": 4,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 4"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "bypass-null-no-properties",
+    "request_id": "0814a426-88ba-53b5-9b00-42a8fdc44728",
+    "case": "null-no-properties",
+    "route": "bypass",
+    "status": 200,
+    "request": "{\"template\":null}",
+    "request_sha256": "3314e076a6f3cb5a17412702bca74c19de96acce7caa5b991627e493de009147",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "bypass-null-no-properties",
+      "x-request-id": "0814a426-88ba-53b5-9b00-42a8fdc44728"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"template\":null}",
+    "upstream_count": 1,
+    "upstream_sha256": "3314e076a6f3cb5a17412702bca74c19de96acce7caa5b991627e493de009147",
+    "metric_before": {
+      "value": 4,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 4"
+      ]
+    },
+    "metric_after": {
+      "value": 4,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 4"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "default-missing-template",
+    "request_id": "d661325e-a63d-58d0-9215-55da9a41f313",
+    "case": "missing-template",
+    "route": "default",
+    "status": 200,
+    "request": "{\"properties\":{}}",
+    "request_sha256": "de1876e8a7424574cd817bc9046a4d22449e85c5d2ff7ec27d92d5a059a9ab5f",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "default-missing-template",
+      "x-request-id": "d661325e-a63d-58d0-9215-55da9a41f313"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"properties\":{}}",
+    "upstream_count": 1,
+    "upstream_sha256": "de1876e8a7424574cd817bc9046a4d22449e85c5d2ff7ec27d92d5a059a9ab5f",
+    "metric_before": {
+      "value": 4,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 4"
+      ]
+    },
+    "metric_after": {
+      "value": 4,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 4"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "bypass-missing-template",
+    "request_id": "0d9b74bd-0c46-5ad0-9438-173a4eb7a860",
+    "case": "missing-template",
+    "route": "bypass",
+    "status": 200,
+    "request": "{\"properties\":{}}",
+    "request_sha256": "de1876e8a7424574cd817bc9046a4d22449e85c5d2ff7ec27d92d5a059a9ab5f",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "bypass-missing-template",
+      "x-request-id": "0d9b74bd-0c46-5ad0-9438-173a4eb7a860"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"properties\":{}}",
+    "upstream_count": 1,
+    "upstream_sha256": "de1876e8a7424574cd817bc9046a4d22449e85c5d2ff7ec27d92d5a059a9ab5f",
+    "metric_before": {
+      "value": 4,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 4"
+      ]
+    },
+    "metric_after": {
+      "value": 4,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 4"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "default-ordinary-request",
+    "request_id": "a9c209b3-cfb1-5676-a6bc-bf42837559e6",
+    "case": "ordinary-request",
+    "route": "default",
+    "status": 200,
+    "request": "{\"model\":\"fixture-chat\",\"messages\":[{\"role\":\"user\",\"content\":\"hello\"}]}",
+    "request_sha256": "12b3005dca7b0edc8f95212dada35235be2a76222d27c73d3e0de85ce9c0a868",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "default-ordinary-request",
+      "x-request-id": "a9c209b3-cfb1-5676-a6bc-bf42837559e6"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"model\":\"fixture-chat\",\"messages\":[{\"role\":\"user\",\"content\":\"hello\"}]}",
+    "upstream_count": 1,
+    "upstream_sha256": "12b3005dca7b0edc8f95212dada35235be2a76222d27c73d3e0de85ce9c0a868",
+    "metric_before": {
+      "value": 4,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 4"
+      ]
+    },
+    "metric_after": {
+      "value": 4,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 4"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "bypass-ordinary-request",
+    "request_id": "37b94464-dd88-57d0-8b38-c4741b8eeb2c",
+    "case": "ordinary-request",
+    "route": "bypass",
+    "status": 200,
+    "request": "{\"model\":\"fixture-chat\",\"messages\":[{\"role\":\"user\",\"content\":\"hello\"}]}",
+    "request_sha256": "12b3005dca7b0edc8f95212dada35235be2a76222d27c73d3e0de85ce9c0a868",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "bypass-ordinary-request",
+      "x-request-id": "37b94464-dd88-57d0-8b38-c4741b8eeb2c"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"model\":\"fixture-chat\",\"messages\":[{\"role\":\"user\",\"content\":\"hello\"}]}",
+    "upstream_count": 1,
+    "upstream_sha256": "12b3005dca7b0edc8f95212dada35235be2a76222d27c73d3e0de85ce9c0a868",
+    "metric_before": {
+      "value": 4,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 4"
+      ]
+    },
+    "metric_after": {
+      "value": 4,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 4"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "default-disabled",
+    "request_id": "77516335-d9e1-5ea6-bf3c-5d6711e0d288",
+    "case": "disabled",
+    "route": "default",
+    "status": 200,
+    "request": "{\"template\":\"retired\",\"properties\":{}}",
+    "request_sha256": "c7a8acb7c04c4c9278d1c616ca16c9d5c6cc49ef32266d1bfd68411bc865ea3d",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "default-disabled",
+      "x-request-id": "77516335-d9e1-5ea6-bf3c-5d6711e0d288",
+      "template-enable": "false"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"template\":\"retired\",\"properties\":{}}",
+    "upstream_count": 1,
+    "upstream_sha256": "c7a8acb7c04c4c9278d1c616ca16c9d5c6cc49ef32266d1bfd68411bc865ea3d",
+    "metric_before": {
+      "value": 4,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 4"
+      ]
+    },
+    "metric_after": {
+      "value": 4,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 4"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "bypass-disabled",
+    "request_id": "1d949802-58a3-5d59-bd35-2882eb5211d6",
+    "case": "disabled",
+    "route": "bypass",
+    "status": 200,
+    "request": "{\"template\":\"retired\",\"properties\":{}}",
+    "request_sha256": "c7a8acb7c04c4c9278d1c616ca16c9d5c6cc49ef32266d1bfd68411bc865ea3d",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "bypass-disabled",
+      "x-request-id": "1d949802-58a3-5d59-bd35-2882eb5211d6",
+      "template-enable": "false"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"template\":\"retired\",\"properties\":{}}",
+    "upstream_count": 1,
+    "upstream_sha256": "c7a8acb7c04c4c9278d1c616ca16c9d5c6cc49ef32266d1bfd68411bc865ea3d",
+    "metric_before": {
+      "value": 4,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 4"
+      ]
+    },
+    "metric_after": {
+      "value": 4,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 4"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "default-other-header-value",
+    "request_id": "42bc91e2-75de-5802-96b5-24fda6efbca9",
+    "case": "other-header-value",
+    "route": "default",
+    "status": 400,
+    "request": "{\"template\":\"retired\",\"properties\":{}}",
+    "request_sha256": "c7a8acb7c04c4c9278d1c616ca16c9d5c6cc49ef32266d1bfd68411bc865ea3d",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "default-other-header-value",
+      "x-request-id": "42bc91e2-75de-5802-96b5-24fda6efbca9",
+      "template-enable": "False"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "138"
+    },
+    "reply": "{\"error\":{\"message\":\"The gateway could not find the requested prompt template.\",\"type\":\"invalid_request_error\",\"code\":\"unknown_template\"}}",
+    "reply_sha256": "7246169ab4f15504f6630f6443e108bc3ef91648a700d3e6a843886595b80891",
+    "upstream": null,
+    "upstream_count": 0,
+    "upstream_sha256": null,
+    "metric_before": {
+      "value": 4,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 4"
+      ]
+    },
+    "metric_after": {
+      "value": 5,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 5"
+      ]
+    },
+    "rejected_by_template": true,
+    "control": false,
+    "response_code_detail": "via_wasm::template-default::ai-prompt-template.unknown_template",
+    "originating_detail": "ai-prompt-template.unknown_template"
+  },
+  {
+    "id": "bypass-other-header-value",
+    "request_id": "ee9ba447-c494-5e10-9dcb-4e661bd7f0ac",
+    "case": "other-header-value",
+    "route": "bypass",
+    "status": 200,
+    "request": "{\"template\":\"retired\",\"properties\":{}}",
+    "request_sha256": "c7a8acb7c04c4c9278d1c616ca16c9d5c6cc49ef32266d1bfd68411bc865ea3d",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "bypass-other-header-value",
+      "x-request-id": "ee9ba447-c494-5e10-9dcb-4e661bd7f0ac",
+      "template-enable": "False"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"template\":\"retired\",\"properties\":{}}",
+    "upstream_count": 1,
+    "upstream_sha256": "c7a8acb7c04c4c9278d1c616ca16c9d5c6cc49ef32266d1bfd68411bc865ea3d",
+    "metric_before": {
+      "value": 5,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 5"
+      ]
+    },
+    "metric_after": {
+      "value": 5,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 5"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "default-explicitly-enabled",
+    "request_id": "0c5c70e6-e5c3-522f-b09c-56e05653844b",
+    "case": "explicitly-enabled",
+    "route": "default",
+    "status": 400,
+    "request": "{\"template\":\"retired\",\"properties\":{}}",
+    "request_sha256": "c7a8acb7c04c4c9278d1c616ca16c9d5c6cc49ef32266d1bfd68411bc865ea3d",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "default-explicitly-enabled",
+      "x-request-id": "0c5c70e6-e5c3-522f-b09c-56e05653844b",
+      "template-enable": "true"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "138"
+    },
+    "reply": "{\"error\":{\"message\":\"The gateway could not find the requested prompt template.\",\"type\":\"invalid_request_error\",\"code\":\"unknown_template\"}}",
+    "reply_sha256": "7246169ab4f15504f6630f6443e108bc3ef91648a700d3e6a843886595b80891",
+    "upstream": null,
+    "upstream_count": 0,
+    "upstream_sha256": null,
+    "metric_before": {
+      "value": 5,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 5"
+      ]
+    },
+    "metric_after": {
+      "value": 6,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 6"
+      ]
+    },
+    "rejected_by_template": true,
+    "control": false,
+    "response_code_detail": "via_wasm::template-default::ai-prompt-template.unknown_template",
+    "originating_detail": "ai-prompt-template.unknown_template"
+  },
+  {
+    "id": "bypass-explicitly-enabled",
+    "request_id": "9cde77d9-5bd9-5091-9235-5a46fa6a3c51",
+    "case": "explicitly-enabled",
+    "route": "bypass",
+    "status": 200,
+    "request": "{\"template\":\"retired\",\"properties\":{}}",
+    "request_sha256": "c7a8acb7c04c4c9278d1c616ca16c9d5c6cc49ef32266d1bfd68411bc865ea3d",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "bypass-explicitly-enabled",
+      "x-request-id": "9cde77d9-5bd9-5091-9235-5a46fa6a3c51",
+      "template-enable": "true"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"template\":\"retired\",\"properties\":{}}",
+    "upstream_count": 1,
+    "upstream_sha256": "c7a8acb7c04c4c9278d1c616ca16c9d5c6cc49ef32266d1bfd68411bc865ea3d",
+    "metric_before": {
+      "value": 6,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 6"
+      ]
+    },
+    "metric_after": {
+      "value": 6,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 6"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "default-object-unconfigured",
+    "request_id": "9e782361-89a5-5014-8fb4-1a7e9181088b",
+    "case": "object-unconfigured",
+    "route": "default",
+    "status": 400,
+    "request": "{\"template\":{\"key\":\"retired\"},\"properties\":{}}",
+    "request_sha256": "c5015b4cbad936881c7ebd0c073261cd3105f4311adc92fbacbf821d010a2d6d",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "default-object-unconfigured",
+      "x-request-id": "9e782361-89a5-5014-8fb4-1a7e9181088b"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "138"
+    },
+    "reply": "{\"error\":{\"message\":\"The gateway could not find the requested prompt template.\",\"type\":\"invalid_request_error\",\"code\":\"unknown_template\"}}",
+    "reply_sha256": "7246169ab4f15504f6630f6443e108bc3ef91648a700d3e6a843886595b80891",
+    "upstream": null,
+    "upstream_count": 0,
+    "upstream_sha256": null,
+    "metric_before": {
+      "value": 6,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 6"
+      ]
+    },
+    "metric_after": {
+      "value": 7,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 7"
+      ]
+    },
+    "rejected_by_template": true,
+    "control": false,
+    "response_code_detail": "via_wasm::template-default::ai-prompt-template.unknown_template",
+    "originating_detail": "ai-prompt-template.unknown_template"
+  },
+  {
+    "id": "bypass-object-unconfigured",
+    "request_id": "bfbfab92-bbf0-5dc8-8a47-2e23e6ca6a06",
+    "case": "object-unconfigured",
+    "route": "bypass",
+    "status": 200,
+    "request": "{\"template\":{\"key\":\"retired\"},\"properties\":{}}",
+    "request_sha256": "c5015b4cbad936881c7ebd0c073261cd3105f4311adc92fbacbf821d010a2d6d",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "bypass-object-unconfigured",
+      "x-request-id": "bfbfab92-bbf0-5dc8-8a47-2e23e6ca6a06"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"template\":{\"key\":\"retired\"},\"properties\":{}}",
+    "upstream_count": 1,
+    "upstream_sha256": "c5015b4cbad936881c7ebd0c073261cd3105f4311adc92fbacbf821d010a2d6d",
+    "metric_before": {
+      "value": 7,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 7"
+      ]
+    },
+    "metric_after": {
+      "value": 7,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 7"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "default-array-unconfigured",
+    "request_id": "8b2c1304-96fc-5c77-8ce9-9f85ab239711",
+    "case": "array-unconfigured",
+    "route": "default",
+    "status": 400,
+    "request": "{\"template\":[\"retired\"],\"properties\":{}}",
+    "request_sha256": "67a3a576b190cabd8634005f5328440986904c48ee443a8b1ded948505012b43",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "default-array-unconfigured",
+      "x-request-id": "8b2c1304-96fc-5c77-8ce9-9f85ab239711"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "138"
+    },
+    "reply": "{\"error\":{\"message\":\"The gateway could not find the requested prompt template.\",\"type\":\"invalid_request_error\",\"code\":\"unknown_template\"}}",
+    "reply_sha256": "7246169ab4f15504f6630f6443e108bc3ef91648a700d3e6a843886595b80891",
+    "upstream": null,
+    "upstream_count": 0,
+    "upstream_sha256": null,
+    "metric_before": {
+      "value": 7,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 7"
+      ]
+    },
+    "metric_after": {
+      "value": 8,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 8"
+      ]
+    },
+    "rejected_by_template": true,
+    "control": false,
+    "response_code_detail": "via_wasm::template-default::ai-prompt-template.unknown_template",
+    "originating_detail": "ai-prompt-template.unknown_template"
+  },
+  {
+    "id": "bypass-array-unconfigured",
+    "request_id": "d0996359-966c-5bd5-a7ec-03d998bd0602",
+    "case": "array-unconfigured",
+    "route": "bypass",
+    "status": 200,
+    "request": "{\"template\":[\"retired\"],\"properties\":{}}",
+    "request_sha256": "67a3a576b190cabd8634005f5328440986904c48ee443a8b1ded948505012b43",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "bypass-array-unconfigured",
+      "x-request-id": "d0996359-966c-5bd5-a7ec-03d998bd0602"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"template\":[\"retired\"],\"properties\":{}}",
+    "upstream_count": 1,
+    "upstream_sha256": "67a3a576b190cabd8634005f5328440986904c48ee443a8b1ded948505012b43",
+    "metric_before": {
+      "value": 8,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 8"
+      ]
+    },
+    "metric_after": {
+      "value": 8,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 8"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "explicit-object-configured",
+    "request_id": "e3a20958-f22c-57cc-a8ea-2ef78114c43c",
+    "case": "object-configured",
+    "route": "explicit",
+    "status": 200,
+    "request": "{\"template\":{\"key\":\"configured\"},\"properties\":{}}",
+    "request_sha256": "d64096953fdc3f9bceaf92d061f14e8c521a9078b34d46b9786f84ae092476a1",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "explicit-object-configured",
+      "x-request-id": "e3a20958-f22c-57cc-a8ea-2ef78114c43c"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"model\":\"fixture-chat\",\"text\":\"object key\"}",
+    "upstream_count": 1,
+    "upstream_sha256": "5c53b3e711996522fffca13d3a8e605a6c4bb5048908eaa87a5dc80f7d39d3e6",
+    "metric_before": {
+      "value": 8,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 8"
+      ]
+    },
+    "metric_after": {
+      "value": 8,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 8"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "bypass-object-configured",
+    "request_id": "68387813-564d-5fa9-82ec-b44464c7df34",
+    "case": "object-configured",
+    "route": "bypass",
+    "status": 200,
+    "request": "{\"template\":{\"key\":\"configured\"},\"properties\":{}}",
+    "request_sha256": "d64096953fdc3f9bceaf92d061f14e8c521a9078b34d46b9786f84ae092476a1",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "bypass-object-configured",
+      "x-request-id": "68387813-564d-5fa9-82ec-b44464c7df34"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"template\":{\"key\":\"configured\"},\"properties\":{}}",
+    "upstream_count": 1,
+    "upstream_sha256": "d64096953fdc3f9bceaf92d061f14e8c521a9078b34d46b9786f84ae092476a1",
+    "metric_before": {
+      "value": 8,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 8"
+      ]
+    },
+    "metric_after": {
+      "value": 8,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 8"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "explicit-array-configured",
+    "request_id": "9d8152d0-3328-58ea-994b-c1432ff62450",
+    "case": "array-configured",
+    "route": "explicit",
+    "status": 200,
+    "request": "{\"template\":[\"configured\"],\"properties\":{}}",
+    "request_sha256": "38b0ba56aede9974fe8e1345bc93750a1d1182056f496898ea47ea26eb844bce",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "explicit-array-configured",
+      "x-request-id": "9d8152d0-3328-58ea-994b-c1432ff62450"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"model\":\"fixture-chat\",\"text\":\"array key\"}",
+    "upstream_count": 1,
+    "upstream_sha256": "737e37de220e76ed8bc6d64dd1ec8a5b6e3351e60adbd1d9d2da1200d4bed6b1",
+    "metric_before": {
+      "value": 8,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 8"
+      ]
+    },
+    "metric_after": {
+      "value": 8,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 8"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "bypass-array-configured",
+    "request_id": "775aa18e-47e1-5afa-8bea-b14b88d65051",
+    "case": "array-configured",
+    "route": "bypass",
+    "status": 200,
+    "request": "{\"template\":[\"configured\"],\"properties\":{}}",
+    "request_sha256": "38b0ba56aede9974fe8e1345bc93750a1d1182056f496898ea47ea26eb844bce",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "bypass-array-configured",
+      "x-request-id": "775aa18e-47e1-5afa-8bea-b14b88d65051"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"template\":[\"configured\"],\"properties\":{}}",
+    "upstream_count": 1,
+    "upstream_sha256": "38b0ba56aede9974fe8e1345bc93750a1d1182056f496898ea47ea26eb844bce",
+    "metric_before": {
+      "value": 8,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 8"
+      ]
+    },
+    "metric_after": {
+      "value": 8,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 8"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "default-special-characters",
+    "request_id": "46f26160-782a-5091-8a90-23d4f4a360b0",
+    "case": "special-characters",
+    "route": "default",
+    "status": 400,
+    "request": "{\"template\":\"quote\\\" slash\\\\ line\\n雪\",\"properties\":{}}",
+    "request_sha256": "fc08e4a17b9a09eef655823aed303ae9d79c16a08549a0e8d68af4c59109174d",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "default-special-characters",
+      "x-request-id": "46f26160-782a-5091-8a90-23d4f4a360b0"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "138"
+    },
+    "reply": "{\"error\":{\"message\":\"The gateway could not find the requested prompt template.\",\"type\":\"invalid_request_error\",\"code\":\"unknown_template\"}}",
+    "reply_sha256": "7246169ab4f15504f6630f6443e108bc3ef91648a700d3e6a843886595b80891",
+    "upstream": null,
+    "upstream_count": 0,
+    "upstream_sha256": null,
+    "metric_before": {
+      "value": 8,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 8"
+      ]
+    },
+    "metric_after": {
+      "value": 9,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 9"
+      ]
+    },
+    "rejected_by_template": true,
+    "control": false,
+    "response_code_detail": "via_wasm::template-default::ai-prompt-template.unknown_template",
+    "originating_detail": "ai-prompt-template.unknown_template"
+  },
+  {
+    "id": "bypass-special-characters",
+    "request_id": "a0baeeeb-bf1d-583e-a330-54e35e3de93d",
+    "case": "special-characters",
+    "route": "bypass",
+    "status": 200,
+    "request": "{\"template\":\"quote\\\" slash\\\\ line\\n雪\",\"properties\":{}}",
+    "request_sha256": "fc08e4a17b9a09eef655823aed303ae9d79c16a08549a0e8d68af4c59109174d",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "bypass-special-characters",
+      "x-request-id": "a0baeeeb-bf1d-583e-a330-54e35e3de93d"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"template\":\"quote\\\" slash\\\\ line\\n雪\",\"properties\":{}}",
+    "upstream_count": 1,
+    "upstream_sha256": "fc08e4a17b9a09eef655823aed303ae9d79c16a08549a0e8d68af4c59109174d",
+    "metric_before": {
+      "value": 9,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 9"
+      ]
+    },
+    "metric_after": {
+      "value": 9,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 9"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "explicit-empty-key-configured",
+    "request_id": "c22db963-45b8-56c0-a7ab-9cfb815c84f7",
+    "case": "empty-key-configured",
+    "route": "explicit",
+    "status": 200,
+    "request": "{\"template\":\"\",\"properties\":{}}",
+    "request_sha256": "3cc5cd8630fd0de94db19fd0af8a1da86be3e65c50ca4a442e8f9bad9330564f",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "explicit-empty-key-configured",
+      "x-request-id": "c22db963-45b8-56c0-a7ab-9cfb815c84f7"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"model\":\"fixture-chat\",\"text\":\"empty key\"}",
+    "upstream_count": 1,
+    "upstream_sha256": "d65a51f397b396af4555b9722701a1364c8472829d8ca0da7f31811a38f3823a",
+    "metric_before": {
+      "value": 9,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 9"
+      ]
+    },
+    "metric_after": {
+      "value": 9,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 9"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "bypass-empty-key-configured",
+    "request_id": "d5569dc1-a382-5e33-950c-20dc8ca85160",
+    "case": "empty-key-configured",
+    "route": "bypass",
+    "status": 200,
+    "request": "{\"template\":\"\",\"properties\":{}}",
+    "request_sha256": "3cc5cd8630fd0de94db19fd0af8a1da86be3e65c50ca4a442e8f9bad9330564f",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "bypass-empty-key-configured",
+      "x-request-id": "d5569dc1-a382-5e33-950c-20dc8ca85160"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"template\":\"\",\"properties\":{}}",
+    "upstream_count": 1,
+    "upstream_sha256": "3cc5cd8630fd0de94db19fd0af8a1da86be3e65c50ca4a442e8f9bad9330564f",
+    "metric_before": {
+      "value": 9,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 9"
+      ]
+    },
+    "metric_after": {
+      "value": 9,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 9"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "explicit-null-uses-empty-key",
+    "request_id": "ec5f8f3f-f867-5502-9602-e201074a69d6",
+    "case": "null-uses-empty-key",
+    "route": "explicit",
+    "status": 200,
+    "request": "{\"template\":null,\"properties\":{}}",
+    "request_sha256": "3e6839389df67eafb5392bb70ab221deae17d64a692ebcb03845356758da5818",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "explicit-null-uses-empty-key",
+      "x-request-id": "ec5f8f3f-f867-5502-9602-e201074a69d6"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"model\":\"fixture-chat\",\"text\":\"empty key\"}",
+    "upstream_count": 1,
+    "upstream_sha256": "d65a51f397b396af4555b9722701a1364c8472829d8ca0da7f31811a38f3823a",
+    "metric_before": {
+      "value": 9,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 9"
+      ]
+    },
+    "metric_after": {
+      "value": 9,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 9"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "bypass-null-uses-empty-key",
+    "request_id": "da35afed-8091-5baa-aed5-bce947ff5773",
+    "case": "null-uses-empty-key",
+    "route": "bypass",
+    "status": 200,
+    "request": "{\"template\":null,\"properties\":{}}",
+    "request_sha256": "3e6839389df67eafb5392bb70ab221deae17d64a692ebcb03845356758da5818",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "bypass-null-uses-empty-key",
+      "x-request-id": "da35afed-8091-5baa-aed5-bce947ff5773"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"template\":null,\"properties\":{}}",
+    "upstream_count": 1,
+    "upstream_sha256": "3e6839389df67eafb5392bb70ab221deae17d64a692ebcb03845356758da5818",
+    "metric_before": {
+      "value": 9,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 9"
+      ]
+    },
+    "metric_after": {
+      "value": 9,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 9"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "explicit-configured-empty-expansion",
+    "request_id": "01456bd5-5286-5eff-8100-34581cfc3deb",
+    "case": "configured-empty-expansion",
+    "route": "explicit",
+    "status": 422,
+    "request": "{\"template\":\"empty-expansion\",\"properties\":{}}",
+    "request_sha256": "3061d85cdd7c1f589ab1cc7d771f74306c7d00127024ac913e22322c4d888b01",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "explicit-configured-empty-expansion",
+      "x-request-id": "01456bd5-5286-5eff-8100-34581cfc3deb"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "28"
+    },
+    "reply": "{\"upstream\":\"body-required\"}",
+    "reply_sha256": "8713d2fee5c8f4d79bb8810199f685603abb08d4e7c9056b40a7a5fc228cce4b",
+    "upstream": "",
+    "upstream_count": 1,
+    "upstream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "metric_before": {
+      "value": 9,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 9"
+      ]
+    },
+    "metric_after": {
+      "value": 9,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 9"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "bypass-configured-empty-expansion",
+    "request_id": "2bcd730b-4f42-5eb6-b3c6-2e7268db6d9a",
+    "case": "configured-empty-expansion",
+    "route": "bypass",
+    "status": 200,
+    "request": "{\"template\":\"empty-expansion\",\"properties\":{}}",
+    "request_sha256": "3061d85cdd7c1f589ab1cc7d771f74306c7d00127024ac913e22322c4d888b01",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "bypass-configured-empty-expansion",
+      "x-request-id": "2bcd730b-4f42-5eb6-b3c6-2e7268db6d9a"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"template\":\"empty-expansion\",\"properties\":{}}",
+    "upstream_count": 1,
+    "upstream_sha256": "3061d85cdd7c1f589ab1cc7d771f74306c7d00127024ac913e22322c4d888b01",
+    "metric_before": {
+      "value": 9,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 9"
+      ]
+    },
+    "metric_after": {
+      "value": 9,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 9"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "empty-empty-template-table",
+    "request_id": "4570e694-f45a-592f-acbc-693865c90511",
+    "case": "empty-template-table",
+    "route": "empty",
+    "status": 400,
+    "request": "{\"template\":\"summary\",\"properties\":{}}",
+    "request_sha256": "fd755d96b597f0f3a7b54afefdeca88869d25f685c62e3d316c6e70753bc1f44",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "empty-empty-template-table",
+      "x-request-id": "4570e694-f45a-592f-acbc-693865c90511"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "138"
+    },
+    "reply": "{\"error\":{\"message\":\"The gateway could not find the requested prompt template.\",\"type\":\"invalid_request_error\",\"code\":\"unknown_template\"}}",
+    "reply_sha256": "7246169ab4f15504f6630f6443e108bc3ef91648a700d3e6a843886595b80891",
+    "upstream": null,
+    "upstream_count": 0,
+    "upstream_sha256": null,
+    "metric_before": {
+      "value": 9,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 9"
+      ]
+    },
+    "metric_after": {
+      "value": 10,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 10"
+      ]
+    },
+    "rejected_by_template": true,
+    "control": false,
+    "response_code_detail": "via_wasm::template-empty::ai-prompt-template.unknown_template",
+    "originating_detail": "ai-prompt-template.unknown_template"
+  },
+  {
+    "id": "bypass-empty-template-table",
+    "request_id": "40c1519b-db77-5cc6-bb0b-ea417bcb242d",
+    "case": "empty-template-table",
+    "route": "bypass",
+    "status": 200,
+    "request": "{\"template\":\"summary\",\"properties\":{}}",
+    "request_sha256": "fd755d96b597f0f3a7b54afefdeca88869d25f685c62e3d316c6e70753bc1f44",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "bypass-empty-template-table",
+      "x-request-id": "40c1519b-db77-5cc6-bb0b-ea417bcb242d"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "23"
+    },
+    "reply": "{\"upstream\":\"received\"}",
+    "reply_sha256": "9e53daf516ce51da24fd77a4932aef7246b7ff30994d51b8b54ab255d3b37d3e",
+    "upstream": "{\"template\":\"summary\",\"properties\":{}}",
+    "upstream_count": 1,
+    "upstream_sha256": "fd755d96b597f0f3a7b54afefdeca88869d25f685c62e3d316c6e70753bc1f44",
+    "metric_before": {
+      "value": 10,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 10"
+      ]
+    },
+    "metric_after": {
+      "value": 10,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 10"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": false,
+    "response_code_detail": "via_upstream"
+  },
+  {
+    "id": "formatter-first-matching-unknown",
+    "request_id": "247a7855-6d4d-5382-86dc-7ee7f8be77fe",
+    "case": "unknown",
+    "route": "formatter-first-matching",
+    "status": 409,
+    "request": "{\"template\":\"retired\",\"properties\":{}}",
+    "request_sha256": "c7a8acb7c04c4c9278d1c616ca16c9d5c6cc49ef32266d1bfd68411bc865ea3d",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "formatter-first-matching-unknown",
+      "x-request-id": "247a7855-6d4d-5382-86dc-7ee7f8be77fe"
+    },
+    "headers": {
+      "content-type": "application/json"
+    },
+    "reply": "{\"formatted\":\"fixture\"}",
+    "reply_sha256": "2a3f82479ee7251fac9bc674485e28b0a2043bce80182d320be68c91bd28f33f",
+    "upstream": null,
+    "upstream_count": 0,
+    "upstream_sha256": null,
+    "metric_before": {
+      "value": 10,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 10"
+      ]
+    },
+    "metric_after": {
+      "value": 11,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 11"
+      ]
+    },
+    "rejected_by_template": true,
+    "control": false,
+    "response_code_detail": "via_wasm::template-default::ai-prompt-template.unknown_template",
+    "originating_detail": "ai-prompt-template.unknown_template"
+  },
+  {
+    "id": "formatter-first-matching-positive-control",
+    "request_id": "4dbadaf4-dd94-5045-8198-aabfe25a5cce",
+    "case": "positive-control",
+    "route": "formatter-first-matching",
+    "status": 409,
+    "request": "{\"model\":\"fixture-chat\"}",
+    "request_sha256": "b2012103884bec8a2cc71b3759ac59d2b4ff0ac01368ad847d2f58ca38e69aaa",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "formatter-first-matching-positive-control",
+      "x-request-id": "4dbadaf4-dd94-5045-8198-aabfe25a5cce"
+    },
+    "headers": {
+      "content-type": "application/json"
+    },
+    "reply": "{\"formatted\":\"fixture\"}",
+    "reply_sha256": "2a3f82479ee7251fac9bc674485e28b0a2043bce80182d320be68c91bd28f33f",
+    "upstream": null,
+    "upstream_count": 0,
+    "upstream_sha256": null,
+    "metric_before": {
+      "value": 11,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 11"
+      ]
+    },
+    "metric_after": {
+      "value": 11,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 11"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": true,
+    "response_code_detail": "direct_response"
+  },
+  {
+    "id": "formatter-first-nonmatching-unknown",
+    "request_id": "b3d204b3-dcb1-5a6d-b946-7f77e26d13ce",
+    "case": "unknown",
+    "route": "formatter-first-nonmatching",
+    "status": 400,
+    "request": "{\"template\":\"retired\",\"properties\":{}}",
+    "request_sha256": "c7a8acb7c04c4c9278d1c616ca16c9d5c6cc49ef32266d1bfd68411bc865ea3d",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "formatter-first-nonmatching-unknown",
+      "x-request-id": "b3d204b3-dcb1-5a6d-b946-7f77e26d13ce"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "138"
+    },
+    "reply": "{\"error\":{\"message\":\"The gateway could not find the requested prompt template.\",\"type\":\"invalid_request_error\",\"code\":\"unknown_template\"}}",
+    "reply_sha256": "7246169ab4f15504f6630f6443e108bc3ef91648a700d3e6a843886595b80891",
+    "upstream": null,
+    "upstream_count": 0,
+    "upstream_sha256": null,
+    "metric_before": {
+      "value": 11,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 11"
+      ]
+    },
+    "metric_after": {
+      "value": 12,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 12"
+      ]
+    },
+    "rejected_by_template": true,
+    "control": false,
+    "response_code_detail": "via_wasm::template-default::ai-prompt-template.unknown_template",
+    "originating_detail": "ai-prompt-template.unknown_template"
+  },
+  {
+    "id": "formatter-first-nonmatching-positive-control",
+    "request_id": "28a33b86-921f-5fde-8a1b-38aca3cb5ce0",
+    "case": "positive-control",
+    "route": "formatter-first-nonmatching",
+    "status": 400,
+    "request": "{\"model\":\"fixture-chat\"}",
+    "request_sha256": "b2012103884bec8a2cc71b3759ac59d2b4ff0ac01368ad847d2f58ca38e69aaa",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "formatter-first-nonmatching-positive-control",
+      "x-request-id": "28a33b86-921f-5fde-8a1b-38aca3cb5ce0"
+    },
+    "headers": {
+      "content-length": "138",
+      "content-type": "text/plain"
+    },
+    "reply": "{\"error\":{\"message\":\"The gateway could not find the requested prompt template.\",\"type\":\"invalid_request_error\",\"code\":\"unknown_template\"}}",
+    "reply_sha256": "7246169ab4f15504f6630f6443e108bc3ef91648a700d3e6a843886595b80891",
+    "upstream": null,
+    "upstream_count": 0,
+    "upstream_sha256": null,
+    "metric_before": {
+      "value": 12,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 12"
+      ]
+    },
+    "metric_after": {
+      "value": 12,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 12"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": true,
+    "response_code_detail": "direct_response"
+  },
+  {
+    "id": "template-first-matching-unknown",
+    "request_id": "6b312edc-716b-5390-b8fd-1616de1ed73c",
+    "case": "unknown",
+    "route": "template-first-matching",
+    "status": 400,
+    "request": "{\"template\":\"retired\",\"properties\":{}}",
+    "request_sha256": "c7a8acb7c04c4c9278d1c616ca16c9d5c6cc49ef32266d1bfd68411bc865ea3d",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "template-first-matching-unknown",
+      "x-request-id": "6b312edc-716b-5390-b8fd-1616de1ed73c"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "138"
+    },
+    "reply": "{\"error\":{\"message\":\"The gateway could not find the requested prompt template.\",\"type\":\"invalid_request_error\",\"code\":\"unknown_template\"}}",
+    "reply_sha256": "7246169ab4f15504f6630f6443e108bc3ef91648a700d3e6a843886595b80891",
+    "upstream": null,
+    "upstream_count": 0,
+    "upstream_sha256": null,
+    "metric_before": {
+      "value": 12,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 12"
+      ]
+    },
+    "metric_after": {
+      "value": 13,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 13"
+      ]
+    },
+    "rejected_by_template": true,
+    "control": false,
+    "response_code_detail": "via_wasm::template-default::ai-prompt-template.unknown_template",
+    "originating_detail": "ai-prompt-template.unknown_template"
+  },
+  {
+    "id": "template-first-matching-positive-control",
+    "request_id": "6447856f-8a0c-5de7-a0c4-09cc851876f0",
+    "case": "positive-control",
+    "route": "template-first-matching",
+    "status": 409,
+    "request": "{\"model\":\"fixture-chat\"}",
+    "request_sha256": "b2012103884bec8a2cc71b3759ac59d2b4ff0ac01368ad847d2f58ca38e69aaa",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "template-first-matching-positive-control",
+      "x-request-id": "6447856f-8a0c-5de7-a0c4-09cc851876f0"
+    },
+    "headers": {
+      "content-type": "application/json"
+    },
+    "reply": "{\"formatted\":\"fixture\"}",
+    "reply_sha256": "2a3f82479ee7251fac9bc674485e28b0a2043bce80182d320be68c91bd28f33f",
+    "upstream": null,
+    "upstream_count": 0,
+    "upstream_sha256": null,
+    "metric_before": {
+      "value": 13,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 13"
+      ]
+    },
+    "metric_after": {
+      "value": 13,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 13"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": true,
+    "response_code_detail": "direct_response"
+  },
+  {
+    "id": "template-first-nonmatching-unknown",
+    "request_id": "01be1a23-295d-55fa-88d3-5bf726c5807f",
+    "case": "unknown",
+    "route": "template-first-nonmatching",
+    "status": 400,
+    "request": "{\"template\":\"retired\",\"properties\":{}}",
+    "request_sha256": "c7a8acb7c04c4c9278d1c616ca16c9d5c6cc49ef32266d1bfd68411bc865ea3d",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "template-first-nonmatching-unknown",
+      "x-request-id": "01be1a23-295d-55fa-88d3-5bf726c5807f"
+    },
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "138"
+    },
+    "reply": "{\"error\":{\"message\":\"The gateway could not find the requested prompt template.\",\"type\":\"invalid_request_error\",\"code\":\"unknown_template\"}}",
+    "reply_sha256": "7246169ab4f15504f6630f6443e108bc3ef91648a700d3e6a843886595b80891",
+    "upstream": null,
+    "upstream_count": 0,
+    "upstream_sha256": null,
+    "metric_before": {
+      "value": 13,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 13"
+      ]
+    },
+    "metric_after": {
+      "value": 14,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 14"
+      ]
+    },
+    "rejected_by_template": true,
+    "control": false,
+    "response_code_detail": "via_wasm::template-default::ai-prompt-template.unknown_template",
+    "originating_detail": "ai-prompt-template.unknown_template"
+  },
+  {
+    "id": "template-first-nonmatching-positive-control",
+    "request_id": "2bdbb643-a54f-504a-88ef-b11c038a00e5",
+    "case": "positive-control",
+    "route": "template-first-nonmatching",
+    "status": 400,
+    "request": "{\"model\":\"fixture-chat\"}",
+    "request_sha256": "b2012103884bec8a2cc71b3759ac59d2b4ff0ac01368ad847d2f58ca38e69aaa",
+    "request_headers": {
+      "content-type": "application/json",
+      "x-observation-id": "template-first-nonmatching-positive-control",
+      "x-request-id": "2bdbb643-a54f-504a-88ef-b11c038a00e5"
+    },
+    "headers": {
+      "content-length": "138",
+      "content-type": "text/plain"
+    },
+    "reply": "{\"error\":{\"message\":\"The gateway could not find the requested prompt template.\",\"type\":\"invalid_request_error\",\"code\":\"unknown_template\"}}",
+    "reply_sha256": "7246169ab4f15504f6630f6443e108bc3ef91648a700d3e6a843886595b80891",
+    "upstream": null,
+    "upstream_count": 0,
+    "upstream_sha256": null,
+    "metric_before": {
+      "value": 14,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 14"
+      ]
+    },
+    "metric_after": {
+      "value": 14,
+      "raw": [
+        "wasmcustom.ai_prompt_template_unknown_template_total: 14"
+      ]
+    },
+    "rejected_by_template": false,
+    "control": true,
+    "response_code_detail": "direct_response"
+  }
+]
