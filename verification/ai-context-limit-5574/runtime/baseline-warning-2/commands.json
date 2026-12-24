@@ -1,0 +1,119 @@
+[
+  {
+    "argv": [
+      "docker",
+      "run",
+      "-d",
+      "--name",
+      "higress-5574-93f27bf083",
+      "--cpus",
+      "1",
+      "--memory",
+      "768m",
+      "-p",
+      "127.0.0.1::10000",
+      "-p",
+      "127.0.0.1::10001",
+      "-p",
+      "127.0.0.1::15000",
+      "-v",
+      "/Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/evidence/runtime/baseline-warning-2:/lab:ro",
+      "-v",
+      "/Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/modules/baseline.wasm:/plugin.wasm:ro",
+      "--entrypoint",
+      "/usr/local/bin/envoy",
+      "higress-registry.cn-hangzhou.cr.aliyuncs.com/higress/gateway@sha256:a82de493902012ce6b555ecb2244156f3c73824474d67549144a7efa334d0299",
+      "-c",
+      "/lab/envoy.json",
+      "--concurrency",
+      "1",
+      "--log-level",
+      "warning",
+      "--file-flush-interval-msec",
+      "100"
+    ],
+    "code": 0,
+    "stdout": "390b81c55d6754b1a82c3694d9c348dfdff7dba059d5ae23e7bb1b1fd4a595a0\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "port",
+      "higress-5574-93f27bf083",
+      "10000/tcp"
+    ],
+    "code": 0,
+    "stdout": "127.0.0.1:58303\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "port",
+      "higress-5574-93f27bf083",
+      "10001/tcp"
+    ],
+    "code": 0,
+    "stdout": "127.0.0.1:58304\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "port",
+      "higress-5574-93f27bf083",
+      "15000/tcp"
+    ],
+    "code": 0,
+    "stdout": "127.0.0.1:58305\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "ps",
+      "-a",
+      "--filter",
+      "name=^/higress-5574-93f27bf083$",
+      "--format",
+      "{{.Names}}"
+    ],
+    "code": 0,
+    "stdout": "higress-5574-93f27bf083\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "logs",
+      "higress-5574-93f27bf083"
+    ],
+    "code": 0
+  },
+  {
+    "argv": [
+      "docker",
+      "rm",
+      "-f",
+      "higress-5574-93f27bf083"
+    ],
+    "code": 0,
+    "stdout": "higress-5574-93f27bf083\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "docker",
+      "ps",
+      "-a",
+      "--filter",
+      "name=^/higress-5574-93f27bf083$",
+      "--format",
+      "{{.Names}}"
+    ],
+    "code": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+]

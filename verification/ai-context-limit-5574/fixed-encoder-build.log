@@ -1,0 +1,19 @@
++ variant=fixed-encoder
++ sha=bd6717358d399949a41d44e178781717080b55b8
++ broken_encoder=yes
++ mkdir /Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/modules/fixed-encoder
++ git -C /Users/yuanzhihao/.codex/worktrees/higress-5574/higress archive bd6717358d399949a41d44e178781717080b55b8 plugins/wasm-go/extensions/ai-context-limit
++ tar -xf /Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/modules/fixed-encoder.tar --strip-components=4 -C /Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/modules/fixed-encoder
++ cd /Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/modules/fixed-encoder
++ go version
+go version go1.24.4 darwin/amd64
++ '[' yes = yes ']'
++ mkdir -p bpe
++ printf '!! 0\n'
++ shasum -a 256 bpe/o200k_base.tiktoken
+cc87a967268cdba3b2c9e315da6ecfb019ebafe73ca85acdf4dabfca88069dfb  bpe/o200k_base.tiktoken
++ GOOS=wasip1
++ GOARCH=wasm
++ go build -mod=readonly -buildvcs=false -trimpath -buildmode=c-shared -o /Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/modules/fixed-encoder.wasm .
++ shasum -a 256 /Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/modules/fixed-encoder.wasm
+b6887cbd54e8cc54d706b4c56141a57c48a9870febcf971279902ec1ba659d4a  /Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/modules/fixed-encoder.wasm

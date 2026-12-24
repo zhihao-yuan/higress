@@ -1,0 +1,394 @@
+{
+  "normal": [
+    {
+      "profile": "info",
+      "round": 1,
+      "baseline": {
+        "variant": "baseline",
+        "profile": "info",
+        "encoder_fault_injected": false,
+        "request_count": 24,
+        "counts": {
+          "body_received": 12,
+          "extract_done": 12,
+          "encode_done": 9,
+          "blocked": 6,
+          "multimodal": 0,
+          "encoder_error": 0
+        },
+        "stage_lines": 33,
+        "stage_bytes": 9441,
+        "traffic_bytes": 10935,
+        "startup_lines": {
+          "stdout": [],
+          "stderr": []
+        }
+      },
+      "fixed": {
+        "variant": "fixed",
+        "profile": "info",
+        "encoder_fault_injected": false,
+        "request_count": 24,
+        "counts": {
+          "body_received": 0,
+          "extract_done": 0,
+          "encode_done": 9,
+          "blocked": 6,
+          "multimodal": 0,
+          "encoder_error": 0
+        },
+        "stage_lines": 9,
+        "stage_bytes": 3052,
+        "traffic_bytes": 4546,
+        "startup_lines": {
+          "stdout": [],
+          "stderr": []
+        }
+      },
+      "baseline_p50_ms": 6.729574495693669,
+      "fixed_p50_ms": 7.674268490518443
+    },
+    {
+      "profile": "info",
+      "round": 2,
+      "baseline": {
+        "variant": "baseline",
+        "profile": "info",
+        "encoder_fault_injected": false,
+        "request_count": 24,
+        "counts": {
+          "body_received": 12,
+          "extract_done": 12,
+          "encode_done": 9,
+          "blocked": 6,
+          "multimodal": 0,
+          "encoder_error": 0
+        },
+        "stage_lines": 33,
+        "stage_bytes": 9435,
+        "traffic_bytes": 10929,
+        "startup_lines": {
+          "stdout": [],
+          "stderr": []
+        }
+      },
+      "fixed": {
+        "variant": "fixed",
+        "profile": "info",
+        "encoder_fault_injected": false,
+        "request_count": 24,
+        "counts": {
+          "body_received": 0,
+          "extract_done": 0,
+          "encode_done": 9,
+          "blocked": 6,
+          "multimodal": 0,
+          "encoder_error": 0
+        },
+        "stage_lines": 9,
+        "stage_bytes": 3044,
+        "traffic_bytes": 4538,
+        "startup_lines": {
+          "stdout": [],
+          "stderr": []
+        }
+      },
+      "baseline_p50_ms": 5.231303512118757,
+      "fixed_p50_ms": 6.640816500294022
+    },
+    {
+      "profile": "warning",
+      "round": 1,
+      "baseline": {
+        "variant": "baseline",
+        "profile": "warning",
+        "encoder_fault_injected": false,
+        "request_count": 24,
+        "counts": {
+          "body_received": 0,
+          "extract_done": 0,
+          "encode_done": 0,
+          "blocked": 0,
+          "multimodal": 0,
+          "encoder_error": 0
+        },
+        "stage_lines": 0,
+        "stage_bytes": 0,
+        "traffic_bytes": 0,
+        "startup_lines": {
+          "stdout": [],
+          "stderr": []
+        }
+      },
+      "fixed": {
+        "variant": "fixed",
+        "profile": "warning",
+        "encoder_fault_injected": false,
+        "request_count": 24,
+        "counts": {
+          "body_received": 0,
+          "extract_done": 0,
+          "encode_done": 0,
+          "blocked": 0,
+          "multimodal": 0,
+          "encoder_error": 0
+        },
+        "stage_lines": 0,
+        "stage_bytes": 0,
+        "traffic_bytes": 0,
+        "startup_lines": {
+          "stdout": [],
+          "stderr": []
+        }
+      },
+      "baseline_p50_ms": 6.529436010168865,
+      "fixed_p50_ms": 6.91027200082317
+    },
+    {
+      "profile": "warning",
+      "round": 2,
+      "baseline": {
+        "variant": "baseline",
+        "profile": "warning",
+        "encoder_fault_injected": false,
+        "request_count": 24,
+        "counts": {
+          "body_received": 0,
+          "extract_done": 0,
+          "encode_done": 0,
+          "blocked": 0,
+          "multimodal": 0,
+          "encoder_error": 0
+        },
+        "stage_lines": 0,
+        "stage_bytes": 0,
+        "traffic_bytes": 0,
+        "startup_lines": {
+          "stdout": [],
+          "stderr": []
+        }
+      },
+      "fixed": {
+        "variant": "fixed",
+        "profile": "warning",
+        "encoder_fault_injected": false,
+        "request_count": 24,
+        "counts": {
+          "body_received": 0,
+          "extract_done": 0,
+          "encode_done": 0,
+          "blocked": 0,
+          "multimodal": 0,
+          "encoder_error": 0
+        },
+        "stage_lines": 0,
+        "stage_bytes": 0,
+        "traffic_bytes": 0,
+        "startup_lines": {
+          "stdout": [],
+          "stderr": []
+        }
+      },
+      "baseline_p50_ms": 6.749323511030525,
+      "fixed_p50_ms": 5.216573990765028
+    },
+    {
+      "profile": "wasm-debug",
+      "round": 1,
+      "baseline": {
+        "variant": "baseline",
+        "profile": "wasm-debug",
+        "encoder_fault_injected": false,
+        "request_count": 24,
+        "counts": {
+          "body_received": 12,
+          "extract_done": 12,
+          "encode_done": 9,
+          "blocked": 6,
+          "multimodal": 3,
+          "encoder_error": 0
+        },
+        "stage_lines": 33,
+        "stage_bytes": 9445,
+        "traffic_bytes": 11755,
+        "startup_lines": {
+          "stdout": [],
+          "stderr": []
+        }
+      },
+      "fixed": {
+        "variant": "fixed",
+        "profile": "wasm-debug",
+        "encoder_fault_injected": false,
+        "request_count": 24,
+        "counts": {
+          "body_received": 12,
+          "extract_done": 12,
+          "encode_done": 9,
+          "blocked": 6,
+          "multimodal": 3,
+          "encoder_error": 0
+        },
+        "stage_lines": 33,
+        "stage_bytes": 9462,
+        "traffic_bytes": 11772,
+        "startup_lines": {
+          "stdout": [],
+          "stderr": []
+        }
+      },
+      "baseline_p50_ms": 8.634660014649853,
+      "fixed_p50_ms": 5.376570494263433
+    },
+    {
+      "profile": "wasm-debug",
+      "round": 2,
+      "baseline": {
+        "variant": "baseline",
+        "profile": "wasm-debug",
+        "encoder_fault_injected": false,
+        "request_count": 24,
+        "counts": {
+          "body_received": 12,
+          "extract_done": 12,
+          "encode_done": 9,
+          "blocked": 6,
+          "multimodal": 3,
+          "encoder_error": 0
+        },
+        "stage_lines": 33,
+        "stage_bytes": 9435,
+        "traffic_bytes": 11745,
+        "startup_lines": {
+          "stdout": [],
+          "stderr": []
+        }
+      },
+      "fixed": {
+        "variant": "fixed",
+        "profile": "wasm-debug",
+        "encoder_fault_injected": false,
+        "request_count": 24,
+        "counts": {
+          "body_received": 12,
+          "extract_done": 12,
+          "encode_done": 9,
+          "blocked": 6,
+          "multimodal": 3,
+          "encoder_error": 0
+        },
+        "stage_lines": 33,
+        "stage_bytes": 9461,
+        "traffic_bytes": 11771,
+        "startup_lines": {
+          "stdout": [],
+          "stderr": []
+        }
+      },
+      "baseline_p50_ms": 6.91550450574141,
+      "fixed_p50_ms": 5.366568511817604
+    }
+  ],
+  "encoder": [
+    {
+      "profile": "info",
+      "baseline": {
+        "variant": "baseline",
+        "profile": "info",
+        "encoder_fault_injected": true,
+        "request_count": 6,
+        "counts": {
+          "body_received": 3,
+          "extract_done": 0,
+          "encode_done": 0,
+          "blocked": 0,
+          "multimodal": 0,
+          "encoder_error": 3
+        },
+        "stage_lines": 3,
+        "stage_bytes": 729,
+        "traffic_bytes": 1545,
+        "startup_lines": {
+          "stdout": [],
+          "stderr": [
+            "[2026-12-24 07:40:00.670][1][info][wasm] [external/envoy/source/extensions/common/wasm/context.cc:1541] wasm log: [ai-context-limit] init encoder failed: bpe line 1: base64 decode failed: illegal base64 data at input byte 0",
+            "[2026-12-24 07:40:00.691][1][info][wasm] [external/envoy/source/extensions/common/wasm/context.cc:1541] wasm log: [ai-context-limit] init encoder failed: bpe line 1: base64 decode failed: illegal base64 data at input byte 0",
+            "[2026-12-24 07:40:00.716][1][info][wasm] [external/envoy/source/extensions/common/wasm/context.cc:1541] wasm log: [ai-context-limit] init encoder failed: bpe line 1: base64 decode failed: illegal base64 data at input byte 0",
+            "[2026-12-24 07:40:00.748][21][info][wasm] [external/envoy/source/extensions/common/wasm/context.cc:1541] wasm log: [ai-context-limit] init encoder failed: bpe line 1: base64 decode failed: illegal base64 data at input byte 0"
+          ]
+        }
+      },
+      "fixed": {
+        "variant": "fixed",
+        "profile": "info",
+        "encoder_fault_injected": true,
+        "request_count": 6,
+        "counts": {
+          "body_received": 0,
+          "extract_done": 0,
+          "encode_done": 0,
+          "blocked": 0,
+          "multimodal": 0,
+          "encoder_error": 3
+        },
+        "stage_lines": 0,
+        "stage_bytes": 0,
+        "traffic_bytes": 816,
+        "startup_lines": {
+          "stdout": [],
+          "stderr": [
+            "[2026-12-24 07:40:45.949][1][info][wasm] [external/envoy/source/extensions/common/wasm/context.cc:1541] wasm log: [ai-context-limit] init encoder failed: bpe line 1: base64 decode failed: illegal base64 data at input byte 0",
+            "[2026-12-24 07:40:46.100][1][info][wasm] [external/envoy/source/extensions/common/wasm/context.cc:1541] wasm log: [ai-context-limit] init encoder failed: bpe line 1: base64 decode failed: illegal base64 data at input byte 0",
+            "[2026-12-24 07:40:46.127][1][info][wasm] [external/envoy/source/extensions/common/wasm/context.cc:1541] wasm log: [ai-context-limit] init encoder failed: bpe line 1: base64 decode failed: illegal base64 data at input byte 0",
+            "[2026-12-24 07:40:46.212][21][info][wasm] [external/envoy/source/extensions/common/wasm/context.cc:1541] wasm log: [ai-context-limit] init encoder failed: bpe line 1: base64 decode failed: illegal base64 data at input byte 0"
+          ]
+        }
+      }
+    },
+    {
+      "profile": "warning",
+      "baseline": {
+        "variant": "baseline",
+        "profile": "warning",
+        "encoder_fault_injected": true,
+        "request_count": 6,
+        "counts": {
+          "body_received": 0,
+          "extract_done": 0,
+          "encode_done": 0,
+          "blocked": 0,
+          "multimodal": 0,
+          "encoder_error": 3
+        },
+        "stage_lines": 0,
+        "stage_bytes": 0,
+        "traffic_bytes": 816,
+        "startup_lines": {
+          "stdout": [],
+          "stderr": []
+        }
+      },
+      "fixed": {
+        "variant": "fixed",
+        "profile": "warning",
+        "encoder_fault_injected": true,
+        "request_count": 6,
+        "counts": {
+          "body_received": 0,
+          "extract_done": 0,
+          "encode_done": 0,
+          "blocked": 0,
+          "multimodal": 0,
+          "encoder_error": 3
+        },
+        "stage_lines": 0,
+        "stage_bytes": 0,
+        "traffic_bytes": 816,
+        "startup_lines": {
+          "stdout": [],
+          "stderr": []
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,133 @@
++ variant=fixed
++ sha=bd6717358d399949a41d44e178781717080b55b8
++ broken_encoder=no
++ mkdir /Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/modules/fixed
++ git -C /Users/yuanzhihao/.codex/worktrees/higress-5574/higress archive bd6717358d399949a41d44e178781717080b55b8 plugins/wasm-go/extensions/ai-context-limit
++ tar -xf /Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/modules/fixed.tar --strip-components=4 -C /Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/modules/fixed
++ cd /Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/modules/fixed
++ go version
+go version go1.24.4 darwin/amd64
++ '[' no = yes ']'
++ sh ./prepare.sh
+Downloading o200k_base.tiktoken...
+Downloaded bpe/o200k_base.tiktoken (3613922 bytes)
++ printf '%s  %s\n' 446a9538cb6c348e3516120d7c08b09f57c36495e2acfffe59a5bf8b0cfb1a2d bpe/o200k_base.tiktoken
++ shasum -a 256 -c
+bpe/o200k_base.tiktoken: OK
++ go test -mod=readonly -count=1 -v ./...
+=== RUN   TestParseConfig
+=== RUN   TestParseConfig/完整配置
+=== RUN   TestParseConfig/仅必填字段，其余取默认值
+=== RUN   TestParseConfig/缺失阈值不抛错，IsEnabled=false
+=== RUN   TestParseConfig/阈值为_0_视为未启用
+=== RUN   TestParseConfig/max_context_tokens_负数拒绝
+=== RUN   TestParseConfig/buffer_ratio_负数拒绝
+=== RUN   TestParseConfig/error_status_code=200_拒绝
+=== RUN   TestParseConfig/error_status_code=600_拒绝
+=== RUN   TestParseConfig/buffer_ratio=11_拒绝
+=== RUN   TestParseConfig/buffer_ratio=10_边界允许
+=== RUN   TestParseConfig/error_status_code=599_边界允许
+--- PASS: TestParseConfig (0.00s)
+    --- PASS: TestParseConfig/完整配置 (0.00s)
+    --- PASS: TestParseConfig/仅必填字段，其余取默认值 (0.00s)
+    --- PASS: TestParseConfig/缺失阈值不抛错，IsEnabled=false (0.00s)
+    --- PASS: TestParseConfig/阈值为_0_视为未启用 (0.00s)
+    --- PASS: TestParseConfig/max_context_tokens_负数拒绝 (0.00s)
+    --- PASS: TestParseConfig/buffer_ratio_负数拒绝 (0.00s)
+    --- PASS: TestParseConfig/error_status_code=200_拒绝 (0.00s)
+    --- PASS: TestParseConfig/error_status_code=600_拒绝 (0.00s)
+    --- PASS: TestParseConfig/buffer_ratio=11_拒绝 (0.00s)
+    --- PASS: TestParseConfig/buffer_ratio=10_边界允许 (0.00s)
+    --- PASS: TestParseConfig/error_status_code=599_边界允许 (0.00s)
+=== RUN   TestLightweightE2E
+=== RUN   TestLightweightE2E/OpenAI_tool_calls.arguments_超阈值_→_400
+    main_test.go:218: multimodal=false tokens=104 estimated=114 threshold=5 blocked=true
+=== RUN   TestLightweightE2E/OpenAI_response_format.json_schema_超阈值_→_400
+    main_test.go:218: multimodal=false tokens=78 estimated=85 threshold=5 blocked=true
+=== RUN   TestLightweightE2E/Anthropic_tools.input_schema_超阈值_→_400
+    main_test.go:218: multimodal=false tokens=81 estimated=89 threshold=5 blocked=true
+=== RUN   TestLightweightE2E/Anthropic_短文本_→_放行
+    main_test.go:218: multimodal=false tokens=14 estimated=15 threshold=100 blocked=false
+=== RUN   TestLightweightE2E/Anthropic_image_block_→_放行
+    main_test.go:218: multimodal=true tokens=0 estimated=0 threshold=1 blocked=false
+=== RUN   TestLightweightE2E/Anthropic_thinking_block_超阈值_→_400（无_tools）
+    main_test.go:218: multimodal=false tokens=61 estimated=67 threshold=5 blocked=true
+--- PASS: TestLightweightE2E (0.29s)
+    --- PASS: TestLightweightE2E/OpenAI_tool_calls.arguments_超阈值_→_400 (0.00s)
+    --- PASS: TestLightweightE2E/OpenAI_response_format.json_schema_超阈值_→_400 (0.00s)
+    --- PASS: TestLightweightE2E/Anthropic_tools.input_schema_超阈值_→_400 (0.00s)
+    --- PASS: TestLightweightE2E/Anthropic_短文本_→_放行 (0.00s)
+    --- PASS: TestLightweightE2E/Anthropic_image_block_→_放行 (0.00s)
+    --- PASS: TestLightweightE2E/Anthropic_thinking_block_超阈值_→_400（无_tools） (0.00s)
+=== RUN   TestAnthropicDetection
+--- PASS: TestAnthropicDetection (0.00s)
+=== RUN   TestExtractAnthropicText_ToolUseAndResult
+--- PASS: TestExtractAnthropicText_ToolUseAndResult (0.00s)
+=== RUN   TestExtractAnthropicText_ToolResultContentArray
+--- PASS: TestExtractAnthropicText_ToolResultContentArray (0.00s)
+=== RUN   TestExtractAnthropicText_ImageMultimodal
+--- PASS: TestExtractAnthropicText_ImageMultimodal (0.00s)
+=== RUN   TestExtractAnthropicText_UnknownBlock
+--- PASS: TestExtractAnthropicText_UnknownBlock (0.00s)
+=== RUN   TestExtractAnthropicText_ToolResultWithImage
+--- PASS: TestExtractAnthropicText_ToolResultWithImage (0.00s)
+=== RUN   TestExtractAnthropicText_StringContent
+--- PASS: TestExtractAnthropicText_StringContent (0.00s)
+=== RUN   TestExtractAnthropicText_ThinkingBlock
+--- PASS: TestExtractAnthropicText_ThinkingBlock (0.00s)
+=== RUN   TestExtractAnthropicText_RedactedThinking
+--- PASS: TestExtractAnthropicText_RedactedThinking (0.00s)
+=== RUN   TestExtractAnthropicText_DocumentText
+--- PASS: TestExtractAnthropicText_DocumentText (0.00s)
+=== RUN   TestExtractAnthropicText_DocumentBase64
+--- PASS: TestExtractAnthropicText_DocumentBase64 (0.00s)
+=== RUN   TestExtractAnthropicText_SearchResult
+--- PASS: TestExtractAnthropicText_SearchResult (0.00s)
+=== RUN   TestVerifyToolCallsAndResponseFormat
+    main_test.go:520: 含 tool_calls: text_bytes=241, tokens=63
+    main_test.go:521: 不含 tool_calls: text_bytes=40, tokens=13
+    main_test.go:522: tool_calls 贡献的额外 tokens: 50
+    main_test.go:551: 含 json_schema: text_bytes=401, tokens=102
+    main_test.go:552: 不含 json_schema: text_bytes=13, tokens=4
+    main_test.go:553: json_schema 贡献的额外 tokens: 98
+--- PASS: TestVerifyToolCallsAndResponseFormat (0.45s)
+=== RUN   TestExtractPromptText_StringContent
+--- PASS: TestExtractPromptText_StringContent (0.00s)
+=== RUN   TestExtractPromptText_ArrayContent
+--- PASS: TestExtractPromptText_ArrayContent (0.00s)
+=== RUN   TestExtractPromptText_Multimodal
+--- PASS: TestExtractPromptText_Multimodal (0.00s)
+=== RUN   TestExtractPromptText_Tools
+--- PASS: TestExtractPromptText_Tools (0.00s)
+=== RUN   TestExtractPromptText_TopLevelSystem
+--- PASS: TestExtractPromptText_TopLevelSystem (0.00s)
+=== RUN   TestExtractPromptText_Empty
+--- PASS: TestExtractPromptText_Empty (0.00s)
+=== RUN   TestExtractPromptText_ToolCalls
+--- PASS: TestExtractPromptText_ToolCalls (0.00s)
+=== RUN   TestExtractPromptText_ResponseFormat
+--- PASS: TestExtractPromptText_ResponseFormat (0.00s)
+=== RUN   TestCountTokens
+--- PASS: TestCountTokens (0.24s)
+=== RUN   TestBlockDecision
+=== RUN   TestBlockDecision/远低于阈值_→_放行
+=== RUN   TestBlockDecision/略低于阈值_→_放行
+=== RUN   TestBlockDecision/恰好等于阈值_→_放行（>不>=）
+=== RUN   TestBlockDecision/略超阈值_→_拦截
+=== RUN   TestBlockDecision/buffer_ratio_抬高致超阈值
+--- PASS: TestBlockDecision (0.29s)
+    --- PASS: TestBlockDecision/远低于阈值_→_放行 (0.00s)
+    --- PASS: TestBlockDecision/略低于阈值_→_放行 (0.00s)
+    --- PASS: TestBlockDecision/恰好等于阈值_→_放行（>不>=） (0.00s)
+    --- PASS: TestBlockDecision/略超阈值_→_拦截 (0.00s)
+    --- PASS: TestBlockDecision/buffer_ratio_抬高致超阈值 (0.00s)
+PASS
+ok  	ai-context-limit	1.963s
++ go vet -mod=readonly ./...
++ shasum -a 256 bpe/o200k_base.tiktoken
+446a9538cb6c348e3516120d7c08b09f57c36495e2acfffe59a5bf8b0cfb1a2d  bpe/o200k_base.tiktoken
++ GOOS=wasip1
++ GOARCH=wasm
++ go build -mod=readonly -buildvcs=false -trimpath -buildmode=c-shared -o /Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/modules/fixed.wasm .
++ shasum -a 256 /Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/modules/fixed.wasm
+af1315b7c8e6cdae3576d02976b279dae64826d586451a3b34d0c684e8062ad2  /Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/modules/fixed.wasm

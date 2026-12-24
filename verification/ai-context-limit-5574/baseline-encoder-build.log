@@ -1,0 +1,19 @@
++ variant=baseline-encoder
++ sha=6bfed3cca17398308f2ffda19337a876aa5520af
++ broken_encoder=yes
++ mkdir /Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/modules/baseline-encoder
++ git -C /Users/yuanzhihao/.codex/worktrees/higress-5574/higress archive 6bfed3cca17398308f2ffda19337a876aa5520af plugins/wasm-go/extensions/ai-context-limit
++ tar -xf /Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/modules/baseline-encoder.tar --strip-components=4 -C /Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/modules/baseline-encoder
++ cd /Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/modules/baseline-encoder
++ go version
+go version go1.24.4 darwin/amd64
++ '[' yes = yes ']'
++ mkdir -p bpe
++ printf '!! 0\n'
++ shasum -a 256 bpe/o200k_base.tiktoken
+cc87a967268cdba3b2c9e315da6ecfb019ebafe73ca85acdf4dabfca88069dfb  bpe/o200k_base.tiktoken
++ GOOS=wasip1
++ GOARCH=wasm
++ go build -mod=readonly -buildvcs=false -trimpath -buildmode=c-shared -o /Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/modules/baseline-encoder.wasm .
++ shasum -a 256 /Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/modules/baseline-encoder.wasm
+61a8e989ad33464c7273159f3d80ba1f08105bd4af1877a0833f495e10763f9d  /Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/modules/baseline-encoder.wasm

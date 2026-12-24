@@ -1,0 +1,49 @@
+++ git -C /Users/yuanzhihao/.codex/worktrees/higress-5574/higress rev-parse --show-toplevel
++ repo=/Users/yuanzhihao/.codex/worktrees/higress-5574/higress
+++ CDPATH=
+++ cd -- /Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/modules
+++ pwd
++ tested=/Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/modules
++++ dirname -- /Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/evidence/compare_final_wasm.sh
+++ CDPATH=
+++ cd -- /Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/evidence
+++ pwd
++ evidence=/Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/evidence
+++ mktemp -d
++ scratch=/var/folders/tl/h5lsv4m91h55xwq_s5pxy5y80000gn/T/tmp.NpFiKlv51T
++ trap 'rm -rf "$scratch"' EXIT
+++ cat /Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/evidence/observed-fixed-sha.txt
++ observed=bd6717358d399949a41d44e178781717080b55b8
+++ cat /Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/evidence/fixed-sha.txt
++ final=00c8c5284af7f59faa755158d65937816888da0f
+++ git -C /Users/yuanzhihao/.codex/worktrees/higress-5574/higress diff --name-only bd6717358d399949a41d44e178781717080b55b8 00c8c5284af7f59faa755158d65937816888da0f
+++ printf 'plugins/wasm-go/extensions/ai-context-limit/README.md\nplugins/wasm-go/extensions/ai-context-limit/README_EN.md'
++ test 'plugins/wasm-go/extensions/ai-context-limit/README.md
+plugins/wasm-go/extensions/ai-context-limit/README_EN.md' = 'plugins/wasm-go/extensions/ai-context-limit/README.md
+plugins/wasm-go/extensions/ai-context-limit/README_EN.md'
++ plugin=plugins/wasm-go/extensions/ai-context-limit
++ git -C /Users/yuanzhihao/.codex/worktrees/higress-5574/higress archive 00c8c5284af7f59faa755158d65937816888da0f plugins/wasm-go/extensions/ai-context-limit
++ tar -xf /var/folders/tl/h5lsv4m91h55xwq_s5pxy5y80000gn/T/tmp.NpFiKlv51T/plugin.tar --strip-components=4 -C /var/folders/tl/h5lsv4m91h55xwq_s5pxy5y80000gn/T/tmp.NpFiKlv51T
++ cd /var/folders/tl/h5lsv4m91h55xwq_s5pxy5y80000gn/T/tmp.NpFiKlv51T
++ export GOTOOLCHAIN=go1.24.4 GOWORK=off
++ GOTOOLCHAIN=go1.24.4
++ GOWORK=off
++ sh ./prepare.sh
+Downloading o200k_base.tiktoken...
+Downloaded bpe/o200k_base.tiktoken (3613922 bytes)
++ GOOS=wasip1
++ GOARCH=wasm
++ go build -mod=readonly -buildvcs=false -trimpath -buildmode=c-shared -o /var/folders/tl/h5lsv4m91h55xwq_s5pxy5y80000gn/T/tmp.NpFiKlv51T/fixed.wasm .
++ cmp /Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/modules/fixed.wasm /var/folders/tl/h5lsv4m91h55xwq_s5pxy5y80000gn/T/tmp.NpFiKlv51T/fixed.wasm
++ shasum -a 256 /var/folders/tl/h5lsv4m91h55xwq_s5pxy5y80000gn/T/tmp.NpFiKlv51T/fixed.wasm
+af1315b7c8e6cdae3576d02976b279dae64826d586451a3b34d0c684e8062ad2  /var/folders/tl/h5lsv4m91h55xwq_s5pxy5y80000gn/T/tmp.NpFiKlv51T/fixed.wasm
++ printf '!! 0\n'
++ GOOS=wasip1
++ GOARCH=wasm
++ go build -mod=readonly -buildvcs=false -trimpath -buildmode=c-shared -o /var/folders/tl/h5lsv4m91h55xwq_s5pxy5y80000gn/T/tmp.NpFiKlv51T/fixed-encoder.wasm .
++ cmp /Users/yuanzhihao/Documents/ChatGPT/PR/work/5574-log-volume/modules/fixed-encoder.wasm /var/folders/tl/h5lsv4m91h55xwq_s5pxy5y80000gn/T/tmp.NpFiKlv51T/fixed-encoder.wasm
++ shasum -a 256 /var/folders/tl/h5lsv4m91h55xwq_s5pxy5y80000gn/T/tmp.NpFiKlv51T/fixed-encoder.wasm
+b6887cbd54e8cc54d706b4c56141a57c48a9870febcf971279902ec1ba659d4a  /var/folders/tl/h5lsv4m91h55xwq_s5pxy5y80000gn/T/tmp.NpFiKlv51T/fixed-encoder.wasm
++ printf 'Both final Wasm modules match the bytes mounted during gateway verification.\n'
+Both final Wasm modules match the bytes mounted during gateway verification.
++ rm -rf /var/folders/tl/h5lsv4m91h55xwq_s5pxy5y80000gn/T/tmp.NpFiKlv51T
