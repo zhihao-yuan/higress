@@ -1,0 +1,197 @@
+[
+  {
+    "args": [
+      "docker",
+      "run",
+      "-d",
+      "--name",
+      "higress-auto-provider-0f4419454caf",
+      "--cpus",
+      "1",
+      "--memory",
+      "768m",
+      "-p",
+      "127.0.0.1::10000",
+      "-p",
+      "127.0.0.1::10001",
+      "-p",
+      "127.0.0.1::10002",
+      "-p",
+      "127.0.0.1::10003",
+      "-p",
+      "127.0.0.1::10004",
+      "-p",
+      "127.0.0.1::10005",
+      "-p",
+      "127.0.0.1::10006",
+      "-p",
+      "127.0.0.1::10007",
+      "-p",
+      "127.0.0.1::10008",
+      "-p",
+      "127.0.0.1::10009",
+      "-p",
+      "127.0.0.1::15000",
+      "-v",
+      "/Users/yuanzhihao/Documents/ChatGPT/PR/work/community-20261227/router/runtime/round-2:/lab:ro",
+      "--entrypoint",
+      "/usr/local/bin/envoy",
+      "higress-registry.cn-hangzhou.cr.aliyuncs.com/higress/gateway@sha256:a82de493902012ce6b555ecb2244156f3c73824474d67549144a7efa334d0299",
+      "-c",
+      "/lab/envoy.json",
+      "--concurrency",
+      "1",
+      "--file-flush-interval-msec",
+      "100"
+    ],
+    "exit": 0,
+    "stdout": "7e3ec97e2d908d5ac431d9d436c31006e220671b043846a907f6f1584af8cb56\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "docker",
+      "port",
+      "higress-auto-provider-0f4419454caf",
+      "10000/tcp"
+    ],
+    "exit": 0,
+    "stdout": "127.0.0.1:51109\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "docker",
+      "port",
+      "higress-auto-provider-0f4419454caf",
+      "10001/tcp"
+    ],
+    "exit": 0,
+    "stdout": "127.0.0.1:51110\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "docker",
+      "port",
+      "higress-auto-provider-0f4419454caf",
+      "10002/tcp"
+    ],
+    "exit": 0,
+    "stdout": "127.0.0.1:51103\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "docker",
+      "port",
+      "higress-auto-provider-0f4419454caf",
+      "10003/tcp"
+    ],
+    "exit": 0,
+    "stdout": "127.0.0.1:51104\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "docker",
+      "port",
+      "higress-auto-provider-0f4419454caf",
+      "10004/tcp"
+    ],
+    "exit": 0,
+    "stdout": "127.0.0.1:51101\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "docker",
+      "port",
+      "higress-auto-provider-0f4419454caf",
+      "10005/tcp"
+    ],
+    "exit": 0,
+    "stdout": "127.0.0.1:51105\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "docker",
+      "port",
+      "higress-auto-provider-0f4419454caf",
+      "10006/tcp"
+    ],
+    "exit": 0,
+    "stdout": "127.0.0.1:51108\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "docker",
+      "port",
+      "higress-auto-provider-0f4419454caf",
+      "10007/tcp"
+    ],
+    "exit": 0,
+    "stdout": "127.0.0.1:51111\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "docker",
+      "port",
+      "higress-auto-provider-0f4419454caf",
+      "10008/tcp"
+    ],
+    "exit": 0,
+    "stdout": "127.0.0.1:51106\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "docker",
+      "port",
+      "higress-auto-provider-0f4419454caf",
+      "10009/tcp"
+    ],
+    "exit": 0,
+    "stdout": "127.0.0.1:51107\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "docker",
+      "port",
+      "higress-auto-provider-0f4419454caf",
+      "15000/tcp"
+    ],
+    "exit": 0,
+    "stdout": "127.0.0.1:51102\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "docker",
+      "rm",
+      "-f",
+      "higress-auto-provider-0f4419454caf"
+    ],
+    "exit": 0,
+    "stdout": "higress-auto-provider-0f4419454caf\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "docker",
+      "ps",
+      "-a",
+      "--filter",
+      "name=^/higress-auto-provider-0f4419454caf$",
+      "--format",
+      "{{.Names}}"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+]

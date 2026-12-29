@@ -1,0 +1,14 @@
+{
+  "addProviderHeader": "x-test-provider",
+  "keepOriginalModelName": false,
+  "autoRouting": {
+    "enable": true,
+    "defaultModel": "acme/basic",
+    "rules": [
+      {
+        "pattern": "code",
+        "model": "acme/coder"
+      }
+    ]
+  }
+}

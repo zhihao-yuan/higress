@@ -1,0 +1,9 @@
++zsh:13> export GOTOOLCHAIN=go1.24.7 GOWORK=off
++zsh:14> go version
+go version go1.24.7 darwin/amd64
++zsh:15> GOOS=wasip1 GOARCH=wasm go build '-mod=readonly' '-buildvcs=false' -trimpath '-buildmode=c-shared' -o /Users/yuanzhihao/Documents/ChatGPT/PR/work/community-20261227/router/model-router.wasm .
++zsh:16> shasum -a 256 /Users/yuanzhihao/Documents/ChatGPT/PR/work/community-20261227/router/model-router.wasm
+5c5591a8aedd7102892ed315d05def3f1c10f9697478ad52fbdc1f63a79584a6  /Users/yuanzhihao/Documents/ChatGPT/PR/work/community-20261227/router/model-router.wasm
++zsh:17> WASM_FILE_PATH=/Users/yuanzhihao/Documents/ChatGPT/PR/work/community-20261227/router/model-router.wasm go test '-mod=readonly' '-count=1' '-timeout=15m' ./...
+ok  	model-router	103.701s
++zsh:18> go vet '-mod=readonly' ./...
